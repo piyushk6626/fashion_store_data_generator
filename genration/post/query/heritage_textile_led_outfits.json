@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Heritage textile-led outfits",
+    "start_date": "2026-01-06",
+    "peak_date": "2026-01-13",
+    "end_date": "2026-01-15",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "heritage textile outfits women linen cotton embroidered styles",
+      "gender": "female"
+    },
+    {
+      "query": "heritage textile-led outfit men tweed wool herringbone look",
+      "gender": "male"
+    },
+    {
+      "query": "men heritage textile button-up shirt jacquard woven traditional print",
+      "gender": "male"
+    },
+    {
+      "query": "women heritage textile dress patchwork embroidery vintage-inspired",
+      "gender": "female"
+    },
+    {
+      "query": "heritage woven scarf textile accent outfit ideas cotton silk",
+      "gender": "female"
+    },
+    {
+      "query": "men heritage textile overshirt corduroy jacquard heritage print",
+      "gender": "male"
+    },
+    {
+      "query": "women heritage textile blazer wool tweed tailored outfit",
+      "gender": "female"
+    },
+    {
+      "query": "heritage textile co-ord set embroidered shirt and skirt men",
+      "gender": "male"
+    },
+    {
+      "query": "heritage textile cardigan knit heritage pattern outfit unisex",
+      "gender": "female"
+    },
+    {
+      "query": "kids heritage textile outfits woven patterned set traditional look",
+      "gender": "female"
+    }
+  ]
+}

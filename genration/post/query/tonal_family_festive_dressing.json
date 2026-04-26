@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tonal family festive dressing",
+    "start_date": "2026-03-06",
+    "peak_date": "2026-03-16",
+    "end_date": "2026-03-18",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tonal family matching holiday outfits set",
+      "gender": "female"
+    },
+    {
+      "query": "coordinated mother daughter festive dressing in the same color",
+      "gender": "female"
+    },
+    {
+      "query": "coordinated father son holiday outfits tonal color matching",
+      "gender": "male"
+    },
+    {
+      "query": "tonal family Christmas outfits matching color theme",
+      "gender": "female"
+    },
+    {
+      "query": "tonal family New Year dinner outfit matching coordinated looks",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome festive family matching outfits matching neutrals",
+      "gender": "male"
+    },
+    {
+      "query": "tonal matching family outfits for Thanksgiving dinner",
+      "gender": "female"
+    },
+    {
+      "query": "solid color family holiday pajamas set matching",
+      "gender": "male"
+    },
+    {
+      "query": "tonal family festive dressing matching blazers and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "matching tonal family outfits for wedding guest festive season",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Faux-fur trimmed jackets",
+    "start_date": "2026-01-02",
+    "peak_date": "2026-01-20",
+    "end_date": "2026-02-22",
+    "peak_height": 70.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "faux fur trimmed leather jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men faux fur collar jacket",
+      "gender": "male"
+    },
+    {
+      "query": "faux fur trimmed bomber jacket",
+      "gender": "female"
+    },
+    {
+      "query": "faux-fur lined parka jacket with trim",
+      "gender": "male"
+    },
+    {
+      "query": "women winter faux fur trimmed coat jacket",
+      "gender": "female"
+    },
+    {
+      "query": "faux fur trim sherpa trucker jacket",
+      "gender": "male"
+    },
+    {
+      "query": "faux fur hood trim utility jacket",
+      "gender": "female"
+    },
+    {
+      "query": "faux fur trimmed denim jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men's faux fur edge zip-up jacket",
+      "gender": "male"
+    },
+    {
+      "query": "plus size faux fur trimmed puffer jacket",
+      "gender": "female"
+    }
+  ]
+}

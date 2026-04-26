@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Powder blue shirts",
+    "start_date": "2026-09-21",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-11-15",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "powder blue button up shirts",
+      "gender": "male"
+    },
+    {
+      "query": "powder blue dress shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "light blue powder blue oxford shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "powder blue short sleeve shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "powder blue linen shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "powder blue satin blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "powder blue button front shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "powder blue casual shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "powder blue oversized shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "powder blue shirt women petite",
+      "gender": "female"
+    }
+  ]
+}

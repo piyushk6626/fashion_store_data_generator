@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Knit dresses with boots",
+    "start_date": "2026-01-08",
+    "peak_date": "2026-02-03",
+    "end_date": "2026-02-24",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "knit midi dress with boots outfit",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed knit sweater dress with ankle boots",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit bodycon dress with knee high boots",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve knit dress with combat boots",
+      "gender": "female"
+    },
+    {
+      "query": "casual knit dress with lace-up boots",
+      "gender": "female"
+    },
+    {
+      "query": "turtleneck knit dress with riding boots",
+      "gender": "female"
+    },
+    {
+      "query": "boho knit dress with cowboy boots",
+      "gender": "female"
+    },
+    {
+      "query": "black knit dress with leather boots",
+      "gender": "female"
+    },
+    {
+      "query": "womens knit dress with winter boots",
+      "gender": "female"
+    },
+    {
+      "query": "mens knit sweater dress with boots",
+      "gender": "male"
+    }
+  ]
+}

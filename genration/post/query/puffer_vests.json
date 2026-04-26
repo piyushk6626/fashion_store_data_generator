@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Puffer vests",
+    "start_date": "2026-01-03",
+    "peak_date": "2026-01-21",
+    "end_date": "2026-02-21",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "puffer vest men lightweight packable",
+      "gender": "male"
+    },
+    {
+      "query": "women quilted puffer vest sleeveless jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men insulated puffer vest hooded",
+      "gender": "male"
+    },
+    {
+      "query": "women puffer vest with belt cinched waist",
+      "gender": "female"
+    },
+    {
+      "query": "black puffer vest men cold weather",
+      "gender": "male"
+    },
+    {
+      "query": "colored puffer vest women winter layering",
+      "gender": "female"
+    },
+    {
+      "query": "men ultra warm down alternative puffer vest",
+      "gender": "male"
+    },
+    {
+      "query": "women longline puffer vest quilted",
+      "gender": "female"
+    },
+    {
+      "query": "men puffer vest vestcoat for work",
+      "gender": "male"
+    },
+    {
+      "query": "women puffer vest for hiking outdoor",
+      "gender": "female"
+    }
+  ]
+}

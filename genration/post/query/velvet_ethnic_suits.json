@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Velvet ethnic suits",
+    "start_date": "2026-10-23",
+    "peak_date": "2026-10-29",
+    "end_date": "2026-11-01",
+    "peak_height": 92.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "velvet ethnic suit for men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet kurta suit set with waistcoat men",
+      "gender": "male"
+    },
+    {
+      "query": "crushed velvet ethnic suit for wedding men",
+      "gender": "male"
+    },
+    {
+      "query": "royal blue velvet embroidered ethnic suit for men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet bandhgala suit ethnic wear for men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet ethnic suit set for women",
+      "gender": "female"
+    },
+    {
+      "query": "velvet kurti suit with dupatta women",
+      "gender": "female"
+    },
+    {
+      "query": "velvet embroidered ethnic wedding suit women",
+      "gender": "female"
+    },
+    {
+      "query": "maroon velvet ethnic suit with jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "kids velvet ethnic suit set",
+      "gender": "male"
+    }
+  ]
+}

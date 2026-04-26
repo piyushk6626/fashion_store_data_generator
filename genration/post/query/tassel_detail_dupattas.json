@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tassel-detail dupattas",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-19",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tassel detail dupatta for women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered tassel dupatta set",
+      "gender": "female"
+    },
+    {
+      "query": "silk tassel dupatta for wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "cotton tassel dupatta for daily ethnic outfits",
+      "gender": "female"
+    },
+    {
+      "query": "long tassel fringe dupatta in georgette",
+      "gender": "female"
+    },
+    {
+      "query": "beaded tassel dupatta for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "printed tassel dupatta with border",
+      "gender": "female"
+    },
+    {
+      "query": "men's tassel dupatta stole for traditional wear",
+      "gender": "male"
+    },
+    {
+      "query": "tassel dupatta for men kurta wedding function",
+      "gender": "male"
+    },
+    {
+      "query": "designer tassel dupatta with mirror work",
+      "gender": "female"
+    }
+  ]
+}

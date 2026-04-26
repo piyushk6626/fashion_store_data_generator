@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Comfortable dance-friendly ethnic sneakers",
+    "start_date": "2026-10-06",
+    "peak_date": "2026-10-18",
+    "end_date": "2026-10-19",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "dance friendly ethnic sneakers comfortable for everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "comfortable ethnic style sneakers with cushioned sole for dancing",
+      "gender": "female"
+    },
+    {
+      "query": "men’s comfortable dance sneakers with traditional/ethnic look",
+      "gender": "male"
+    },
+    {
+      "query": "unisex slip on ethnic sneakers lightweight and comfortable for dance",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic embroidered sneakers comfortable for festival and dancing",
+      "gender": "female"
+    },
+    {
+      "query": "men’s breathable casual sneakers ethnic print for dance and walks",
+      "gender": "male"
+    },
+    {
+      "query": "women’s colorblock ethnic sneakers non slip outsole for dancing",
+      "gender": "female"
+    },
+    {
+      "query": "comfortable platform ethnic sneakers with good grip for dance nights",
+      "gender": "female"
+    },
+    {
+      "query": "kids ethnic sneakers comfortable for school and dance classes",
+      "gender": "female"
+    },
+    {
+      "query": "senior comfortable walking sneakers with ethnic design supportive for dance",
+      "gender": "male"
+    }
+  ]
+}

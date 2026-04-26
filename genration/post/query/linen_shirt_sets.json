@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Linen shirt sets",
+    "start_date": "2026-04-18",
+    "peak_date": "2026-05-09",
+    "end_date": "2026-06-06",
+    "peak_height": 74.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "linen shirt set men two piece",
+      "gender": "male"
+    },
+    {
+      "query": "linen button up shirt and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "linen shirt set women matching set",
+      "gender": "female"
+    },
+    {
+      "query": "women's linen shirt and wide leg pants set",
+      "gender": "female"
+    },
+    {
+      "query": "men's linen co ord shirt set relaxed fit",
+      "gender": "male"
+    },
+    {
+      "query": "linen resort shirt set beach vacation outfit",
+      "gender": "male"
+    },
+    {
+      "query": "linen short sleeve shirt set summer coordinating set",
+      "gender": "female"
+    },
+    {
+      "query": "linen overshirt and trousers set",
+      "gender": "male"
+    },
+    {
+      "query": "linen shirt set plus size women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex linen shirt set co ord set",
+      "gender": "female"
+    }
+  ]
+}

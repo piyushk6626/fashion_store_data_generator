@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Halter-neck tops",
+    "start_date": "2026-05-05",
+    "peak_date": "2026-05-31",
+    "end_date": "2026-07-01",
+    "peak_height": 52.0,
+    "trend_type": "Random",
+    "cycle_length": 57
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "halter neck tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's ribbed halter neck crop tops",
+      "gender": "female"
+    },
+    {
+      "query": "sequin halter neck party tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton halter neck camisole tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck wrap top with tie straps women",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck bodysuit top women",
+      "gender": "female"
+    },
+    {
+      "query": "men's halter neck tops",
+      "gender": "male"
+    },
+    {
+      "query": "unisex halter neck jersey top",
+      "gender": "male"
+    },
+    {
+      "query": "halter neck crop top in solid colors women",
+      "gender": "female"
+    },
+    {
+      "query": "longline halter neck top dressy casual women",
+      "gender": "female"
+    }
+  ]
+}

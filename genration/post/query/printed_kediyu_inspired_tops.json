@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Printed kediyu-inspired tops",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-19",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "printed kurti-inspired top for women",
+      "gender": "female"
+    },
+    {
+      "query": "kediya style printed tunic top women",
+      "gender": "female"
+    },
+    {
+      "query": "floral printed kediyu-inspired kurta top",
+      "gender": "female"
+    },
+    {
+      "query": "ethnic print short kurta top women",
+      "gender": "female"
+    },
+    {
+      "query": "printed straight-fit kurti tunic style top",
+      "gender": "female"
+    },
+    {
+      "query": "men printed kurta style t-shirt inspired by kediyu",
+      "gender": "male"
+    },
+    {
+      "query": "men ethnic print kurta top short sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "unisex printed tunic top kediyu inspired",
+      "gender": "male"
+    },
+    {
+      "query": "kids printed kurti-inspired top kediyu style",
+      "gender": "female"
+    },
+    {
+      "query": "plus size printed kurti-inspired tunic top women",
+      "gender": "female"
+    }
+  ]
+}

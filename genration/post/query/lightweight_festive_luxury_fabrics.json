@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight festive luxury fabrics",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-05",
+    "end_date": "2026-11-08",
+    "peak_height": 92.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight festive luxury fabric dress satin silk blend",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight festive luxury fabric sequin mesh top",
+      "gender": "female"
+    },
+    {
+      "query": "luxury lightweight festive blouse sheer chiffon embellished",
+      "gender": "female"
+    },
+    {
+      "query": "men lightweight festive luxury fabric shirt silk satin look",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight festive luxury fabric evening gown breathable",
+      "gender": "female"
+    },
+    {
+      "query": "festive luxury lightweight fabric wrap dress satin crepe",
+      "gender": "female"
+    },
+    {
+      "query": "men festive lightweight luxury fabric blazer unlined",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight festive luxury fabric jumpsuit satin crepe",
+      "gender": "female"
+    },
+    {
+      "query": "holiday party lightweight luxury fabric cardigan cardigan with shimmer",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight festive luxury fabric scarf silk blend",
+      "gender": "male"
+    }
+  ]
+}

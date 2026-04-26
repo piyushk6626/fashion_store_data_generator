@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Structured mini dresses",
+    "start_date": "2026-11-11",
+    "peak_date": "2026-11-16",
+    "end_date": "2026-11-18",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "structured mini dress with boning",
+      "gender": "female"
+    },
+    {
+      "query": "tailored mini dress with waist shaping",
+      "gender": "female"
+    },
+    {
+      "query": "blazer style structured mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck structured mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "bodycon structured mini dress with corset bodice",
+      "gender": "female"
+    },
+    {
+      "query": "pleated structured mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless structured mini dress with flared skirt",
+      "gender": "female"
+    },
+    {
+      "query": "events party structured mini dress tailored fit",
+      "gender": "female"
+    },
+    {
+      "query": "formal structured mini dress wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "structured mini shirt dress tailored fit",
+      "gender": "male"
+    }
+  ]
+}

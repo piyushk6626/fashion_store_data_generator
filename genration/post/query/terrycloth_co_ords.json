@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Terrycloth co-ords",
+    "start_date": "2026-04-16",
+    "peak_date": "2026-05-14",
+    "end_date": "2026-06-07",
+    "peak_height": 63.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "terrycloth matching set co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "terry towel fabric co-ord two piece set",
+      "gender": "female"
+    },
+    {
+      "query": "terrycloth lounge co-ords short sleeve set",
+      "gender": "male"
+    },
+    {
+      "query": "terrycloth co-ords matching top and shorts set",
+      "gender": "female"
+    },
+    {
+      "query": "men's terrycloth tracksuit set co-ord",
+      "gender": "male"
+    },
+    {
+      "query": "unisex terry cloth co-ord set hoodie and pants",
+      "gender": "male"
+    },
+    {
+      "query": "terrycloth co-ords beach day two piece set",
+      "gender": "female"
+    },
+    {
+      "query": "terrycloth co-ord set in neutral colors",
+      "gender": "female"
+    },
+    {
+      "query": "plus size terrycloth co-ord set matching set",
+      "gender": "female"
+    },
+    {
+      "query": "teen girls terrycloth co-ord set two piece",
+      "gender": "female"
+    }
+  ]
+}

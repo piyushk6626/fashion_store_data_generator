@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Earth-tone knit tops",
+    "start_date": "2026-09-04",
+    "peak_date": "2026-09-25",
+    "end_date": "2026-10-20",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 46
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "earth tone knit top women",
+      "gender": "female"
+    },
+    {
+      "query": "men's earth tone knit sweater top",
+      "gender": "male"
+    },
+    {
+      "query": "camel brown knit blouse",
+      "gender": "female"
+    },
+    {
+      "query": "olive green ribbed knit top",
+      "gender": "female"
+    },
+    {
+      "query": "terracotta knit t shirt top",
+      "gender": "male"
+    },
+    {
+      "query": "cocoa brown cable knit pullover",
+      "gender": "male"
+    },
+    {
+      "query": "neutral beige knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "rust orange knit crop top",
+      "gender": "female"
+    },
+    {
+      "query": "sage green knit long sleeve top",
+      "gender": "female"
+    },
+    {
+      "query": "oversized oatmeal knit top sweater for women",
+      "gender": "female"
+    }
+  ]
+}

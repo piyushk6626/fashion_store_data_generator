@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Turtleneck layering",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-01-27",
+    "end_date": "2026-02-27",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "turtleneck layering tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s turtleneck long sleeve layering shirt",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed turtleneck base layer women",
+      "gender": "female"
+    },
+    {
+      "query": "thermal turtleneck under sweater layering men",
+      "gender": "male"
+    },
+    {
+      "query": "turtleneck + blazer layering outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "turtleneck + overcoat layering men",
+      "gender": "male"
+    },
+    {
+      "query": "turtleneck layering dresses women (sleeve or underdress)",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit turtleneck layering sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "mock neck layering piece men (turtleneck alternative)",
+      "gender": "male"
+    },
+    {
+      "query": "kids turtleneck layering base layer boys and girls",
+      "gender": "female"
+    }
+  ]
+}

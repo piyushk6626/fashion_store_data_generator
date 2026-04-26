@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight monochrome vacation wear",
+    "start_date": "2026-05-03",
+    "peak_date": "2026-06-04",
+    "end_date": "2026-07-08",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 66
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight monochrome vacation outfit set men",
+      "gender": "male"
+    },
+    {
+      "query": "men's white linen shirt and relaxed shorts vacation wear",
+      "gender": "male"
+    },
+    {
+      "query": "men's monochrome breathable summer co-ord set travel",
+      "gender": "male"
+    },
+    {
+      "query": "women's lightweight monochrome beach dress vacation",
+      "gender": "female"
+    },
+    {
+      "query": "women's white linen button down midi dress resort wear",
+      "gender": "female"
+    },
+    {
+      "query": "women's neutral monochrome two piece vacation set",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight black and white vacation wear set",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome striped lightweight resort shirt and pants set",
+      "gender": "male"
+    },
+    {
+      "query": "minimalist monochrome summer travel capsule wardrobe pieces",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight monochrome vacation wear for men linen blend trousers",
+      "gender": "male"
+    }
+  ]
+}

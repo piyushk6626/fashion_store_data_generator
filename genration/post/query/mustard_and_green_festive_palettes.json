@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Mustard and green festive palettes",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-11",
+    "end_date": "2026-01-14",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "mustard and green Christmas outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "green and mustard festive sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "mustard yellow and olive green holiday dress women",
+      "gender": "female"
+    },
+    {
+      "query": "mustard and green plaid festive shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "olive green and mustard knit co-ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "mustard and green holiday graphic tee men",
+      "gender": "male"
+    },
+    {
+      "query": "mustard and forest green party blazer men",
+      "gender": "male"
+    },
+    {
+      "query": "mustard and green festive scarf and hat set women",
+      "gender": "female"
+    },
+    {
+      "query": "mustard and green holiday tunic dress women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex mustard and green festive tracksuit",
+      "gender": "male"
+    }
+  ]
+}

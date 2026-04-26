@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Flowing kaftan sets",
+    "start_date": "2026-03-08",
+    "peak_date": "2026-03-20",
+    "end_date": "2026-03-21",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "flowing kaftan set women matching top and pants",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight kaftan set breathable matching set",
+      "gender": "male"
+    },
+    {
+      "query": "boho kaftan co-ord set flowing resort wear",
+      "gender": "female"
+    },
+    {
+      "query": "silk satin kaftan set lounge wear women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton kaftan set matching shirt and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "long kaftan set with wide-leg pants summer outfit",
+      "gender": "female"
+    },
+    {
+      "query": "plus size flowing kaftan set women two piece",
+      "gender": "female"
+    },
+    {
+      "query": "kaftan set for men beach vacation linen matching set",
+      "gender": "male"
+    },
+    {
+      "query": "modest kaftan set women long tunic matching pants",
+      "gender": "female"
+    },
+    {
+      "query": "unisex kaftan co-ord set loose fit resort outfit",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft pastel knitwear",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-01-20",
+    "end_date": "2026-02-06",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 33
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft pastel knit sweater",
+      "gender": "female"
+    },
+    {
+      "query": "pastel knit cardigan light knit",
+      "gender": "female"
+    },
+    {
+      "query": "powder pink chunky knit jumper",
+      "gender": "female"
+    },
+    {
+      "query": "baby blue knit pullover sweater",
+      "gender": "male"
+    },
+    {
+      "query": "light mint green knit crewneck sweater",
+      "gender": "male"
+    },
+    {
+      "query": "pastel rainbow knit scarf",
+      "gender": "female"
+    },
+    {
+      "query": "soft pastel cashmere blend knitwear",
+      "gender": "female"
+    },
+    {
+      "query": "unisex pastel knit beanie hat",
+      "gender": "male"
+    },
+    {
+      "query": "pastel knit dress sweater vest",
+      "gender": "female"
+    },
+    {
+      "query": "men's pastel knit polo sweater",
+      "gender": "male"
+    }
+  ]
+}

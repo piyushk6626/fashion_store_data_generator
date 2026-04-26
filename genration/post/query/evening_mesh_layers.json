@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Evening mesh layers",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-11",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "evening mesh top layer for women",
+      "gender": "female"
+    },
+    {
+      "query": "mesh wrap dress layer for evening wear",
+      "gender": "female"
+    },
+    {
+      "query": "sequin mesh overlay evening top",
+      "gender": "female"
+    },
+    {
+      "query": "black sheer mesh bodysuit layering piece for night out",
+      "gender": "female"
+    },
+    {
+      "query": "men's sheer mesh long sleeve layer for evening",
+      "gender": "male"
+    },
+    {
+      "query": "mesh overshirt for night out layering",
+      "gender": "male"
+    },
+    {
+      "query": "sheer mesh cardigan evening layering",
+      "gender": "female"
+    },
+    {
+      "query": "mesh tulle skirt overlay for going out",
+      "gender": "female"
+    },
+    {
+      "query": "silver metallic mesh top for party layering",
+      "gender": "female"
+    },
+    {
+      "query": "unisex mesh layer vest for clubbing outfit",
+      "gender": "male"
+    }
+  ]
+}

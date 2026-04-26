@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal logo-free luxury basics",
+    "start_date": "2026-10-05",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-12-08",
+    "peak_height": 49.0,
+    "trend_type": "Random",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "logo-free luxury basics t-shirt in neutral colors",
+      "gender": "female"
+    },
+    {
+      "query": "minimal designer logo-free crewneck sweater cashmere blend",
+      "gender": "male"
+    },
+    {
+      "query": "premium plain white button-up shirt no logo",
+      "gender": "female"
+    },
+    {
+      "query": "high-quality minimal luxury polo shirt without logo",
+      "gender": "male"
+    },
+    {
+      "query": "essential ribbed tank top logo-free luxury basics",
+      "gender": "female"
+    },
+    {
+      "query": "minimal luxury wool coat no logo branding",
+      "gender": "male"
+    },
+    {
+      "query": "logo-free relaxed fit linen shirt luxury basics",
+      "gender": "male"
+    },
+    {
+      "query": "minimal luxury basics knit dress no visible logo",
+      "gender": "female"
+    },
+    {
+      "query": "designer quality everyday trousers no logo classic tailored",
+      "gender": "male"
+    },
+    {
+      "query": "simple logo-free luxury basics cardigan neutral beige",
+      "gender": "female"
+    }
+  ]
+}

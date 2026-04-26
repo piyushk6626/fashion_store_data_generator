@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Corset blouses with sarees",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-09",
+    "end_date": "2026-11-10",
+    "peak_height": 95.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Saree + Corset Top: Fit-First Styling",
+      "direction_summary": "Show how to make the corset blouse and saree look seamless—focus on bust fit, waist definition, and balanced proportions for festive looks.",
+      "example_post_concept": "A quick reel where the corset blouse is pinned/adjusted on camera, then paired with a pre-stitched or neatly draped saree to show the final silhouette from front/side/back.",
+      "trend_logic": "Festive season content performs when viewers see “real assembly” (how to drape + how the corset sits). This direction matches a plausible spike around late-Diwali/Chhath/Dress-up week where people search for body-flattering, ready-to-wear styling combos.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a corset blouse on a hanger, then show 3 quick fits (snug at bust, defined waist, comfortable mobility) before draping the saree and styling bangles."
+        },
+        {
+          "post_idea": "Carousel: “Corset + Saree proportion guide” with 4 slides—high-waist corset effect, what petticoat length to use, when to tuck/leave the blouse hem, and best saree fall for photos."
+        },
+        {
+          "post_idea": "GRWM: Get ready for a festive event—step-by-step tying the saree pleats while the corset blouse stays centered, then reveal the final look with a twirl shot for texture."
+        },
+        {
+          "post_idea": "Transition reel: Outfit A is a simple blouse + saree, Outfit B is the same saree with a corset blouse—cut on waistline to highlight the silhouette shift."
+        },
+        {
+          "post_idea": "Outfit breakdown video: Show the “no-gap” method—align the corset neckline with the saree pallu, then demonstrate the best brooch/pin placement for a clean, photo-ready finish."
+        }
+      ]
+    },
+    {
+      "title": "Festival Looks: Texture, Color & Pallu Drama",
+      "direction_summary": "Lean into bold festive styling: contrasting corset textures, jewel-tone sarees, and pallu styling. Make it feel like a mini lookbook viewers can recreate fast.",
+      "example_post_concept": "A styling video featuring two saree colors (emerald + gold, maroon + champagne) paired with different corset blouse finishes (lace, satin, embellished) with close-up shots of neckline and pallu placement.",
+      "trend_logic": "Corset blouses create strong neckline/waist framing, which makes color + texture pairings trend-friendly for short-form content. This direction aligns with peak-date behavior where creators post lookbooks, edits, and “pick your vibe” festive inspirations.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Styling video: Pick 2 jewel-tone sarees and match each with a different corset finish (lace vs satin). End with a close-up of the neckline and a full-length twirl."
+        },
+        {
+          "post_idea": "Carousel: “3 pallu placements that flatter a corset blouse” with visual diagrams—side-drape for photos, front pallu for dinners, and back pallu for festive events."
+        },
+        {
+          "post_idea": "Reel: Mirror shot challenge—one corset blouse, two saree wraps (classic pleats vs alternate pleat spacing). Use on-screen text to show how the waistline changes."
+        },
+        {
+          "post_idea": "Transition reel: Day-to-night—morning festive look with minimal accessories, then switch only the corset blouse accessory (belt/embellishment) and add a heavier pallu pin for night glam."
+        },
+        {
+          "post_idea": "Reel: “Saree texture + corset detail” close-ups—highlight embroidery/beadwork on the corset and pair it with a matte or lightweight saree, then cut to the final head-to-toe reveal. "
+        }
+      ]
+    }
+  ]
+}

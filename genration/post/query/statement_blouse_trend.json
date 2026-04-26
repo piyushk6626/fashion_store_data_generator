@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Statement blouse trend",
+    "start_date": "2026-10-20",
+    "peak_date": "2026-10-27",
+    "end_date": "2026-10-30",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "statement blouse for women oversized bow tie neck",
+      "gender": "female"
+    },
+    {
+      "query": "women's puff sleeve statement blouse with dramatic cuffs",
+      "gender": "female"
+    },
+    {
+      "query": "women sequin statement blouse party top",
+      "gender": "female"
+    },
+    {
+      "query": "women corset style statement blouse peplum top",
+      "gender": "female"
+    },
+    {
+      "query": "statement blouse sheer mesh layering top with bold print",
+      "gender": "female"
+    },
+    {
+      "query": "statement blouse linen for women office spring workwear",
+      "gender": "female"
+    },
+    {
+      "query": "statement blouse with bold ruffles vintage style top",
+      "gender": "female"
+    },
+    {
+      "query": "statement blouse for men statement shirt with oversized collar",
+      "gender": "male"
+    },
+    {
+      "query": "men's embroidered statement blouse style button up",
+      "gender": "male"
+    },
+    {
+      "query": "unisex statement blouse long sleeve dramatic print",
+      "gender": "male"
+    }
+  ]
+}

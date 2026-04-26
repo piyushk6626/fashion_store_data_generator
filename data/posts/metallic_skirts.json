@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Metallic skirts",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Festival-Ready Metallic Skirts (The Switch-Up Styling Series)",
+      "direction_summary": "Build a tight styling sequence around metallic skirts—showing how to go from day errands to night festive in a few easy swaps. Keep the posts focused on texture, movement, and layering combos that feel current for the peak window.",
+      "example_post_concept": "A quick “from coffee to cocktails” styling video that starts with a simple tee + metallic skirt, then layers a blazer and swaps sneakers to heels—plus close-ups of the shimmer catching light.",
+      "trend_logic": "Metallic skirts typically spike around festive dates because they photograph well, move beautifully in videos, and instantly read “event-ready.” A single, repeatable styling series format (switch-ups + close-ups) matches how this trend gets shared during short peak periods.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Show a metallic skirt in 3 lighting moments (window light, flash, street lights) while you walk—text overlay: “This is why it hits in November.” End with the exact outfit you styled it with."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown: “3 tops, 1 metallic skirt” (ribbed knit, satin camisole, oversized graphic tee). Include mini photos of each combo and a one-line styling note about fit and contrast."
+        },
+        {
+          "post_idea": "GRWM: Festive night look using a metallic skirt with a cropped blazer + sleek bodysuit. Film the shimmer bounce while you adjust the waist and spin for movement shots."
+        },
+        {
+          "post_idea": "Transition reel: Start with a monochrome casual fit (metallic skirt + hoodie), then do a quick outfit swap to knit top + statement earrings. Use match cuts so the skirt stays center frame."
+        },
+        {
+          "post_idea": "Styling video: “How to stop metallic from looking too costume-y” by showing two styling tweaks—pair with a matte belt and a neutral outer layer—while the skirt remains the hero."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: Style a metallic skirt with chunky boots for a trend-forward vibe—then show the same skirt with strappy heels for a dressier finish. Keep it fast: each look gets 3 seconds of close-ups."
+        },
+        {
+          "post_idea": "Short reel shopping-style: DIY “event upgrade” showing how you add a belt, change the bag, and swap jewelry to match the metallic tone (silver vs gold). Finish with a final mirror shot walking toward the camera."
+        }
+      ]
+    }
+  ]
+}

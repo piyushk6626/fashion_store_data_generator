@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Hooded dresses",
+    "start_date": "2026-07-17",
+    "peak_date": "2026-08-07",
+    "end_date": "2026-08-29",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "hooded midi dress with drawstring",
+      "gender": "female"
+    },
+    {
+      "query": "hooded long sleeve bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "pullover hoodie dress with kangaroo pocket",
+      "gender": "female"
+    },
+    {
+      "query": "hooded sweater dress knit",
+      "gender": "female"
+    },
+    {
+      "query": "hooded wrap dress with belt",
+      "gender": "female"
+    },
+    {
+      "query": "hooded maxi dress for winter",
+      "gender": "female"
+    },
+    {
+      "query": "black hooded casual dress streetwear",
+      "gender": "female"
+    },
+    {
+      "query": "unisex hooded sweatshirt dress",
+      "gender": "male"
+    },
+    {
+      "query": "men's hooded tunic dress",
+      "gender": "male"
+    },
+    {
+      "query": "teen girls hooded skater dress",
+      "gender": "female"
+    }
+  ]
+}

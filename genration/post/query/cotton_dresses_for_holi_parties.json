@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cotton dresses for Holi parties",
+    "start_date": "2026-02-25",
+    "peak_date": "2026-03-02",
+    "end_date": "2026-03-05",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cotton Holi party dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cotton printed maxi dress for Holi",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered cotton kurta dress for Holi celebrations",
+      "gender": "female"
+    },
+    {
+      "query": "cotton A-line casual dress for Holi outing",
+      "gender": "female"
+    },
+    {
+      "query": "cotton short sleeve skater dress for Holi party",
+      "gender": "female"
+    },
+    {
+      "query": "cotton kurtis and cotton dresses set for Holi party",
+      "gender": "female"
+    },
+    {
+      "query": "men cotton printed kurta style dress for Holi",
+      "gender": "male"
+    },
+    {
+      "query": "men lightweight cotton kurta dress for Holi festival",
+      "gender": "male"
+    },
+    {
+      "query": "cotton festive tunic dress for men Holi",
+      "gender": "male"
+    },
+    {
+      "query": "kid cotton Holi party dress girl rainbow prints",
+      "gender": "female"
+    }
+  ]
+}

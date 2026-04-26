@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Velvet blazers",
+    "start_date": "2026-11-10",
+    "peak_date": "2026-11-16",
+    "end_date": "2026-11-18",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "velvet blazer men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "black velvet blazer for men tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "emerald green velvet blazer for men",
+      "gender": "male"
+    },
+    {
+      "query": "burgundy velvet blazer men for party",
+      "gender": "male"
+    },
+    {
+      "query": "velvet blazer jacket women evening wear",
+      "gender": "female"
+    },
+    {
+      "query": "short velvet blazer womens cropped",
+      "gender": "female"
+    },
+    {
+      "query": "velvet blazer with gold buttons men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet blazer double breasted men",
+      "gender": "male"
+    },
+    {
+      "query": "velvet blazer set women suit jacket and pants",
+      "gender": "female"
+    }
+  ]
+}

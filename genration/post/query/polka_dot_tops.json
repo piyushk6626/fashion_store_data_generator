@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Polka dot tops",
+    "start_date": "2026-02-14",
+    "peak_date": "2026-03-02",
+    "end_date": "2026-03-26",
+    "peak_height": 58.0,
+    "trend_type": "Random",
+    "cycle_length": 40
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "polka dot blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "polka dot button up shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "polka dot crop top women",
+      "gender": "female"
+    },
+    {
+      "query": "polka dot t shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "polka dot peplum top women",
+      "gender": "female"
+    },
+    {
+      "query": "polka dot long sleeve top women",
+      "gender": "female"
+    },
+    {
+      "query": "men polka dot shirt slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "men polka dot button down shirt casual",
+      "gender": "male"
+    },
+    {
+      "query": "men polka dot t shirt short sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "polka dot top unisex",
+      "gender": "male"
+    }
+  ]
+}

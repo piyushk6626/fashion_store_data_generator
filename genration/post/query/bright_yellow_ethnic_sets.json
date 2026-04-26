@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bright yellow ethnic sets",
+    "start_date": "2025-12-29",
+    "peak_date": "2026-01-07",
+    "end_date": "2026-01-08",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bright yellow ethnic co-ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "bright yellow kurta set for women with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "sunshine yellow embroidered ethnic two piece set women",
+      "gender": "female"
+    },
+    {
+      "query": "yellow ethnic salwar kameez set women",
+      "gender": "female"
+    },
+    {
+      "query": "bright yellow men kurta pajama set traditional",
+      "gender": "male"
+    },
+    {
+      "query": "yellow readymade festive ethnic set men",
+      "gender": "male"
+    },
+    {
+      "query": "bright yellow ethnic print co-ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "bright yellow traditional wedding guest ethnic set women",
+      "gender": "female"
+    },
+    {
+      "query": "bright yellow ethnic set for men wedding kurta",
+      "gender": "male"
+    },
+    {
+      "query": "bright yellow ethnic set kids boy girl",
+      "gender": "female"
+    }
+  ]
+}

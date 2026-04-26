@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Drop-waist dresses",
+    "start_date": "2026-08-30",
+    "peak_date": "2026-09-28",
+    "end_date": "2026-10-19",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 50
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "drop waist dress",
+      "gender": "female"
+    },
+    {
+      "query": "drop waist midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "drop waist maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "women's drop waist shift dress",
+      "gender": "female"
+    },
+    {
+      "query": "drop waist bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "drop waist sweater dress",
+      "gender": "female"
+    },
+    {
+      "query": "boho drop waist dress",
+      "gender": "female"
+    },
+    {
+      "query": "vintage style drop waist dress",
+      "gender": "female"
+    },
+    {
+      "query": "men's drop waist dress shirt style tunic",
+      "gender": "male"
+    },
+    {
+      "query": "drop waist dress outfit party night",
+      "gender": "female"
+    }
+  ]
+}

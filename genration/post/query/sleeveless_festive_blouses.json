@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sleeveless festive blouses",
+    "start_date": "2026-10-05",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-10-17",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sleeveless festive blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "holiday sleeveless top blouse with sequins",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless satin festive blouse women party wear",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless lace festive blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless floral print festive blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless embroidered festive blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "women sleeveless blouse for Christmas dinner party",
+      "gender": "female"
+    },
+    {
+      "query": "men sleeveless festive shirt blouse party top",
+      "gender": "male"
+    },
+    {
+      "query": "men sleeveless embroidered festive top",
+      "gender": "male"
+    },
+    {
+      "query": "sleeveless festive blouse for teens party top",
+      "gender": "female"
+    }
+  ]
+}

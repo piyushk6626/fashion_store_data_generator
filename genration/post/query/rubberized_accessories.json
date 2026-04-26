@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rubberized accessories",
+    "start_date": "2026-07-07",
+    "peak_date": "2026-08-01",
+    "end_date": "2026-08-21",
+    "peak_height": 76.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 45
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "rubberized belt bag crossbody",
+      "gender": "female"
+    },
+    {
+      "query": "rubberized crossbody bag water resistant look",
+      "gender": "female"
+    },
+    {
+      "query": "rubber coated leather tote bag",
+      "gender": "female"
+    },
+    {
+      "query": "rubberized phone pouch strap",
+      "gender": "female"
+    },
+    {
+      "query": "rubberized track jacket accessories set",
+      "gender": "male"
+    },
+    {
+      "query": "rubberized belt men waterproof style",
+      "gender": "male"
+    },
+    {
+      "query": "rubberized sunglasses case chain",
+      "gender": "male"
+    },
+    {
+      "query": "rubberized keychain fob holder accessory",
+      "gender": "male"
+    },
+    {
+      "query": "rubberized hair claw clip",
+      "gender": "female"
+    },
+    {
+      "query": "rubberized jewelry set rubber coating bangles necklace",
+      "gender": "female"
+    }
+  ]
+}

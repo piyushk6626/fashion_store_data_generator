@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft yellow separates",
+    "start_date": "2026-02-10",
+    "peak_date": "2026-03-04",
+    "end_date": "2026-04-05",
+    "peak_height": 63.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft yellow shirt and pants set",
+      "gender": "female"
+    },
+    {
+      "query": "soft yellow button down blouse and skirt set",
+      "gender": "female"
+    },
+    {
+      "query": "light yellow cardigan and tank top outfit",
+      "gender": "female"
+    },
+    {
+      "query": "pastel yellow knit sweater vest and trousers outfit",
+      "gender": "male"
+    },
+    {
+      "query": "soft yellow blazer and matching trousers",
+      "gender": "male"
+    },
+    {
+      "query": "soft yellow turtleneck sweater and jeans",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow co-ord set top and wide leg trousers",
+      "gender": "female"
+    },
+    {
+      "query": "light yellow linen shirt and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "pale yellow satin cami and matching trousers",
+      "gender": "female"
+    },
+    {
+      "query": "soft yellow two piece outfit for work (blouse and slacks)",
+      "gender": "female"
+    }
+  ]
+}

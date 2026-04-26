@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Eco-conscious handloom kurtas",
+    "start_date": "2026-09-06",
+    "peak_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Handloom Festive, Low-Waste Kurtas",
+      "direction_summary": "Create festive social content that spotlights eco-conscious handloom kurtas—natural fibers, slow craftsmanship, and styling for quick festive looks without waste.",
+      "example_post_concept": "A 15s transition reel from “softer than cotton” to “festive ready” featuring a handloom kurta, natural-dye details, and styling in the same frame.",
+      "trend_logic": "Handloom + eco-consciousness is a strong festive trend because it feels meaningful for celebrations and looks elevated on camera. The peak window (Sep 6–13) supports a run of outfit-led posts (styling reels, outfit breakdowns, and carousel how-tos) that are visually compelling and easy to execute.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: A 3-step GRWM where you show the handloom kurta on a hanger, zoom into weave/texture, then style it with minimal accessories for a festive ready look."
+        },
+        {
+          "post_idea": "Carousel: “Eco-first festive checklist” with 5 slides—fiber (cotton/linen/silk blend if applicable), handloom weave proof, dye mention, care tips, and a “why it’s lower waste” styling note."
+        },
+        {
+          "post_idea": "Styling video: Outfit breakdown of one eco-conscious handloom kurta styled three ways—straight-leg pants, flared bottoms, and a festive dupatta drape—showing how the same piece works for different occasions."
+        },
+        {
+          "post_idea": "Transition reel: Quick cut transitions from day event to night gathering using the same kurta—swap only footwear and dupatta/neck detailing while keeping the focus on the handloom texture."
+        },
+        {
+          "post_idea": "Reel: “Spot the craftsmanship” close-up video featuring handloom patterns, border work, and stitching—finished with a camera-friendly pose against neutral festive décor."
+        },
+        {
+          "post_idea": "Carousel: “Capsule fest” post showing 3 handloom kurtas (or 3 colors/prints) that share similar fabric weight—include mix-and-match accessory guidance to reduce buying more pieces."
+        },
+        {
+          "post_idea": "GRWM-style styling video: Add eco-conscious finishing touches—choose juttis/handcrafted footwear, natural-toned jewelry, and a lightweight dupatta—ending with a full look shot for festive photos."
+        }
+      ]
+    }
+  ]
+}

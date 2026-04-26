@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Checked midi skirts",
+    "start_date": "2026-02-09",
+    "peak_date": "2026-03-09",
+    "end_date": "2026-04-09",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "checked midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "black and white check midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "tartan checked midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "gingham checked midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "plaid checked midi skirt with slit women",
+      "gender": "female"
+    },
+    {
+      "query": "high waist checked midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "checked pleated midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "checked midi skirt men",
+      "gender": "male"
+    },
+    {
+      "query": "men's plaid midi skirt casual",
+      "gender": "male"
+    },
+    {
+      "query": "checked midi skirt for women workwear",
+      "gender": "female"
+    }
+  ]
+}

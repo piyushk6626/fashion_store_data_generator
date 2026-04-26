@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Belted shirt dresses",
+    "start_date": "2026-10-03",
+    "peak_date": "2026-10-30",
+    "end_date": "2026-11-23",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "belted shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "button front belted shirt dress midi",
+      "gender": "female"
+    },
+    {
+      "query": "tie waist belted shirt dress long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "waist belt shirt dress casual day dress",
+      "gender": "female"
+    },
+    {
+      "query": "plaid belted shirt dress with belt",
+      "gender": "female"
+    },
+    {
+      "query": "solid color belted shirt dress with waist tie",
+      "gender": "female"
+    },
+    {
+      "query": "denim belted shirt dress mini",
+      "gender": "female"
+    },
+    {
+      "query": "belted shirt dress wrap style",
+      "gender": "female"
+    },
+    {
+      "query": "men belted shirt dress overshirt dress",
+      "gender": "male"
+    },
+    {
+      "query": "unisex belted shirt dress button up midi",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cherry red accent pieces",
+    "start_date": "2026-10-16",
+    "peak_date": "2026-11-19",
+    "end_date": "2026-12-03",
+    "peak_height": 53.0,
+    "trend_type": "Random",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cherry red accent blazer for women",
+      "gender": "female"
+    },
+    {
+      "query": "cherry red accent leather jacket for men",
+      "gender": "male"
+    },
+    {
+      "query": "women cherry red stripe accent top",
+      "gender": "female"
+    },
+    {
+      "query": "men cherry red accent polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "cherry red accent pants trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "men cherry red accent chinos or dress pants",
+      "gender": "male"
+    },
+    {
+      "query": "cherry red accent shoes women (heels loafers sneakers)",
+      "gender": "female"
+    },
+    {
+      "query": "cherry red accent sneakers men",
+      "gender": "male"
+    },
+    {
+      "query": "cherry red accent bag or crossbody for women",
+      "gender": "female"
+    },
+    {
+      "query": "cherry red accent scarf or socks set unisex",
+      "gender": "male"
+    }
+  ]
+}

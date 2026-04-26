@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight festive co-ords",
+    "start_date": "2026-08-17",
+    "peak_date": "2026-08-26",
+    "end_date": "2026-08-27",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight festive co-ord set for summer women matching top and shorts",
+      "gender": "female"
+    },
+    {
+      "query": "women lightweight satin festive co-ords matching set for party",
+      "gender": "female"
+    },
+    {
+      "query": "men lightweight festive co-ord set matching shirt and trousers breathable",
+      "gender": "male"
+    },
+    {
+      "query": "unisex lightweight holiday co-ord set knit matching lounge festival set",
+      "gender": "male"
+    },
+    {
+      "query": "women sequin or shimmer lightweight co-ord set for Christmas party",
+      "gender": "female"
+    },
+    {
+      "query": "men linen blend festive co-ord set matching shirt and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "women embroidered lightweight festive co-ord set matching crop top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight occasion co-ord set for women summer wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "men lightweight festival co-ord set matching tee and cargo shorts",
+      "gender": "male"
+    },
+    {
+      "query": "kids lightweight festive co-ord set matching top and bottom party outfit",
+      "gender": "female"
+    }
+  ]
+}

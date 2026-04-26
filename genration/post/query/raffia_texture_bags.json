@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Raffia-texture bags",
+    "start_date": "2026-04-28",
+    "peak_date": "2026-06-03",
+    "end_date": "2026-07-03",
+    "peak_height": 71.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 66
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "raffia texture tote bag",
+      "gender": "female"
+    },
+    {
+      "query": "raffia woven shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "raffia crossbody bag with fringe",
+      "gender": "female"
+    },
+    {
+      "query": "raffia basket bag for summer",
+      "gender": "female"
+    },
+    {
+      "query": "men raffia texture beach bag",
+      "gender": "male"
+    },
+    {
+      "query": "raffia rattan style backpack",
+      "gender": "male"
+    },
+    {
+      "query": "raffia clutch bag for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "neutral raffia straw handbag with leather trim",
+      "gender": "female"
+    },
+    {
+      "query": "small raffia mini bag",
+      "gender": "female"
+    },
+    {
+      "query": "oversized raffia grocery tote bag",
+      "gender": "female"
+    }
+  ]
+}

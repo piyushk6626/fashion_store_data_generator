@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Corset-inspired tops",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-25",
+    "peak_height": 79.0,
+    "trend_type": "Random",
+    "cycle_length": 25
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "corset-inspired camisole tops women",
+      "gender": "female"
+    },
+    {
+      "query": "corset-style bodice top women lace up front",
+      "gender": "female"
+    },
+    {
+      "query": "corset bodysuit top with boning women",
+      "gender": "female"
+    },
+    {
+      "query": "corset-inspired ribbed knit top women",
+      "gender": "female"
+    },
+    {
+      "query": "corset look bustier top with underwire women",
+      "gender": "female"
+    },
+    {
+      "query": "corset-inspired crop top men satin lace-up",
+      "gender": "male"
+    },
+    {
+      "query": "men’s corset-style graphic top slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "corset-inspired peplum top women",
+      "gender": "female"
+    },
+    {
+      "query": "corset-inspired top for teen girls lace up",
+      "gender": "female"
+    },
+    {
+      "query": "corset-inspired wedding guest top structured bodice women",
+      "gender": "female"
+    }
+  ]
+}

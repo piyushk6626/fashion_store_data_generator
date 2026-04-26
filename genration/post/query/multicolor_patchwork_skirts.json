@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Multicolor patchwork skirts",
+    "start_date": "2026-10-11",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-10-18",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "multicolor patchwork midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "rainbow patchwork skirt A-line women",
+      "gender": "female"
+    },
+    {
+      "query": "boho multicolor patchwork maxi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "oversized multicolor patchwork skirt streetwear women",
+      "gender": "female"
+    },
+    {
+      "query": "multicolor patchwork denim skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "multicolor patchwork mini skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex multicolor patchwork skirt",
+      "gender": "male"
+    },
+    {
+      "query": "multicolor patchwork wrap skirt men",
+      "gender": "male"
+    },
+    {
+      "query": "multicolor patchwork pleated skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "multicolor patchwork skirt festival outfit kids",
+      "gender": "female"
+    }
+  ]
+}

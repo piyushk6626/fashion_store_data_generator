@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Patchwork jeans",
+    "start_date": "2026-04-27",
+    "peak_date": "2026-05-29",
+    "end_date": "2026-06-30",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "patchwork jeans men",
+      "gender": "male"
+    },
+    {
+      "query": "patchwork denim jeans women",
+      "gender": "female"
+    },
+    {
+      "query": "vintage patchwork jeans distressed",
+      "gender": "female"
+    },
+    {
+      "query": "blue patchwork straight leg jeans",
+      "gender": "male"
+    },
+    {
+      "query": "black patchwork skinny jeans",
+      "gender": "female"
+    },
+    {
+      "query": "multi color patchwork denim jeans",
+      "gender": "female"
+    },
+    {
+      "query": "patchwork ripped knee jeans",
+      "gender": "male"
+    },
+    {
+      "query": "patchwork overalls jeans style denim",
+      "gender": "male"
+    },
+    {
+      "query": "patchwork jeans high waist",
+      "gender": "female"
+    },
+    {
+      "query": "patchwork jeans kids boys",
+      "gender": "male"
+    }
+  ]
+}

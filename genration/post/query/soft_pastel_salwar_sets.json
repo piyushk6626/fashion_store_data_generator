@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft pastel salwar sets",
+    "start_date": "2026-08-16",
+    "peak_date": "2026-08-21",
+    "end_date": "2026-08-24",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft pastel salwar kameez set for women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel pink blue lilac salwar suit set with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "light pastel embroidered salwar set for festive wear women",
+      "gender": "female"
+    },
+    {
+      "query": "chiffon pastel salwar kameez with matching dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "pastel anarkali salwar suit set short sleeve women",
+      "gender": "female"
+    },
+    {
+      "query": "soft pastel cotton salwar kameez set for daily wear women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel multicolor salwar set with gota work women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel designer salwar suit set party wear women",
+      "gender": "female"
+    },
+    {
+      "query": "kids pastel salwar kameez set with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "pastel salwar kameez suit set for girls ethnic wear",
+      "gender": "female"
+    }
+  ]
+}

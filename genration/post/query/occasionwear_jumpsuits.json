@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Occasionwear jumpsuits",
+    "start_date": "2026-11-07",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 89.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "occasionwear jumpsuit for women dressy",
+      "gender": "female"
+    },
+    {
+      "query": "wedding guest jumpsuit women formal long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "men's occasion jumpsuit tailored smart casual",
+      "gender": "male"
+    },
+    {
+      "query": "evening jumpsuit women satin wide leg",
+      "gender": "female"
+    },
+    {
+      "query": "mother of the bride jumpsuit women elegant",
+      "gender": "female"
+    },
+    {
+      "query": "work occasion jumpsuit women belted jumpsuit",
+      "gender": "female"
+    },
+    {
+      "query": "summer formal jumpsuit women chiffon sleeveless",
+      "gender": "female"
+    },
+    {
+      "query": "bar style jumpsuit women one piece party outfit",
+      "gender": "female"
+    },
+    {
+      "query": "men's jumpsuit for events linen blend",
+      "gender": "male"
+    },
+    {
+      "query": "occasion jumpsuit women plus size jumpsuit",
+      "gender": "female"
+    }
+  ]
+}

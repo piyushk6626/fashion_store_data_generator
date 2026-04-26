@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Orange and saffron festive palettes",
+    "start_date": "2026-09-03",
+    "peak_date": "2026-09-10",
+    "end_date": "2026-09-13",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Saffron-to-Citrus Layering Looks",
+      "direction_summary": "Create festive outfits that shift from saffron to orange across layers—perfect for early Sept events, dinners, and holiday dinners. Focus on repeatable color blocking and styling swaps.",
+      "example_post_concept": "A styling video that starts with a saffron base (top or dress), then “builds up” with orange accessories and a final layer in burnt orange, ending with a full look reveal.",
+      "trend_logic": "Orange and saffron feel inherently festive and photogenic, and layering gradients look especially timely around pre-holiday season. This direction mirrors the trend’s peak-week energy by showing multiple look builds from the same palette.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Saffron base, orange pop” — style one outfit three ways by swapping a saffron top into a burnt-orange skirt, then adding either gold hoops or a terracotta scarf for a festive finish."
+        },
+        {
+          "post_idea": "Carousel: Outfit breakdown of 5 gradient looks (saffron → amber → orange → spice) with exact garment swaps you can copy in under 5 minutes."
+        },
+        {
+          "post_idea": "Transition reel: walk in with a saffron midi dress, then cut to a burnt-orange cardigan moment—same shoes, new palette—ending with a full orange-and-gold accessories close-up."
+        },
+        {
+          "post_idea": "Styling video: show how to layer a knit in saffron under a short orange outer layer for “festive but cozy,” with a final clip of hair + makeup done to match the warm tones."
+        },
+        {
+          "post_idea": "GRWM: “Dinner-ready in orange” — choose between two palettes (bright orange vs. muted saffron), then clip the final look with a gold belt and warm-toned nail/bag styling."
+        }
+      ]
+    },
+    {
+      "title": "Golden Spice Accessories & Texture Play",
+      "direction_summary": "Make the palette feel festive through accessories and fabric textures—think gold accents, satin sheen, ribbed knits, and warm metallic details that read “orange + saffron” on camera.",
+      "example_post_concept": "An outfit breakdown reel centered on texture: satin saffron top, ribbed orange trousers, and a gold statement accessory—ending with tight macro shots of fabric and hardware.",
+      "trend_logic": "When a palette trends, people need fast “how to wear it” cues—texture and accessory styling deliver high-impact results during the peak window and feel more distinct than repeating full outfit colorways.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown: one look shown in close-up—saffron satin against orange ribbed fabric—plus a quick overlay checklist of accessories that complete the festive vibe (gold chain, warm mini bag)."
+        },
+        {
+          "post_idea": "Carousel: “3 textures, 3 vibes” — satin/sheer for glam, knit for cozy festive, and denim/structured cotton for day-to-night, all anchored in orange + saffron."
+        },
+        {
+          "post_idea": "Styling video: demonstrate an accessory layering hack—saffron scarf + orange crossbody + gold bangles—then show the final look under warm indoor lighting for that holiday glow."
+        },
+        {
+          "post_idea": "Transition reel: start with an all-neutral outfit, then pop in orange statement earrings and a saffron lip (or matching top) to transform it into a festive orange-and-gold moment."
+        },
+        {
+          "post_idea": "Reel: “Orange + saffron on camera” — outfit test clips in different backgrounds (street vs. restaurant) to prove which shade reads best and what accessories boost the palette."
+        }
+      ]
+    }
+  ]
+}

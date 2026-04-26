@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Convertible dresses",
+    "start_date": "2026-09-29",
+    "peak_date": "2026-11-04",
+    "end_date": "2026-11-30",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "convertible wrap dress with detachable skirt panels",
+      "gender": "female"
+    },
+    {
+      "query": "2-in-1 convertible dress transform from midi to mini",
+      "gender": "female"
+    },
+    {
+      "query": "convertible maxi dress with zip-off sleeves or straps",
+      "gender": "female"
+    },
+    {
+      "query": "convertible dress with removable train for day to night",
+      "gender": "female"
+    },
+    {
+      "query": "versatile convertible bodycon dress with adjustable straps",
+      "gender": "female"
+    },
+    {
+      "query": "convertible maternity dress nursing access detachable overlay",
+      "gender": "female"
+    },
+    {
+      "query": "convertible dress for wedding guest detachable sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "convertible dress linen summer travel day-to-night",
+      "gender": "female"
+    },
+    {
+      "query": "men's convertible shirt dress zip-off layers",
+      "gender": "male"
+    },
+    {
+      "query": "unisex convertible dress adjustable wrap style",
+      "gender": "male"
+    }
+  ]
+}

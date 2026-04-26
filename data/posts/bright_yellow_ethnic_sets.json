@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Bright yellow ethnic sets",
+    "start_date": "2025-12-29",
+    "peak_date": "2026-01-07",
+    "end_date": "2026-01-08",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Saffron Festive Styling: Set + Pop Details",
+      "direction_summary": "Show how to wear bright yellow ethnic sets with bold, festive styling that feels new—mixing textures, traditional motifs, and modern accessories for an instant “wow” look.",
+      "example_post_concept": "A quick transition reel from a plain base outfit to a bright yellow ethnic set, then close-ups of gold accents, dupatta drape, and footwear swap to match the vibe.",
+      "trend_logic": "Festive trends peak around holiday wear and events; bright yellow photo pops well in reels/UGC, so showcasing “set-first” styling and detail swaps matches the real spike pattern from late Dec into early Jan.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a plain outfit, then reveal a bright yellow ethnic set with a dramatic dupatta drape; finish with 3 quick cutaways to matching bangles, earrings, and mojari/sandals."
+        },
+        {
+          "post_idea": "Carousel: “Yellow Set, 3 Ways” featuring outfit breakdown frames—(1) minimal gold jewelry, (2) layered oxidized accents, (3) glam party look with statement earrings and a sleek clutch."
+        },
+        {
+          "post_idea": "GRWM: Create an event-ready look in under 30 seconds—show how you style the neckline, tuck/adjust the top silhouette, and pin the dupatta so the yellow stays the star."
+        },
+        {
+          "post_idea": "Styling video: Texture mix test—pair the yellow set with contrasting bottoms (straight vs. flared/contrast inner) and show how the drape changes movement in front of the camera."
+        },
+        {
+          "post_idea": "Transition reel: “From daytime pooja to night dinner”—keep the yellow set identical, but switch only footwear + bag + jewelry to demonstrate how one set fits multiple festive moments."
+        }
+      ]
+    },
+    {
+      "title": "Ethnic Set Outfit Breakdown: Color-Perfect + Occasion Reads",
+      "direction_summary": "Turn the bright yellow ethnic set into a visual system: explain what makes the set look expensive (shade, fabric, fit) and how to adapt it for different festive occasions.",
+      "example_post_concept": "An outfit breakdown reel with on-screen labels pointing to the shade of yellow, seam placement, dupatta styling, and how the hem/fit flatters in movement.",
+      "trend_logic": "During peak festive days, audiences search for “how to style for events” and “what shade looks best”; breakdown-style content performs because it’s practical and highly visual.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown reel: Point-by-point on-screen—show the exact bright yellow tone, why the fabric sheen matters in photos, and how the fit at the waist/chest makes the set look tailored."
+        },
+        {
+          "post_idea": "Carousel: “Occasion Cheat Sheet”—3 slides each for pooja, family dinner, and wedding guest; include recommended jewelry color (gold vs. oxidized), dupatta styling (light drape vs. pinned), and shoe choice."
+        },
+        {
+          "post_idea": "Transition reel: “Same yellow set, different vibe”—cut from casual brunch look (soft sandals + minimal jewelry) to festive look (gold hoops + embellished clutch) while maintaining the set as the hero."
+        },
+        {
+          "post_idea": "Styling video: The dupatta experiment—try 3 ways to wear the yellow set’s dupatta (over shoulder, front drape, belted twist) and show which one flatters photos the most."
+        },
+        {
+          "post_idea": "GRWM + caption guide: Film a mirror setup where you show how you match lipstick/blush to bright yellow (warm nude vs. rosy) and finish with one statement accessory for balance."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Checked South Indian skirts",
+    "start_date": "2026-01-03",
+    "peak_date": "2026-01-11",
+    "end_date": "2026-01-13",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "checked South Indian silk skirt for women",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian chettinad checked skirt cotton saree style for women",
+      "gender": "female"
+    },
+    {
+      "query": "checked temple border South Indian skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "plaid checked South Indian half saree skirt for girls",
+      "gender": "female"
+    },
+    {
+      "query": "checked South Indian langa skirt women traditional",
+      "gender": "female"
+    },
+    {
+      "query": "checked South Indian village wear skirt women everyday",
+      "gender": "female"
+    },
+    {
+      "query": "checked South Indian maxi skirt with blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "checked South Indian skirt for festive occasions women",
+      "gender": "female"
+    },
+    {
+      "query": "men's checked South Indian dhoti-style skirt (veshti)",
+      "gender": "male"
+    },
+    {
+      "query": "unisex checked South Indian wrap skirt",
+      "gender": "female"
+    }
+  ]
+}

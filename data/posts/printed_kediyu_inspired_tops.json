@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Printed kediyu-inspired tops",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-19",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Festival Fit: Kediyu Print Layered Looks",
+      "direction_summary": "Show how printed kediyu-inspired tops can be styled for festive days—day-to-night layering, matching bottoms, and easy accessory pairings.",
+      "example_post_concept": "A quick carousel that starts with a bold printed top close-up, then shows 3 complete festive outfits (kurta-legging vibe, jeans pairing, and skirt styling) with caption overlays naming the look.",
+      "trend_logic": "Kediyu-inspired prints feel celebratory and statement-ready, and festive social content performs best when it’s presented as ready-to-wear outfit formulas. Layering + complete looks creates a clear, repeatable trend story around the peak window (Oct 9–19).",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a top close-up (print details + fabric texture), then do a 3-step “Festive Layer” transition—top with matching bottom, then add dupatta-style scarf, then finish with statement earrings."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: Slide 1 is the printed kediyu-inspired top; slide 2 shows the best bottom options (wide-leg pants/leggings); slide 3 shows footwear + a mini-bag pick; slide 4 is the full mirror shot."
+        },
+        {
+          "post_idea": "GRWM reel (60s): “From errands to evening” with the same printed top—clip on a belt/waist chain, swap from flats to heels, and style with a light festive stole."
+        },
+        {
+          "post_idea": "Styling video: Demonstrate 2 hem-length styling tricks—tuck/half-tuck the top into bottoms and show how it changes the silhouette in quick cuts."
+        },
+        {
+          "post_idea": "Transition reel: Film the printed top on a hanger, then show it on-body with (1) straight pants + (2) pleated skirt, using the same accessories so viewers can copy the look."
+        }
+      ]
+    },
+    {
+      "title": "Print Play: Color-Block & Occassion Pairing",
+      "direction_summary": "Focus on how to wear the prints correctly—matching color tones, choosing neutral bottoms, and styling for different festive moments (pooja, dinner, street celebrations).",
+      "example_post_concept": "A transition reel that starts with “Don’t hide the print” advice through visuals: neutral base + bold print top + one color-matched accent, then ends with a full outfit shot for each occasion.",
+      "trend_logic": "Printed garments trend through “print mastery” content—viewers want confident pairing rules. This direction makes the trend feel interactive and collectible by turning the print into a color-coding system during a high-visibility festive period.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Pick your print mood” with 4 outfit cards—each card shows the top paired with a neutral bottom and one accent color taken directly from the print (top-to-earring match)."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: Use split-screen—left side shows the top with a plain cami underneath; right side shows it worn solo—then show which neckline layering looks more festive."
+        },
+        {
+          "post_idea": "Styling video: Show a “neutral bottom formula” with 3 fast options (black leggings, cream pants, denim) and keep the camera on the print so viewers can judge the match instantly."
+        },
+        {
+          "post_idea": "GRWM: “Pooja-ready” version of the printed top—add a long skirt or straight pants, tie a scarf at the shoulder, and finish with bangles; include a close-up of the print near the neckline."
+        },
+        {
+          "post_idea": "Transition reel: “Day street → dinner” by changing only accessories—same printed kediyu-inspired top, swap sandals to embellished heels and switch from small stud earrings to statement jhumkas."
+        }
+      ]
+    }
+  ]
+}

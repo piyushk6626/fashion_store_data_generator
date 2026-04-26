@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Casual-festive fusion wear",
+    "start_date": "2026-08-17",
+    "peak_date": "2026-08-23",
+    "end_date": "2026-08-24",
+    "peak_height": 89.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Casual-festive layering + statement sneakers",
+      "direction_summary": "Build outfits that feel festival-ready but stay comfy and wearable: casual silhouettes, one festive element (sparkle, bold print, metallic mini accessory), and easy footwear. Show the “fusion” in motion—day-to-night swaps, layering tricks, and styling in quick visuals.",
+      "example_post_concept": "A transition reel where the creator starts with a plain tee + jeans, then adds a festive sequin/metallic layer and swaps to statement sneakers, ending with accessories styled for evening vibes.",
+      "trend_logic": "Around peak week, “festive but casual” demand spikes because people want looks for events without full formal styling. Layering + one bold festive touch mirrors real shopping behavior, and sneaker-forward styling is highly shareable and easy for audiences to copy.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Create a transition reel: hoodie + denim shorts in the first scene, then add a sparkly bomber/vest and switch to metallic sneakers for the final shot. End with a quick overlay: “casual-festive fusion in 10 seconds.”"
+        },
+        {
+          "post_idea": "Post a carousel outfit breakdown titled “One festive piece, three ways”—use the same base (tank/tee + jeans) and show different festive add-ons: sequined bag, patterned scarf, and a metallic belt. Include swipeable captions with exact styling steps."
+        },
+        {
+          "post_idea": "Do a GRWM for late-afternoon plans: start with a graphic tee tucked into relaxed trousers, then layer a lightweight chiffon overlay for a soft festive look. Finish with statement sneakers + layered bangles/watch."
+        },
+        {
+          "post_idea": "Share a styling video: show how to turn everyday basics into event wear with accessories only—add a glitter headband, mini crossbody, and rhinestone hoops while keeping the outfit casual. Use split-screen ‘before/after’ frames."
+        },
+        {
+          "post_idea": "Make an outfit breakdown reel focused on textures: pair a casual knit with a festival satin skirt (or slip-style midi) and style a casual denim jacket on top. Show close-ups of how the fabrics catch light."
+        },
+        {
+          "post_idea": "Create a “festival uniform” transition reel: white tee + cargo pants → same outfit with a bold print shirt worn open + metallic belt bag. Keep the sneakers on throughout to emphasize the casual-festive fusion."
+        },
+        {
+          "post_idea": "Post a short styling video for day-to-night: start with an oversized button-up worn casual over a tee, then swap it to a more structured look by belting it and adding a sparkly accessory. Show the final full look with a quick mirror walk."
+        }
+      ]
+    }
+  ]
+}

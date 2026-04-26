@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Organza dupattas",
+    "start_date": "2026-03-13",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-03-20",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Festive Organza Dupatta Styling Series",
+      "direction_summary": "A 7-day, peak-season styling drop focused on organza dupattas—how they add glow, texture, and “event-ready” movement to simple outfits. Each post shows a distinct way to drape, tie, or layer for celebrations.",
+      "example_post_concept": "Create a day-by-day reel carousel: “Organza Dupatta Glow-Up—7 Ways for Holi/Weekend Festivities (Mar 13–20).” Start with a plain base outfit, then transform it with different organza drapes and finishing details.",
+      "trend_logic": "Organza dupattas fit the festive cycle because they instantly elevate looks with lightweight shimmer, crisp texture, and visible drape movement in motion videos. Short, repeatable styling variations (front knot, side pin, back trail, layered sheer stack, belt-style tuck) match how audiences engage with weekly trend content and save-worthy transformations.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Show a plain kurta set in one frame, then do a quick transition to an organza dupatta draped over the shoulder with a crisp corner drop—finish by flicking the fabric to highlight its airy movement."
+        },
+        {
+          "post_idea": "Carousel (Outfit Breakdown): 4-step guide to the “pinned side drape”—where to place the pin, how to keep one edge structured, and what dupatta length looks best for festive photos."
+        },
+        {
+          "post_idea": "GRWM: Prep for a function using an organza dupatta with contrasting border—demonstrate how to align the border at the waist and adjust the fold so it frames the neckline neatly."
+        },
+        {
+          "post_idea": "Styling video/transition reel: Start with a simple monochrome outfit and add the same organza dupatta three ways—front wrap, half-back trail, and low-knot—each cut shows a different vibe (soft, glam, minimal)."
+        },
+        {
+          "post_idea": "Reel: “Layer check”—dress up a basic co-ord by layering an organza dupatta over a solid scarf/contrast stole; show close-ups of texture and then full look for a festive runway feel."
+        },
+        {
+          "post_idea": "Carousel: 5 micro-details that make organza look expensive—tuck at the elbow, corner pin placement, fold direction, matching earrings, and styling the dupatta ends for a clean silhouette."
+        },
+        {
+          "post_idea": "Outfit breakdown video: Show how to style an organza dupatta with a belt-style tuck (over one shoulder, under a belt or waist tie) for a modern festive look—end with a turn-around shot for fabric flow."
+        }
+      ]
+    }
+  ]
+}

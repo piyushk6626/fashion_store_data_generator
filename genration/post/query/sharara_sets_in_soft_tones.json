@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sharara sets in soft tones",
+    "start_date": "2026-03-03",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-03-15",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft tone sharara set for women pastel shades",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered sharara suit set in nude pink and beige",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cotton sharara set in soft colors for everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "pastel organza sharara set with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "minimal solid color sharara set in cream and sage green",
+      "gender": "female"
+    },
+    {
+      "query": "festive shalwar kameez sharara set in muted tones",
+      "gender": "female"
+    },
+    {
+      "query": "designer sharara set in soft tones for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "sharara pants set with matching kurti in soft neutral shades",
+      "gender": "female"
+    },
+    {
+      "query": "soft tone sharara set for teenagers pastel festive outfit",
+      "gender": "female"
+    },
+    {
+      "query": "soft tones sharara set for women summer party (two piece)",
+      "gender": "female"
+    }
+  ]
+}

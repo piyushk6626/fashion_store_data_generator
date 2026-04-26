@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Luxe black-and-gold looks",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-13",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "black and gold sequin dress evening party",
+      "gender": "female"
+    },
+    {
+      "query": "men's black and gold velvet blazer luxury",
+      "gender": "male"
+    },
+    {
+      "query": "black gold satin slip dress with gold accents",
+      "gender": "female"
+    },
+    {
+      "query": "black and gold baroque style top women",
+      "gender": "female"
+    },
+    {
+      "query": "black and gold cocktail jumpsuit satin",
+      "gender": "female"
+    },
+    {
+      "query": "men's black gold embroidered dress shirt",
+      "gender": "male"
+    },
+    {
+      "query": "black and gold statement belt luxury fashion",
+      "gender": "male"
+    },
+    {
+      "query": "black and gold patterned silk scarf gift",
+      "gender": "male"
+    },
+    {
+      "query": "women's black and gold long sleeve bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "unisex black and gold luxury candlelight festival outfit",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Detachable-sleeve tops",
+    "start_date": "2026-09-17",
+    "peak_date": "2026-10-08",
+    "end_date": "2026-10-24",
+    "peak_height": 53.0,
+    "trend_type": "Random",
+    "cycle_length": 37
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "detachable sleeve top with buttons",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeves blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeve sweater top women",
+      "gender": "female"
+    },
+    {
+      "query": "convertible top detachable sleeve cardigan women",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeve shirt for men",
+      "gender": "male"
+    },
+    {
+      "query": "detachable sleeve polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "detachable sleeve tunic top",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeve mock neck top",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeve crop top",
+      "gender": "female"
+    },
+    {
+      "query": "detachable sleeve bodysuit top",
+      "gender": "female"
+    }
+  ]
+}

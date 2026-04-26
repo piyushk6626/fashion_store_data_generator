@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "trend": "Traditional half-saree inspiration",
+    "start_date": "2025-12-31",
+    "peak_date": "2026-01-06",
+    "end_date": "2026-01-09",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "direction_count": 1,
+  "cycle_length": 9,
+  "generated_post_count": 9,
+  "directions": [
+    {
+      "title": "Festive Half-Saree Remix: Modern Traditional",
+      "direction_summary": "Create a tight series that shows how to style a traditional half-saree look for festive season using modern silhouettes, coordinated accessories, and easy re-wear styling. Focus on practical visual transformations from “classic” to “new-age festive.”",
+      "example_post_concept": "A short reel that starts with a traditional half-saree drape and quickly transitions (cuts on-beat) into three modern festive variations, ending with a full outfit reveal and close-ups of the border/pleats.",
+      "trend_logic": "Half-saree inspiration is inherently festive, highly visual (drape, border, pleats), and perfect for fast, punchy format content like reels, outfit breakdowns, and transitions. The week-long peak window (Dec 31–Jan 9) aligns with New Year/harvest/family function outfits, where people actively search for ready-to-copy looks and styling tricks.",
+      "post_count": 9,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Half-saree in 5 looks” with frame-by-frame outfit breakdown—classic drape, skirt-style wrap, belt-accented waist, statement dupatta layering, and festive blouse variation. Add quick text overlays on each frame naming the styling move."
+        },
+        {
+          "post_idea": "Reel (transition reel): Start with a simple half-saree drape, then show 3 quick edits—swap blouse with puff sleeves, tuck in the pallu for a cleaner waistline, and style with a modern choker. End with a front-facing mirror shot."
+        },
+        {
+          "post_idea": "GRWM: “Festive half-saree in 10 minutes” showing blouse prep, pallu placement, pleat adjustment, and how to set the right border alignment. Include close-up inserts of stitching/fit for easy shopping confidence."
+        },
+        {
+          "post_idea": "Outfit breakdown video: Point out how to choose a complementary color theme (temple gold + deep jewel, or red + antique green) and show the exact pairing with earrings, bangles, and footwear. Keep it to one complete look with clear on-screen labels."
+        },
+        {
+          "post_idea": "Styling video: “Border styling hacks” where you demonstrate three ways to wear the same half-saree—border as the highlight (center drape), border as a diagonal accent (angled pallu), and border over one shoulder for a photo-ready look."
+        },
+        {
+          "post_idea": "Reel: “Traditional half-saree vs modern half-saree” side-by-side split screen—same saree piece, two different styling directions (one more traditional with classic jewelry, one more modern with sleek earrings and a minimal hair accessory)."
+        },
+        {
+          "post_idea": "Carousel: “Jewelry placement guide for half-saree” featuring 6 frames that show earring + hair combo, where to place bangles, and how to balance a statement blouse neckline. Include a final full look frame for each jewelry set."
+        },
+        {
+          "post_idea": "Outfit breakdown: Show how to style the half-saree for a family function—where to keep the blouse fitted, how high to position the waist fold, and what purse/ponytail/braid works best. Use quick cuts and annotation arrows."
+        },
+        {
+          "post_idea": "Reel: “3 festive footwear pairings” styled with the half-saree—heels for dinner vibes, embellished kolhapuri flats for daytime functions, and strappy sandals for photos. Show each pair with a mini spin and a close-up of the hem/border."
+        }
+      ]
+    }
+  ]
+}

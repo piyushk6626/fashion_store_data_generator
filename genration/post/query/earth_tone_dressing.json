@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Earth-tone dressing",
+    "start_date": "2026-09-11",
+    "peak_date": "2026-10-01",
+    "end_date": "2026-10-21",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 40
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "earth tone clothing women beige brown olive outfits",
+      "gender": "female"
+    },
+    {
+      "query": "earth tone dressing men casual neutral outfit ideas",
+      "gender": "male"
+    },
+    {
+      "query": "women linen set earth tone dress pants matching sets",
+      "gender": "female"
+    },
+    {
+      "query": "men suede jacket in earth tones brown tan casual outerwear",
+      "gender": "male"
+    },
+    {
+      "query": "olive green knitwear women earth tone sweater dress",
+      "gender": "female"
+    },
+    {
+      "query": "men camel corduroy pants earth tone smart casual",
+      "gender": "male"
+    },
+    {
+      "query": "women rust terracotta maxi dress earth tone boho",
+      "gender": "female"
+    },
+    {
+      "query": "unisex earth tone wardrobe essentials neutral basics",
+      "gender": "male"
+    },
+    {
+      "query": "men earth tone workwear chinos jacket layering outfit",
+      "gender": "male"
+    },
+    {
+      "query": "women earth tone trench coat beige tan outfit",
+      "gender": "female"
+    }
+  ]
+}

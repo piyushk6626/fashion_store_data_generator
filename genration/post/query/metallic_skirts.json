@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Metallic skirts",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "metallic midi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "silver metallic pencil skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "rose gold sequin metallic mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "gold metallic pleated skirt",
+      "gender": "female"
+    },
+    {
+      "query": "iridescent metallic long skirt",
+      "gender": "female"
+    },
+    {
+      "query": "metallic wrap skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "metallic satin skirt with sheen",
+      "gender": "female"
+    },
+    {
+      "query": "men's metallic skirt",
+      "gender": "male"
+    },
+    {
+      "query": "metallic reflective skirt streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "metallic skirt outfit party wear",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Temple-border sarees",
+    "start_date": "2026-10-11",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-10-21",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "temple border saree with gold zari work",
+      "gender": "female"
+    },
+    {
+      "query": "temple border silk saree for festive wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "temple border banarasi saree with contrast pallu",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian temple border saree cotton silk",
+      "gender": "female"
+    },
+    {
+      "query": "temple border organza saree with zari motifs",
+      "gender": "female"
+    },
+    {
+      "query": "temple border saree in bright colors for party wear",
+      "gender": "female"
+    },
+    {
+      "query": "temple border saree black with gold temple motifs",
+      "gender": "female"
+    },
+    {
+      "query": "temple border saree for bridesmaid wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "temple border saree plain body with temple lace border",
+      "gender": "female"
+    },
+    {
+      "query": "temple border saree for women office festive look",
+      "gender": "female"
+    }
+  ]
+}

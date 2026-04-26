@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Denim-on-denim sets",
+    "start_date": "2026-05-08",
+    "peak_date": "2026-05-26",
+    "end_date": "2026-06-27",
+    "peak_height": 58.0,
+    "trend_type": "Random",
+    "cycle_length": 50
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "denim on denim set men",
+      "gender": "male"
+    },
+    {
+      "query": "women denim matching set jacket and jeans",
+      "gender": "female"
+    },
+    {
+      "query": "denim co-ord set button up shirt and jeans",
+      "gender": "male"
+    },
+    {
+      "query": "double denim set women blue wash top and jeans",
+      "gender": "female"
+    },
+    {
+      "query": "black denim on denim set men jacket jeans combo",
+      "gender": "male"
+    },
+    {
+      "query": "light wash denim on denim outfit set women",
+      "gender": "female"
+    },
+    {
+      "query": "oversized denim shirt and jeans set men",
+      "gender": "male"
+    },
+    {
+      "query": "sustainable denim on denim set women",
+      "gender": "female"
+    },
+    {
+      "query": "kids denim on denim matching set jacket jeans",
+      "gender": "female"
+    },
+    {
+      "query": "denim two piece set trucker jacket and jeans women",
+      "gender": "female"
+    }
+  ]
+}

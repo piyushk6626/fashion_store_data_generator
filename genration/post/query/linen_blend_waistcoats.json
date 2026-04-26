@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Linen-blend waistcoats",
+    "start_date": "2026-02-14",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-04-06",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "linen blend waistcoat for men",
+      "gender": "male"
+    },
+    {
+      "query": "linen blend waistcoat vest slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight linen blend waistcoat in beige",
+      "gender": "male"
+    },
+    {
+      "query": "linen blend waistcoat smart casual summer",
+      "gender": "male"
+    },
+    {
+      "query": "linen blend tailoring waistcoat single breasted",
+      "gender": "male"
+    },
+    {
+      "query": "women's linen blend waistcoat vest",
+      "gender": "female"
+    },
+    {
+      "query": "linen blend waistcoat cropped vest women",
+      "gender": "female"
+    },
+    {
+      "query": "linen blend waistcoat dressy for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "linen blend waistcoat in navy or blue for men",
+      "gender": "male"
+    },
+    {
+      "query": "linen blend waistcoat set with matching trousers",
+      "gender": "male"
+    }
+  ]
+}

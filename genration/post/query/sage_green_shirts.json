@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sage green shirts",
+    "start_date": "2026-02-02",
+    "peak_date": "2026-03-05",
+    "end_date": "2026-03-29",
+    "peak_height": 63.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sage green t-shirts for men",
+      "gender": "male"
+    },
+    {
+      "query": "sage green crewneck t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "sage green button up shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "sage green short sleeve shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "sage green linen shirt men summer",
+      "gender": "male"
+    },
+    {
+      "query": "sage green cotton shirt women casual",
+      "gender": "female"
+    },
+    {
+      "query": "sage green polo shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "sage green long sleeve shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "sage green oversized shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "sage green shirt bundle men women",
+      "gender": "female"
+    }
+  ]
+}

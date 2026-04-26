@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pleated midi skirts with boots",
+    "start_date": "2026-09-13",
+    "peak_date": "2026-10-03",
+    "end_date": "2026-10-24",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pleated midi skirt with boots women",
+      "gender": "female"
+    },
+    {
+      "query": "black pleated midi skirt ankle boots outfit",
+      "gender": "female"
+    },
+    {
+      "query": "brown pleated midi skirt knee high boots",
+      "gender": "female"
+    },
+    {
+      "query": "wrap pleated midi skirt with riding boots",
+      "gender": "female"
+    },
+    {
+      "query": "high waisted pleated midi skirt combat boots",
+      "gender": "female"
+    },
+    {
+      "query": "pleated midi skirt chelsea boots women",
+      "gender": "female"
+    },
+    {
+      "query": "pleated midi skirt with chunky boots fall outfit",
+      "gender": "female"
+    },
+    {
+      "query": "long pleated midi skirt with over the knee boots",
+      "gender": "female"
+    },
+    {
+      "query": "men's pleated midi skirt with boots",
+      "gender": "male"
+    },
+    {
+      "query": "unisex pleated midi skirt with leather boots",
+      "gender": "male"
+    }
+  ]
+}

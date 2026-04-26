@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bengali-style draped sarees",
+    "start_date": "2026-10-10",
+    "peak_date": "2026-10-18",
+    "end_date": "2026-10-21",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Bengali style draped saree with temple border for women",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali drape saree with thick zari work traditional look",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali style saree draping for wedding and festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "Bengal handloom draped saree in cotton with traditional border",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali saree with organza silk drape and delicate embellishments",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali style casual draped saree for daily wear women",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali style saree for bride mother of bride elegant drape",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali draped saree in bright silk colors for party wear",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali traditional draped saree for elderly women comfortable fabric",
+      "gender": "female"
+    },
+    {
+      "query": "Bengali style draped saree blouse set saree with matching fall",
+      "gender": "female"
+    }
+  ]
+}

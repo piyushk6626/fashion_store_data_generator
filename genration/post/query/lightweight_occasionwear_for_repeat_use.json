@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight occasionwear for repeat use",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-14",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight occasionwear set for repeat wear",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight wedding guest outfit rewearable",
+      "gender": "female"
+    },
+    {
+      "query": "breathable semi formal outfit for repeat use",
+      "gender": "male"
+    },
+    {
+      "query": "packable lightweight dinner party shirt and trousers set",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle resistant lightweight dress for multiple occasions",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight linen blend blazer for events and rewear",
+      "gender": "male"
+    },
+    {
+      "query": "reusable occasion jumpsuit lightweight and breathable",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight midi dress with removable accessories for rewear",
+      "gender": "female"
+    },
+    {
+      "query": "easy-care lightweight shirt dress suitable for occasions",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight formal wear chinos and blazer outfit for events",
+      "gender": "male"
+    }
+  ]
+}

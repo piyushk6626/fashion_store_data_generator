@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tie-front cardigans",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-28",
+    "end_date": "2026-03-04",
+    "peak_height": 52.0,
+    "trend_type": "Random",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tie front cardigan sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "front tie cropped cardigan women",
+      "gender": "female"
+    },
+    {
+      "query": "tie waist cardigan wrap style sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "tie front long cardigan women",
+      "gender": "female"
+    },
+    {
+      "query": "tie front knit cardigan with buttons women",
+      "gender": "female"
+    },
+    {
+      "query": "tie front cardigan sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "men's tie waist cardigan sweater",
+      "gender": "male"
+    },
+    {
+      "query": "front tie cardigan wrap sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "tie front cardigan for work casual unisex",
+      "gender": "male"
+    },
+    {
+      "query": "tie front cardigan beach cover up women",
+      "gender": "female"
+    }
+  ]
+}

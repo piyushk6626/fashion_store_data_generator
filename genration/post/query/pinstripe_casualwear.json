@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pinstripe casualwear",
+    "start_date": "2026-04-18",
+    "peak_date": "2026-05-16",
+    "end_date": "2026-06-17",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pinstripe casual trousers for men",
+      "gender": "male"
+    },
+    {
+      "query": "pinstripe chino pants men casual",
+      "gender": "male"
+    },
+    {
+      "query": "pinstripe blazer casualwear men",
+      "gender": "male"
+    },
+    {
+      "query": "women pinstripe blazer for casual wear",
+      "gender": "female"
+    },
+    {
+      "query": "pinstripe button up shirt casual men",
+      "gender": "male"
+    },
+    {
+      "query": "women pinstripe dress shirt casual office",
+      "gender": "female"
+    },
+    {
+      "query": "pinstripe casual set matching shirt and pants",
+      "gender": "male"
+    },
+    {
+      "query": "pinstripe casualwear co-ord set blazer and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "pinstripe casual overshirt jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "pinstripe casualwear shoes and clothing mens outfit",
+      "gender": "male"
+    }
+  ]
+}

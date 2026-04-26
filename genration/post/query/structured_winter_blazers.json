@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Structured winter blazers",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-02-01",
+    "end_date": "2026-02-23",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 50
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "structured winter blazer for men",
+      "gender": "male"
+    },
+    {
+      "query": "women's tailored winter blazer with padded shoulders",
+      "gender": "female"
+    },
+    {
+      "query": "warm wool blend structured blazer for men",
+      "gender": "male"
+    },
+    {
+      "query": "double breasted winter blazer tailored fit women",
+      "gender": "female"
+    },
+    {
+      "query": "quilted lining structured blazer for cold weather",
+      "gender": "female"
+    },
+    {
+      "query": "water resistant structured winter blazer men",
+      "gender": "male"
+    },
+    {
+      "query": "oversized structured winter blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "classic structured wool blazer for winter office wear men",
+      "gender": "male"
+    },
+    {
+      "query": "longline structured winter blazer with belt women",
+      "gender": "female"
+    },
+    {
+      "query": "mens smart casual structured winter blazer in navy",
+      "gender": "male"
+    }
+  ]
+}

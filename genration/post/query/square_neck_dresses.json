@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Square-neck dresses",
+    "start_date": "2026-10-06",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-12-10",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 65
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "square neck mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neckline midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck fit and flare dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck formal dress for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "square neck maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck ribbed knit dress",
+      "gender": "female"
+    },
+    {
+      "query": "square neck sweater dress",
+      "gender": "female"
+    },
+    {
+      "query": "men's square neck shirt dress",
+      "gender": "male"
+    }
+  ]
+}

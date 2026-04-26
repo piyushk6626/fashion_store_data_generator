@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Comfortable home-puja outfits",
+    "start_date": "2026-09-04",
+    "peak_date": "2026-09-11",
+    "end_date": "2026-09-12",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "comfortable home puja kurti sets for women",
+      "gender": "female"
+    },
+    {
+      "query": "soft cotton kurta pajama for home puja men",
+      "gender": "male"
+    },
+    {
+      "query": "women's ethnic lounge wear for puja at home kurtas",
+      "gender": "female"
+    },
+    {
+      "query": "men's simple cotton home wear for pooja ganesh puja",
+      "gender": "male"
+    },
+    {
+      "query": "comfortable home puja saree with soft fabric",
+      "gender": "female"
+    },
+    {
+      "query": "women's matching co-ord set for pooja at home (kurti with pants)",
+      "gender": "female"
+    },
+    {
+      "query": "men's traditional sleeveless/half sleeve kurta for home puja",
+      "gender": "male"
+    },
+    {
+      "query": "kids home puja outfit comfortable cotton kurti",
+      "gender": "female"
+    },
+    {
+      "query": "unisex comfortable home puja dress kurta style",
+      "gender": "male"
+    },
+    {
+      "query": "plus size comfortable puja kurti for women at home",
+      "gender": "female"
+    }
+  ]
+}

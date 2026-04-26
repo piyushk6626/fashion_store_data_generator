@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Visible layering camis",
+    "start_date": "2026-04-22",
+    "peak_date": "2026-05-11",
+    "end_date": "2026-06-04",
+    "peak_height": 52.0,
+    "trend_type": "Random",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "visible layering camisole for women",
+      "gender": "female"
+    },
+    {
+      "query": "layering cami tops sheer look women",
+      "gender": "female"
+    },
+    {
+      "query": "mesh camisole for layering under shirts women",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed camis for layering visible tank women",
+      "gender": "female"
+    },
+    {
+      "query": "spaghetti strap camisole layering top men",
+      "gender": "male"
+    },
+    {
+      "query": "basic layering cami tank top men",
+      "gender": "male"
+    },
+    {
+      "query": "thin strap camisole for layering under button down men",
+      "gender": "male"
+    },
+    {
+      "query": "visible layering tank cami set two layer women",
+      "gender": "female"
+    },
+    {
+      "query": "y2k visible layering camis women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton layering camisole longline visible under tees unisex",
+      "gender": "male"
+    }
+  ]
+}

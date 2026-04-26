@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Athleisure-style commuter outfits",
+    "start_date": "2026-07-20",
+    "peak_date": "2026-08-09",
+    "end_date": "2026-08-30",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men athleisure commuter outfit sets hoodie joggers sneakers",
+      "gender": "male"
+    },
+    {
+      "query": "women athleisure commute outfit leggings oversized sweatshirt crossbody",
+      "gender": "female"
+    },
+    {
+      "query": "athleisure workday commuter look womens jogger pants knit top",
+      "gender": "female"
+    },
+    {
+      "query": "men travel commuter athleisure outfit quarter zip joggers",
+      "gender": "male"
+    },
+    {
+      "query": "women athleisure commuter dress with sneakers sporty casual",
+      "gender": "female"
+    },
+    {
+      "query": "men athleisure commuter chinos tech fabric polo jacket",
+      "gender": "male"
+    },
+    {
+      "query": "unisex athleisure commuter backpack friendly sneakers outfit",
+      "gender": "female"
+    },
+    {
+      "query": "men minimal athleisure commuter outfit monochrome tracksuit",
+      "gender": "male"
+    },
+    {
+      "query": "women athleisure commuter outfit fleece jacket bike shorts or leggings",
+      "gender": "female"
+    },
+    {
+      "query": "men street to office athleisure commuter outfit bomber jacket joggers",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Puff-sleeve tops",
+    "start_date": "2026-02-26",
+    "peak_date": "2026-03-20",
+    "end_date": "2026-04-10",
+    "peak_height": 65.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "puff sleeve top for women short sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "women satin puff sleeve blouse",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve peplum top women",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle puff sleeve shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve corset top women",
+      "gender": "female"
+    },
+    {
+      "query": "off shoulder puff sleeve top women",
+      "gender": "female"
+    },
+    {
+      "query": "men puff sleeve button up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "linen puff sleeve top men",
+      "gender": "male"
+    },
+    {
+      "query": "puff sleeve maternity top",
+      "gender": "female"
+    },
+    {
+      "query": "kids puff sleeve top",
+      "gender": "female"
+    }
+  ]
+}

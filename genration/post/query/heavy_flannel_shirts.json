@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Heavy flannel shirts",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-23",
+    "end_date": "2026-02-27",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 57
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "heavyweight flannel button up shirts for men",
+      "gender": "male"
+    },
+    {
+      "query": "men's thick flannel plaid shirt jacket overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "women's heavyweight flannel shirt plaid button down",
+      "gender": "female"
+    },
+    {
+      "query": "plus size heavy flannel shirt dress",
+      "gender": "female"
+    },
+    {
+      "query": "unisex heavy flannel overshirt thick brushed cotton",
+      "gender": "male"
+    },
+    {
+      "query": "long sleeve heavy plaid flannel shirt for men regular fit",
+      "gender": "male"
+    },
+    {
+      "query": "women's flannel shacket heavy thickness sherpa lined",
+      "gender": "female"
+    },
+    {
+      "query": "men's heavy flannel workwear shirt rugged style",
+      "gender": "male"
+    },
+    {
+      "query": "boys heavyweight flannel plaid long sleeve shirt",
+      "gender": "male"
+    },
+    {
+      "query": "girls heavy flannel button down shirt plaid",
+      "gender": "female"
+    }
+  ]
+}

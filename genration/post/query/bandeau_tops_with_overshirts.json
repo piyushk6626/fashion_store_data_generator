@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bandeau tops with overshirts",
+    "start_date": "2026-04-27",
+    "peak_date": "2026-05-21",
+    "end_date": "2026-06-25",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bandeau top with oversized shirt layering",
+      "gender": "female"
+    },
+    {
+      "query": "bandeau top under overshirt outfit",
+      "gender": "female"
+    },
+    {
+      "query": "cropped bandeau top and overshirt set",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed bandeau top with button-up overshirt",
+      "gender": "female"
+    },
+    {
+      "query": "silk bandeau top with linen overshirt",
+      "gender": "female"
+    },
+    {
+      "query": "black bandeau top and denim overshirt layering",
+      "gender": "female"
+    },
+    {
+      "query": "white bandeau top with casual overshirt women",
+      "gender": "female"
+    },
+    {
+      "query": "overshirt over bandeau top for summer festival",
+      "gender": "female"
+    },
+    {
+      "query": "men bandeau top with overshirt layering",
+      "gender": "male"
+    },
+    {
+      "query": "unisex bandeau top and overshirt streetwear",
+      "gender": "male"
+    }
+  ]
+}

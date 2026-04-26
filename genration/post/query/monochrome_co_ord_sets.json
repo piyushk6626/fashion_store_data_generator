@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Monochrome co-ord sets",
+    "start_date": "2026-09-09",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-11-09",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 61
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "monochrome co-ord set two piece outfit",
+      "gender": "female"
+    },
+    {
+      "query": "black and white co ord set matching top and bottom",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist monochrome co-ord set short sleeve shirt and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "monochrome co-ord set knitwear matching set",
+      "gender": "female"
+    },
+    {
+      "query": "grey monochrome co ord set hoodie and joggers",
+      "gender": "male"
+    },
+    {
+      "query": "neutral tone monochrome co ord set satin camisole and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome co-ord set blazer and trousers matching set",
+      "gender": "male"
+    },
+    {
+      "query": "monochrome co-ord set wrap top and skirt two piece",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome co-ord set women lounge matching set sets",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome co ord set men matching overshirt and pants",
+      "gender": "male"
+    }
+  ]
+}

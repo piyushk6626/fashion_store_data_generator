@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight flared lehengas",
+    "start_date": "2026-10-06",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-19",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight flared lehenga choli for women",
+      "gender": "female"
+    },
+    {
+      "query": "airy net flared lehenga set with blouse",
+      "gender": "female"
+    },
+    {
+      "query": "short flared lehenga skirt lightweight for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered lightweight flared lehenga for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "pastel lightweight flared lehenga for summer wedding",
+      "gender": "female"
+    },
+    {
+      "query": "sequin work lightweight flared lehenga choli",
+      "gender": "female"
+    },
+    {
+      "query": "silk blend lightweight flared lehenga for bridal functions",
+      "gender": "female"
+    },
+    {
+      "query": "organza or georgette flared lehenga set women",
+      "gender": "female"
+    },
+    {
+      "query": "designer lightweight flare lehenga for party season",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight flared lehenga for women in plus size",
+      "gender": "female"
+    }
+  ]
+}

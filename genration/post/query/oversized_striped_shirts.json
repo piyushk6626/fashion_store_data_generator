@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Oversized striped shirts",
+    "start_date": "2026-04-30",
+    "peak_date": "2026-05-24",
+    "end_date": "2026-06-12",
+    "peak_height": 48.0,
+    "trend_type": "Random",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "oversized striped button-down shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "women's oversized striped shirt long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "oversized striped poplin shirt unisex",
+      "gender": "male"
+    },
+    {
+      "query": "oversized navy and white striped shirt",
+      "gender": "male"
+    },
+    {
+      "query": "oversized red and white striped shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "oversized striped t-shirt shirt hybrid",
+      "gender": "male"
+    },
+    {
+      "query": "oversized horizontal striped shirt for men streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "oversized vertical striped shirt women relaxed fit",
+      "gender": "female"
+    },
+    {
+      "query": "oversized striped shirt office casual",
+      "gender": "female"
+    },
+    {
+      "query": "oversized striped shirt men summer breathable",
+      "gender": "male"
+    }
+  ]
+}

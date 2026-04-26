@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sleeveless blazers",
+    "start_date": "2026-04-06",
+    "peak_date": "2026-05-06",
+    "end_date": "2026-06-12",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 67
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sleeveless blazer vest for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's sleeveless blazer jacket formal",
+      "gender": "male"
+    },
+    {
+      "query": "linen sleeveless blazer for summer women",
+      "gender": "female"
+    },
+    {
+      "query": "cut-out sleeveless blazer top women",
+      "gender": "female"
+    },
+    {
+      "query": "tailored sleeveless blazer office wear women",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist sleeveless blazer cardigan men",
+      "gender": "male"
+    },
+    {
+      "query": "boutique longline sleeveless blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "cropped sleeveless blazer jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "sleeveless blazer with button front women",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless blazer set jacket vest for men",
+      "gender": "male"
+    }
+  ]
+}

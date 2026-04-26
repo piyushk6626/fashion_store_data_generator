@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Organza dupattas",
+    "start_date": "2026-03-13",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-03-20",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "organza dupatta for women online",
+      "gender": "female"
+    },
+    {
+      "query": "organza dupatta with sequins border women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight organza dupatta for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "pastel organza dupatta for wedding guest women",
+      "gender": "female"
+    },
+    {
+      "query": "printed organza dupatta for kurti and saree layering",
+      "gender": "female"
+    },
+    {
+      "query": "sheer organza dupatta with embroidered work women",
+      "gender": "female"
+    },
+    {
+      "query": "organza dupatta in bright colors for party wear women",
+      "gender": "female"
+    },
+    {
+      "query": "organza dupatta for kids girls special occasion",
+      "gender": "female"
+    },
+    {
+      "query": "organza dupatta for men (men's stole)",
+      "gender": "male"
+    },
+    {
+      "query": "organza dupatta style scarf for men formal wear",
+      "gender": "male"
+    }
+  ]
+}

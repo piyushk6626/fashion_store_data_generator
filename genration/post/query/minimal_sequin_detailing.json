@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal sequin detailing",
+    "start_date": "2026-03-13",
+    "peak_date": "2026-03-21",
+    "end_date": "2026-03-22",
+    "peak_height": 92.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal sequin detail top women",
+      "gender": "female"
+    },
+    {
+      "query": "small sequin embroidery blouse evening wear women",
+      "gender": "female"
+    },
+    {
+      "query": "minimal sequin cardigan for women",
+      "gender": "female"
+    },
+    {
+      "query": "subtle sequin tank top women",
+      "gender": "female"
+    },
+    {
+      "query": "minimal sequin detailing dress midi women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight minimal sequin jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "men's minimal sequin shirt for night out",
+      "gender": "male"
+    },
+    {
+      "query": "subtle sequin crewneck sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "minimal sequin detailing party trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "unisex minimal sequin accent hoodie",
+      "gender": "male"
+    }
+  ]
+}

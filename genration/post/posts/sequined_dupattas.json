@@ -1,0 +1,73 @@
+{
+  "trend": {
+    "trend": "Sequined dupattas",
+    "start_date": "2026-10-10",
+    "peak_date": "2026-10-20",
+    "end_date": "2026-10-23",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "direction_count": 2,
+  "cycle_length": 13,
+  "generated_post_count": 13,
+  "directions": [
+    {
+      "title": "Dupatta Layering Moments (How to Wear It)",
+      "direction_summary": "Short-form and carousel content showing sequined dupattas as the hero—how to drape, layer, and style them for festive days without overthinking.",
+      "example_post_concept": "A transition reel that shows the same outfit upgraded 3 ways by changing only the sequined dupatta drape (front fall, side sweep, shoulder-cocoon).",
+      "trend_logic": "Sequined dupattas spike around festive peaks because people search “how to style,” “best drape,” and “looks in minutes.” Layering-focused concepts feel trend-native and generate saves.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM reel: drape a sequined dupatta in a front-fall style, then pin/adjust in quick cuts so the sparkle hits as you move. End with a quick look-at-the-camera twirl for texture proof."
+        },
+        {
+          "post_idea": "Carousel (5 slides): “3 ways to drape a sequined dupatta” with close-up diagrams—one side-sweep, one over-the-shoulder, one wrapped layered look. Each slide shows a different neckline/outfit pairing."
+        },
+        {
+          "post_idea": "Styling video: show how to balance a heavily sequined dupatta with a simple solid kurta + minimal earrings; start with a plain look, then add dupatta and record the before/after."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: take an easy festive set (straight kurta or kurta + pants) and explain how to position the dupatta so it frames the waist and elongates the silhouette—mark adjustments on-screen."
+        },
+        {
+          "post_idea": "Transition reel: start with the dupatta worn low and heavy, then switch to a lighter side-sweep drape; overlay text: “More length” vs “More glow.”"
+        },
+        {
+          "post_idea": "Reel close-up: “sequins in motion” montage—walk, sit, and turn while the dupatta catches light; add captions pointing out which stitch/edge design makes it look more premium."
+        },
+        {
+          "post_idea": "Carousel: “Festival day to night—same dupatta, different vibe” showing morning pooja look vs evening dinner look by changing only blouse/inner top color and footwear."
+        }
+      ]
+    },
+    {
+      "title": "Occasion-Specific Sparkle (Realistic Festive Styling)",
+      "direction_summary": "Content tailored to festive calendars—small, practical styling recipes for functions like pooja, sangeet, family dinner—so sequined dupattas feel doable, not costume-y.",
+      "example_post_concept": "A reel series where each function gets a 10-second styling recipe using the same sequined dupatta: pooja (soft drape), sangeet (side sweep), dinner (wrapped edge + statement earrings).",
+      "trend_logic": "Festive fashion trends convert best when they map to occasions people are planning for. Sequined dupattas are inherently photogenic, so function-based styling creates repeat engagement and clear saves.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Pooja-ready in 30 seconds” using a sequined dupatta—show a gentle drape, toned-down makeup, and how to tuck the edge neatly so it stays comfortable and tidy."
+        },
+        {
+          "post_idea": "Outfit breakdown: create a Sangeet look by pairing the sequined dupatta with a darker kurta/indo-western top; show which side to keep the sparkle concentrated for camera flashes."
+        },
+        {
+          "post_idea": "Styling video: “Family dinner comfort styling” — demonstrate how to wear a sequined dupatta with breathable inner wear (solid cami/kurta) and add only one pop accessory (bangle or earrings)."
+        },
+        {
+          "post_idea": "Carousel (4 slides): “How to make sequins look expensive” with practical swaps—matte bottom wear, clean hairline/part, and matching clutch tones; each slide includes one quick styling tip + visual."
+        },
+        {
+          "post_idea": "Transition reel: switch between two dupatta vibes—sequined dupatta styled as a shoulder-cape vs as a light wrap (less coverage). Keep everything else constant to highlight the change."
+        },
+        {
+          "post_idea": "GRWM: “First time wearing a sequined dupatta” — show how to prevent slipping (pin placement points), then finish with footwear and a quick final spin check for coverage and comfort."
+        }
+      ]
+    }
+  ]
+}

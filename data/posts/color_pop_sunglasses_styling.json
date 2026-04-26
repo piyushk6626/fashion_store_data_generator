@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Color-pop sunglasses styling",
+    "start_date": "2026-02-20",
+    "peak_date": "2026-03-02",
+    "end_date": "2026-03-04",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Sunglasses as the Main Character",
+      "direction_summary": "Make color-pop sunglasses the hero piece and build quick outfits around them, using bold accessories and simple silhouettes for maximum impact.",
+      "example_post_concept": "A fast-cut reel where each outfit starts with one pair of bright sunglasses (lime, cherry, cobalt) and the camera “zooms out” to reveal the full look.",
+      "trend_logic": "Color-pop eyewear is a natural festive focal point—people want instant styling wins for events, vacations, and spring street moments, which drives repeatable, highly visual content.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: start with the sunglasses on your face, then snap-cut to 3 outfit pairings that match the lens color with one supporting item (bag/scarf/nail color). End with a quick mirror turn so the frame pops on camera."
+        },
+        {
+          "post_idea": "Carousel: “One frame, six looks” — each slide shows the sunglasses plus a single style upgrade (graphic tee + satin skirt, knit set, denim + statement belt) focused on color coordination."
+        },
+        {
+          "post_idea": "Transition reel: you switch one clothing element at a time (top color, then bottom color, then shoe color) while keeping the same sunglasses—caption the exact color-matching rule you used."
+        },
+        {
+          "post_idea": "Styling video: show how to balance bright frames with a neutral base—white tee, light wash denim, minimal jewelry—then layer one playful accessory that echoes the sunglasses color."
+        },
+        {
+          "post_idea": "Outfit breakdown: “What to wear when the shades are loud” — outfit shows sunglasses-first styling with monochrome clothing, then one contrasting pop in your bag or socks for a clean festive look."
+        },
+        {
+          "post_idea": "GRWM: set your sunglasses, then build the look in under 30 seconds—choose earrings that match the frame tone, pick a hair accessory, and finish with a lip color that complements the lens."
+        }
+      ]
+    },
+    {
+      "title": "Color-Block & Festival Energy",
+      "direction_summary": "Lean into festive, playful color-blocking by matching sunglasses with coordinated (or intentionally contrasting) accessories—think hair clips, bags, nails, and lightweight summer layers.",
+      "example_post_concept": "A styling video outdoors: sunglasses in hand, then you place matching mini accessories (clip, tote, nail color) to create a full festival-ready color story.",
+      "trend_logic": "This trend peaks around late Feb–early Mar when people ramp up spring plans—festival energy + color-blocking generates shareable “look at this color combo” moments.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Styling video: create a matching mini set—sunglasses + tote + nail color—then show the full outfit in one continuous take so the color story feels cohesive and celebratory."
+        },
+        {
+          "post_idea": "Carousel: “Contrast the frames” — each slide shows bold sunglasses with a deliberately opposite color accessory (purple shades + chartreuse bag, orange shades + blue scarf) and a full-body photo."
+        },
+        {
+          "post_idea": "Reel: quick color-swap challenge—same base outfit, swap only sunglasses color and one accessory to match (belt or hair clip). Use text overlays for the exact shade pairing."
+        },
+        {
+          "post_idea": "Outfit breakdown: spotlight the “festival uniform” — bright sunglasses + crochet/mesh layer + solid shorts/skirt—then zoom in on how the frame ties the whole look together."
+        },
+        {
+          "post_idea": "Transition reel: go from day-to-night by switching accessories only—keep sunglasses, change bag, add a brighter lip, and swap to sleek shoes for an evening spring vibe."
+        },
+        {
+          "post_idea": "GRWM for a sunny day plan: style your hair (clip/headband) to match the sunglasses, then add a lightweight statement layer (satin shirt or cropped knit) to keep the color-pop front and center."
+        }
+      ]
+    }
+  ]
+}

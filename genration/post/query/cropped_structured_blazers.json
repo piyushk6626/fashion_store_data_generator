@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cropped structured blazers",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-10-02",
+    "end_date": "2026-10-29",
+    "peak_height": 66.0,
+    "trend_type": "Random",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cropped structured blazer jacket",
+      "gender": "female"
+    },
+    {
+      "query": "short tailored structured blazer",
+      "gender": "female"
+    },
+    {
+      "query": "cropped boxy blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "cropped power blazer with shoulder pads",
+      "gender": "female"
+    },
+    {
+      "query": "cropped fitted blazer with lapels",
+      "gender": "female"
+    },
+    {
+      "query": "men's cropped tailored blazer structured",
+      "gender": "male"
+    },
+    {
+      "query": "short structured blazer for men",
+      "gender": "male"
+    },
+    {
+      "query": "cropped semi formal blazer jacket",
+      "gender": "female"
+    },
+    {
+      "query": "cropped structured blazer in black",
+      "gender": "female"
+    },
+    {
+      "query": "cropped structured blazer in cream/beige",
+      "gender": "female"
+    }
+  ]
+}

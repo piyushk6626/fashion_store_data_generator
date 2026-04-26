@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Monochrome ethnic dressing",
+    "start_date": "2026-11-02",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-14",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "monochrome ethnic kurta set women black and white",
+      "gender": "female"
+    },
+    {
+      "query": "black white monochrome bandhani kurti dress women",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome ethnic co-ord set women embroidered",
+      "gender": "female"
+    },
+    {
+      "query": "men monochrome ethnic kurta pajama black white set",
+      "gender": "male"
+    },
+    {
+      "query": "white black block print ethnic shirt women monochrome",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome ethnic saree black and white silk look",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome ethnic long maxi dress with tribal print",
+      "gender": "female"
+    },
+    {
+      "query": "men monochrome ethnic waistcoat with kurta black white",
+      "gender": "male"
+    },
+    {
+      "query": "monochrome ethnic tunic dress women straight fit",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome ethnic casual set men short kurta linen",
+      "gender": "male"
+    }
+  ]
+}

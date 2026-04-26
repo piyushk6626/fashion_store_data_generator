@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "trend": "Sibling color-coordinated outfits",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-20",
+    "end_date": "2026-08-21",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "direction_count": 1,
+  "cycle_length": 9,
+  "generated_post_count": 9,
+  "directions": [
+    {
+      "title": "Sibling Match Moment (Same Palette, Different Pieces)",
+      "direction_summary": "Post sibling pairs wearing color-coordinated looks that feel “instant cute” and festive—same palette, coordinated accessories, and clear outfit differences.",
+      "example_post_concept": "A transition reel of two siblings entering the frame on beat, both in matching colors but different silhouettes, with quick text overlays labeling the palette and key styling choices.",
+      "trend_logic": "Color-matched sibling styling is a repeatable festive visual trend: it’s instantly recognizable, highly shareable for back-to-school/late-summer events, and works in fast edit formats (transitions, GRWM, breakdowns) because the color story is the hook.",
+      "post_count": 9,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: two siblings walk in from opposite sides wearing the same color palette (e.g., sage + cream), then do a synchronized twirl with on-screen hex color tags."
+        },
+        {
+          "post_idea": "Carousel: “Outfit formula for sibling matching” with 5 slides showing different pieces in the same colors—top swap, shoe swap, accessory swap—so it’s easy to recreate."
+        },
+        {
+          "post_idea": "GRWM: each sibling gets 10 seconds to style their look from the same color set; end with a side-by-side photo and a caption CTA: “Which combo would you copy?”"
+        },
+        {
+          "post_idea": "Transition reel: quick cuts of two similar-toned outfits (navy + cobalt / blush + rose) as text reads “Same vibe, different fit” over each scene."
+        },
+        {
+          "post_idea": "Outfit breakdown video: zoom in on coordinated details—matching hair accessories, belt color, bag shade, and socks—while showing the full sibling outfits in frame."
+        },
+        {
+          "post_idea": "Styling video: one sibling starts with a basic tee + jeans, the other mirrors the color with a different silhouette (dress vs. shirt) to show coordination without twins-y sameness."
+        },
+        {
+          "post_idea": "Before/after reel: start with “almost matching” (off-tone) then reveal the corrected version using color-boost swaps (lip/neck scarf/shoes) to lock the palette."
+        },
+        {
+          "post_idea": "Photo set with text overlays: “3 festive sibling color pairs” (mint + white, lilac + grey, terracotta + cream) featuring matching accessories and slightly different outfits."
+        },
+        {
+          "post_idea": "Reel: a mini challenge—siblings race to find the same color in different garments (hoodie, skirt, trousers) from a rack; final shot is the coordinated pair on a clean background."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Vintage-inspired denim jackets",
+    "start_date": "2026-09-18",
+    "peak_date": "2026-10-12",
+    "end_date": "2026-11-16",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "vintage style denim jacket men distressed wash",
+      "gender": "male"
+    },
+    {
+      "query": "women's vintage-inspired cropped denim jacket light wash",
+      "gender": "female"
+    },
+    {
+      "query": "retro trucker denim jacket vintage wash men",
+      "gender": "male"
+    },
+    {
+      "query": "women's vintage denim jacket oversized fit",
+      "gender": "female"
+    },
+    {
+      "query": "men vintage denim jacket sherpa lined trucker",
+      "gender": "male"
+    },
+    {
+      "query": "women vintage-inspired denim jacket with fringe hem",
+      "gender": "female"
+    },
+    {
+      "query": "vintage inspired black denim jacket men regular fit",
+      "gender": "male"
+    },
+    {
+      "query": "women vintage denim jacket with embroidery and patches",
+      "gender": "female"
+    },
+    {
+      "query": "kids vintage-inspired denim jacket age 4-14",
+      "gender": "male"
+    },
+    {
+      "query": "unisex vintage denim jacket classic blue washed",
+      "gender": "female"
+    }
+  ]
+}

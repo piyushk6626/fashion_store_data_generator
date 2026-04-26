@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "White cotton maxi dresses",
+    "start_date": "2026-04-04",
+    "peak_date": "2026-05-05",
+    "end_date": "2026-06-02",
+    "peak_height": 61.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "white cotton maxi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton tiered maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white gauze cotton maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton sundress maxi length",
+      "gender": "female"
+    },
+    {
+      "query": "white embroidered cotton maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton wrap maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton smocked waist maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white linen-cotton blend maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton maxi dress beach vacation",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton maxi dress boys unisex",
+      "gender": "male"
+    }
+  ]
+}

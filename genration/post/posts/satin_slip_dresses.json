@@ -1,0 +1,73 @@
+{
+  "trend": {
+    "trend": "Satin slip dresses",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-13",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "direction_count": 2,
+  "cycle_length": 13,
+  "generated_post_count": 13,
+  "directions": [
+    {
+      "title": "Glow-Up Festive Slips",
+      "direction_summary": "Show satin slip dresses styled for holiday moments—party, dinner, and going-out—with quick, high-visual styling steps that feel instantly shoppable.",
+      "example_post_concept": "A fast reel: satin slip + accessories snap-on visuals (sparkly belt, statement earrings) with a “day-to-night” overlay as the look changes.",
+      "trend_logic": "Festive cycles peak around mid-November, and satin slip dresses naturally signal “holiday glow.” Content that demonstrates instant transformation (day-to-night, mini styling swaps) matches how this trend typically spreads in social feeds.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a plain satin slip, then cut to 3 quick accessory swaps (choker + hoops, satin scarf tie, mini shoulder bag) while text highlights “festive in 10 seconds.”"
+        },
+        {
+          "post_idea": "Carousel: “3 party ways to wear the same satin slip”—post 1 with strappy heels, post 2 with sleek boots, post 3 with a cropped blazer—each slide shows outfit details close-up."
+        },
+        {
+          "post_idea": "GRWM: Satin slip dress + shimmery liner + slick hair tutorial, ending with a front/back dress twirl clip to spotlight the drape and sheen."
+        },
+        {
+          "post_idea": "Transition reel: Clip 1 shows the slip worn loose with a cardigan; clip 2 cinches with a satin belt; clip 3 adds bold lip + earrings—final frame is the full going-out look."
+        },
+        {
+          "post_idea": "Styling video: “How to make a slip dress look expensive”—use simple shots of switching to a pointed-toe heel, adding a structured clutch, and tucking a corner under the bra line."
+        },
+        {
+          "post_idea": "Outfit breakdown: Show how to layer the satin slip under a long coat—close-ups on collar peeks, hem alignment, and a quick “belt or no belt” comparison."
+        },
+        {
+          "post_idea": "Reel: Night-out lighting test—film the satin slip under warm indoor lights, then under flash to show how the fabric catches glow in photos."
+        }
+      ]
+    },
+    {
+      "title": "Layer & Lounge (But Make It Cute)",
+      "direction_summary": "Lean into the satin slip as a base piece—styling it for cozy festive weekends and gifting-friendly holiday looks with practical layer formulas.",
+      "example_post_concept": "A styling video that swaps outer layers (cardigan, cropped jacket, robe-like layer) over the same satin slip, ending with a “gift-ready” pose and outfit list.",
+      "trend_logic": "As the trend peaks, followers seek repeatable formulas: what to wear for dinners, errands, and holiday gatherings. Satin slips are perfect for layering content because the sheen stays visually interesting even with different outerwear.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown: “Slip dress + knit layer” reel—show a cardigan buttoned two ways and a half-tuck option to change the silhouette without changing the dress."
+        },
+        {
+          "post_idea": "Carousel: “Weekend festive capsule”—one satin slip shown with (1) oversized sweater, (2) cropped leather jacket, (3) tailored vest—each slide includes one budget accessory pick."
+        },
+        {
+          "post_idea": "GRWM: Quick glam with comfort—satin slip + comfy hair clip + ballet flats, then final cut with heels for the dinner plan (split-screen before/after)."
+        },
+        {
+          "post_idea": "Transition reel: Start with a satin slip styled as lingerie-vibe (robe layer on top), then flip to a fully public look by adding a blazer and structured bag."
+        },
+        {
+          "post_idea": "Styling video: “How to style it for daytime holiday events”—pair with a chunky coat and simple gold hoops, then show the hem length standing vs walking."
+        },
+        {
+          "post_idea": "Reel: Gift guide spin—film the satin slip on a mannequin, then on-body with 3 size/fit checkpoints (bra strap coverage, waist drape, skirt fall) to reduce decision fatigue."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sporty side-stripe pants",
+    "start_date": "2026-10-11",
+    "peak_date": "2026-10-30",
+    "end_date": "2026-11-20",
+    "peak_height": 62.0,
+    "trend_type": "Random",
+    "cycle_length": 40
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sporty side stripe track pants men",
+      "gender": "male"
+    },
+    {
+      "query": "women's side stripe jogger pants",
+      "gender": "female"
+    },
+    {
+      "query": "athletic track pants with contrast side stripes",
+      "gender": "male"
+    },
+    {
+      "query": "women's performance side stripe sweatpants",
+      "gender": "female"
+    },
+    {
+      "query": "retro sporty side stripe pants vintage style",
+      "gender": "female"
+    },
+    {
+      "query": "men's adidas style side stripe track pants",
+      "gender": "male"
+    },
+    {
+      "query": "unisex side stripe windbreaker pants",
+      "gender": "female"
+    },
+    {
+      "query": "kids sporty side stripe pants",
+      "gender": "male"
+    },
+    {
+      "query": "plus size side stripe track pants women",
+      "gender": "female"
+    },
+    {
+      "query": "black and white side stripe casual track pants",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Washed black denim looks",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-29",
+    "end_date": "2026-03-02",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "washed black denim jeans men",
+      "gender": "male"
+    },
+    {
+      "query": "women washed black denim skinny jeans",
+      "gender": "female"
+    },
+    {
+      "query": "men washed black denim jacket overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "women washed black denim trucker jacket",
+      "gender": "female"
+    },
+    {
+      "query": "washed black denim straight leg jeans",
+      "gender": "male"
+    },
+    {
+      "query": "washed black denim wide leg jeans women",
+      "gender": "female"
+    },
+    {
+      "query": "black washed denim cargo pants men",
+      "gender": "male"
+    },
+    {
+      "query": "women black washed denim shorts high waisted",
+      "gender": "female"
+    },
+    {
+      "query": "washed black denim button up shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "washed black denim skirt women",
+      "gender": "female"
+    }
+  ]
+}

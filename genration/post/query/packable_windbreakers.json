@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Packable windbreakers",
+    "start_date": "2026-07-22",
+    "peak_date": "2026-08-11",
+    "end_date": "2026-09-09",
+    "peak_height": 70.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "packable windbreaker jacket lightweight",
+      "gender": "male"
+    },
+    {
+      "query": "men's packable rain windbreaker with hood",
+      "gender": "male"
+    },
+    {
+      "query": "women's packable windbreaker jacket water resistant",
+      "gender": "female"
+    },
+    {
+      "query": "packable windbreaker running jacket packable",
+      "gender": "male"
+    },
+    {
+      "query": "women's packable windbreaker for travel foldable",
+      "gender": "female"
+    },
+    {
+      "query": "unisex packable windbreaker lightweight shell",
+      "gender": "female"
+    },
+    {
+      "query": "mens compact packable windbreaker spring fall",
+      "gender": "male"
+    },
+    {
+      "query": "women packable windbreaker jacket breathable athletic",
+      "gender": "female"
+    },
+    {
+      "query": "kids packable windbreaker jacket",
+      "gender": "male"
+    },
+    {
+      "query": "plus size packable windbreaker jacket lightweight",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Fringe-detail jackets",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-10-30",
+    "end_date": "2026-11-25",
+    "peak_height": 58.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "fringe detail leather jacket",
+      "gender": "female"
+    },
+    {
+      "query": "fringe trim denim jacket",
+      "gender": "female"
+    },
+    {
+      "query": "boho fringe suede jacket",
+      "gender": "female"
+    },
+    {
+      "query": "fringe jacket with shearling lining",
+      "gender": "female"
+    },
+    {
+      "query": "men's fringe suede jacket",
+      "gender": "male"
+    },
+    {
+      "query": "men's fringe denim jacket trucker style",
+      "gender": "male"
+    },
+    {
+      "query": "fringe bomber jacket",
+      "gender": "male"
+    },
+    {
+      "query": "black fringe biker jacket",
+      "gender": "female"
+    },
+    {
+      "query": "tassel fringe jacket festival outfit",
+      "gender": "female"
+    },
+    {
+      "query": "kids fringe denim jacket",
+      "gender": "female"
+    }
+  ]
+}

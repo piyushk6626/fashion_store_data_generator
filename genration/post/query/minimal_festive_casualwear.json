@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal festive casualwear",
+    "start_date": "2026-02-20",
+    "peak_date": "2026-02-27",
+    "end_date": "2026-03-01",
+    "peak_height": 71.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal festive casualwear outfits",
+      "gender": "female"
+    },
+    {
+      "query": "minimal festive casual shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "men's minimal festive casual polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "neutral toned minimal holiday casual set",
+      "gender": "male"
+    },
+    {
+      "query": "minimal festive casual dressy casual top women",
+      "gender": "female"
+    },
+    {
+      "query": "men's minimalist festive casual chinos and shirt combo",
+      "gender": "male"
+    },
+    {
+      "query": "minimal festive casual knit sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "minimal festive casual bomber jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "minimal festive casual loungewear set unisex",
+      "gender": "male"
+    },
+    {
+      "query": "minimal festive casual sneakers and outfit for holiday",
+      "gender": "female"
+    }
+  ]
+}

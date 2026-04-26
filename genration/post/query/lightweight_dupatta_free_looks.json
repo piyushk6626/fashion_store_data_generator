@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight dupatta-free looks",
+    "start_date": "2026-02-12",
+    "peak_date": "2026-02-22",
+    "end_date": "2026-02-23",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight dupatta-free salwar suit set for women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton kurti with matching palazzo no dupatta summer set women",
+      "gender": "female"
+    },
+    {
+      "query": "anarkali suit without dupatta lightweight breathable",
+      "gender": "female"
+    },
+    {
+      "query": "georgette kurta set dupatta free for office wear women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered kurta set without dupatta for festive day looks",
+      "gender": "female"
+    },
+    {
+      "query": "men kurta pajama set without dupatta lightweight fabric",
+      "gender": "male"
+    },
+    {
+      "query": "linen kurta set no dupatta breathable summer ethnic wear",
+      "gender": "male"
+    },
+    {
+      "query": "minimal ethnic co-ord set kurta top with straight pants no dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "short kurta set without dupatta for college and casual wear",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight fusion ethnic outfit dupatta-free maxi dress with leggings",
+      "gender": "female"
+    }
+  ]
+}

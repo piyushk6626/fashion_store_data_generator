@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Crinkled texture dresses",
+    "start_date": "2026-06-20",
+    "peak_date": "2026-07-19",
+    "end_date": "2026-08-18",
+    "peak_height": 59.0,
+    "trend_type": "Random",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "crinkled texture midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkled seersucker style dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkle fabric wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkled linen look dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkle gauze maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkled texture shirt dress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkled texture summer sundress",
+      "gender": "female"
+    },
+    {
+      "query": "crinkled texture dress with puff sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "men's crinkled texture shirt dress",
+      "gender": "male"
+    },
+    {
+      "query": "unisex crinkled texture midi dress",
+      "gender": "male"
+    }
+  ]
+}

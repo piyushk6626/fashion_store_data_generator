@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Zebra print skirts",
+    "start_date": "2026-09-21",
+    "peak_date": "2026-10-07",
+    "end_date": "2026-10-26",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 35
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "zebra print midi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print maxi skirt boho",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print pencil skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print A-line skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print satin slip skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print wrap skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print pleated skirt",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print skirt with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "zebra print skirt unisex",
+      "gender": "male"
+    }
+  ]
+}

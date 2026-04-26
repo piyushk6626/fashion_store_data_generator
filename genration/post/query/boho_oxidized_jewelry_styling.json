@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Boho oxidized-jewelry styling",
+    "start_date": "2026-10-10",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-18",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "boho oxidized silver jewelry set layered necklace and earrings",
+      "gender": "female"
+    },
+    {
+      "query": "oxidized bohemian statement necklace vintage tribal style",
+      "gender": "female"
+    },
+    {
+      "query": "boho oxidized hoop earrings oxidized silver look",
+      "gender": "female"
+    },
+    {
+      "query": "boho oxidized jewelry rings stack set",
+      "gender": "female"
+    },
+    {
+      "query": "men's boho oxidized silver bracelet leather cord",
+      "gender": "male"
+    },
+    {
+      "query": "oxidized boho anklets layered with charms",
+      "gender": "female"
+    },
+    {
+      "query": "boho oxidized jewelry styling for festival look",
+      "gender": "female"
+    },
+    {
+      "query": "boho oxidized gold-tone jewelry layered pendant necklace",
+      "gender": "female"
+    },
+    {
+      "query": "oxidized boho jewelry bundle wholesale style mix and match",
+      "gender": "female"
+    },
+    {
+      "query": "unisex boho oxidized jewelry necklace and bracelet set",
+      "gender": "male"
+    }
+  ]
+}

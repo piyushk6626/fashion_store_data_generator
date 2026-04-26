@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Embroidered jackets",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Festive Embroidery Styling Breakdowns",
+      "direction_summary": "Show how to wear embroidered jackets for holiday season moments—day-to-night, casual to party—using quick, specific outfit formulas that feel effortless.",
+      "example_post_concept": "A styling video that starts with “one jacket, three vibes” and cuts to outfit close-ups: denim + tee, satin slip + boots, and matching set energy with the embroidery as the hero.",
+      "trend_logic": "Embroidery reads instantly festive in the November window (pre-holiday build-up to peak), and audiences love fast, visual outfit swaps they can copy the same day. This direction matches the trend’s bursty nature by delivering multiple ready-to-wear looks around the same statement piece.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Post an outfit breakdown reel: embroidered jacket + plain white tee + straight-leg jeans, then swap to a knit dress and knee-high boots in the next cut (keep the embroidery centered in frame)."
+        },
+        {
+          "post_idea": "Make a carousel titled “3 Party Looks from One Jacket”: show each slide with a close-up of the stitching (red/green details), plus the full fit styling formula in the caption."
+        },
+        {
+          "post_idea": "Run a GRWM video where you pin the jacket as the hero over a simple base outfit, then reveal the final look with jewelry placement that matches the embroidery color palette."
+        },
+        {
+          "post_idea": "Do a transition reel: “from dinner walk to drinks” by changing only the bottom half (jeans → sleek trousers) while the embroidered jacket stays on for a consistent hero shot."
+        },
+        {
+          "post_idea": "Create a styling video specifically for everyday festive: embroidered jacket worn open over a hoodie or sweater, then fast-cut to belted styling to show how the embroidery elevates casual layers."
+        },
+        {
+          "post_idea": "Post a mini lookbook with 4 outfit variations on-screen (cameras pan across the embroidered motifs): leather skirt + tights, corduroy pants, chunky knit + sneakers, and a matching knit set."
+        }
+      ]
+    },
+    {
+      "title": "How It’s Made: Embroidery Detail Content",
+      "direction_summary": "Lean into the craftsmanship and texture—show the embroidery up close, how it flatters movement, and simple care/tips so viewers feel confident buying and wearing it.",
+      "example_post_concept": "A slow-motion close-up reel where the camera tracks the embroidered patterns as you turn, then ends with the jacket being styled on a hanger/close fit for structure and drape.",
+      "trend_logic": "During festive peaks, audiences seek “statement detail” content they can admire and share. Embroidered jackets are inherently photogenic (texture + motifs), so detail-first posts perform well and differentiate from generic outfit content.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Film a macro reel: swipe across the embroidered stitches with on-screen text like “raised thread + crisp lines,” then pull back to show the full jacket silhouette."
+        },
+        {
+          "post_idea": "Post an outfit breakdown carousel called “Texture Test”: each slide shows a different fabric pairing (denim, satin, knit) to highlight how the embroidery pops against each material."
+        },
+        {
+          "post_idea": "Create a transition reel that starts with the jacket flat on a bed, then shows it on-body with a 360 spin—caption: “watch the embroidery move as you walk.”"
+        },
+        {
+          "post_idea": "Make a styling video: show where to place a scarf or bag so it doesn’t cover the main embroidery panel (use quick hands-on demos with close-ups)."
+        },
+        {
+          "post_idea": "Do a “fit check + closure test” reel: zip/button the jacket on camera, then compare how the embroidery looks when closed vs worn open over layers."
+        },
+        {
+          "post_idea": "Post a short care-focused reel (but still aesthetic): demonstrate brushing lint off the embroidered area and show it under bright light so the stitches look fresh after wear. "
+        }
+      ]
+    }
+  ]
+}

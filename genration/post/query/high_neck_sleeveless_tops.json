@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "High-neck sleeveless tops",
+    "start_date": "2026-05-07",
+    "peak_date": "2026-06-02",
+    "end_date": "2026-07-01",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "high neck sleeveless top women",
+      "gender": "female"
+    },
+    {
+      "query": "turtleneck sleeveless tank top women",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed high neck sleeveless bodysuit",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless mock neck top women",
+      "gender": "female"
+    },
+    {
+      "query": "high neck sleeveless blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "high neck sleeveless crop top casual women",
+      "gender": "female"
+    },
+    {
+      "query": "high neck sleeveless top men",
+      "gender": "male"
+    },
+    {
+      "query": "mock neck sleeveless tank top men",
+      "gender": "male"
+    },
+    {
+      "query": "high neck sleeveless compression top men",
+      "gender": "male"
+    },
+    {
+      "query": "high neck sleeveless top for layering base layer",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Mock-neck fitted tees",
+    "start_date": "2026-01-03",
+    "peak_date": "2026-01-19",
+    "end_date": "2026-02-19",
+    "peak_height": 64.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "mock neck fitted t-shirt long sleeve for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's mock neck fitted tee slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed mock neck fitted t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "mock neck base layer fitted tee men",
+      "gender": "male"
+    },
+    {
+      "query": "mock neck fitted tee short sleeve women",
+      "gender": "female"
+    },
+    {
+      "query": "mock neck fitted t-shirt black slim fit male",
+      "gender": "male"
+    },
+    {
+      "query": "mock neck fitted tee in 2 pack women",
+      "gender": "female"
+    },
+    {
+      "query": "mock neck fitted t-shirt in stretch cotton blend",
+      "gender": "female"
+    },
+    {
+      "query": "mock neck fitted t-shirt for layering under blazer men",
+      "gender": "male"
+    },
+    {
+      "query": "mock neck fitted tee kids boys girls",
+      "gender": "male"
+    }
+  ]
+}

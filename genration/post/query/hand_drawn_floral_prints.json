@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Hand-drawn floral prints",
+    "start_date": "2026-02-25",
+    "peak_date": "2026-03-30",
+    "end_date": "2026-04-25",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "hand-drawn floral print dress",
+      "gender": "female"
+    },
+    {
+      "query": "hand drawn floral print blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print midi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print shirt for women",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print button down shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "hand-drawn floral print t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn botanical floral print jumpsuit",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print scarf",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print swimwear",
+      "gender": "female"
+    },
+    {
+      "query": "hand-drawn floral print tote bag",
+      "gender": "male"
+    }
+  ]
+}

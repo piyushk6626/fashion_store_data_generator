@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Satin slip dresses",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-13",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "satin slip dress women spaghetti strap",
+      "gender": "female"
+    },
+    {
+      "query": "satin bias cut slip dress midi",
+      "gender": "female"
+    },
+    {
+      "query": "sexy satin slip dress adjustable straps",
+      "gender": "female"
+    },
+    {
+      "query": "cowl neck satin slip dress",
+      "gender": "female"
+    },
+    {
+      "query": "satin slip dress with lace trim",
+      "gender": "female"
+    },
+    {
+      "query": "satin slip dress long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "silk satin look slip dress for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "plus size satin slip dress midi",
+      "gender": "female"
+    },
+    {
+      "query": "men satin slip dress nightwear robe style",
+      "gender": "male"
+    },
+    {
+      "query": "unisex satin slip dress style nightgown",
+      "gender": "male"
+    }
+  ]
+}

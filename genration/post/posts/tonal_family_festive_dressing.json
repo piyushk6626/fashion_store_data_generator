@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Tonal family festive dressing",
+    "start_date": "2026-03-06",
+    "peak_date": "2026-03-16",
+    "end_date": "2026-03-18",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "All-in One Color Festive Looks",
+      "direction_summary": "Build festive outfits using one tight tonal family (e.g., cream + ivory + champagne OR emerald + deep green) so the look feels coordinated and holiday-ready without pattern chaos.",
+      "example_post_concept": "A carousel showing 4 monochrome-tonal festive outfits (cream/ivory, gold/champagne, burgundy/wine, emerald/deep green) with close-ups of fabric and one “swap this piece” tip per slide.",
+      "trend_logic": "Tonal dressing spikes during festive weekends because it looks intentional in photos and reels—viewers can easily copy a color family and mix textures for the holiday vibe, aligning with a short 12-day peak window.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “One tonal family, 3 festive moods” using the same color across top, bottom, and accessories—show a sparkly knit, satin skirt, and polished flats back-to-back."
+        },
+        {
+          "post_idea": "Carousel: Outfit breakdown in the same tonal range (e.g., champagne)—label each item by shade depth and show a close-up of how texture does the work (ribbed knit vs satin vs suede)."
+        },
+        {
+          "post_idea": "GRWM: Start with a base tonal set (cream button-up + cream trousers), then layer a festive accent (soft gold jewelry + sheer scarf) while the camera stays locked on the color continuity."
+        },
+        {
+          "post_idea": "Transition reel: “From day errands to festive dinner” where only the lighting/ styling changes—swap sneakers to tonal loafers and add a warm-toned belt, keeping everything in the same family."
+        },
+        {
+          "post_idea": "Styling video: Create a tonal festive party look from a single dress by showing two ways—add a deeper-tonal cardigan and tonal tights for dinner, then switch to a lighter-tonal cropped jacket for drinks."
+        },
+        {
+          "post_idea": "Outfit breakdown: Show a tonal family for holiday brunch (sage + deep green) with a knit top, velvet mini, and matching clutch—highlight the contrast is just shade depth, not different colors."
+        }
+      ]
+    },
+    {
+      "title": "Shade-Depth Party Layering (Same Family, Different Levels)",
+      "direction_summary": "Make the outfit look expensive by stacking different depths of the same color family—lights to darks—so the festive silhouette reads in motion and in low-light photos.",
+      "example_post_concept": "A styling video that layers from “light base” to “deep finish” (e.g., blush top → rose skirt → wine jacket) with on-screen shade mapping and quick styling swaps.",
+      "trend_logic": "In festive dressing, people want the “coordinated group photo” effect. Shade-depth tonal styling hits hard because it’s easy to replicate: pick one family, then choose 3–4 depth levels that photograph well through the peak dates.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Shade stacking challenge” where you pick one color family (burgundy) and outfit three looks by moving from light base to dark jacket—show the before/after in the same spot."
+        },
+        {
+          "post_idea": "Carousel: Layer guide with 4 depth levels (light, mid, deep, statement) using one festive palette—include a visual checklist overlay like “base / texture / shine / finishing.”"
+        },
+        {
+          "post_idea": "GRWM: Build a tonal festive evening look step-by-step—start with a light top, add a mid-tone skirt, then finish with a deep-toned outer layer; show the outfit catching light in the mirror."
+        },
+        {
+          "post_idea": "Transition reel: Change from “work holiday” to “party holiday” by swapping only two pieces in the same family (e.g., taupe blazer to cocoa top + tonal heels) while keeping the silhouette consistent."
+        },
+        {
+          "post_idea": "Outfit breakdown: “How to make satin look tonal” using champagne/caramel—show the exact layering order (satin skirt + knit top + matching bag) and zoom in on seam placement."
+        },
+        {
+          "post_idea": "Styling video: Festive accessories in the tonal family—demo three micro-swaps (headband, earrings, belt) that keep the color family intact while upgrading the look for photos and nights out."
+        }
+      ]
+    }
+  ]
+}

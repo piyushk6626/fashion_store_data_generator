@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Jewel-tone co-ord sets",
+    "start_date": "2026-10-30",
+    "peak_date": "2026-11-05",
+    "end_date": "2026-11-08",
+    "peak_height": 99.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "emerald green co-ord set two piece",
+      "gender": "female"
+    },
+    {
+      "query": "royal blue jewel tone co-ord set matching top and pants",
+      "gender": "female"
+    },
+    {
+      "query": "ruby red satin co-ord set for women",
+      "gender": "female"
+    },
+    {
+      "query": "amethyst purple co-ord set knit cardigan and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "teal jewel tone co-ord set sleeveless top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "jewel tone co-ord set women sequin embellished two piece",
+      "gender": "female"
+    },
+    {
+      "query": "men's jewel tone co-ord set matching shirt and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "jewel tone co-ord set for men velvet two piece set",
+      "gender": "male"
+    },
+    {
+      "query": "kids jewel tone co-ord set matching top and leggings",
+      "gender": "female"
+    },
+    {
+      "query": "unisex jewel tone co-ord set matching two piece outfit",
+      "gender": "male"
+    }
+  ]
+}

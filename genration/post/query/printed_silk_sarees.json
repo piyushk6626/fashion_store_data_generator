@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Printed silk sarees",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-10-20",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "printed silk saree for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "silk saree with floral prints online",
+      "gender": "female"
+    },
+    {
+      "query": "designer printed silk saree with border",
+      "gender": "female"
+    },
+    {
+      "query": "bandhani style printed silk saree",
+      "gender": "female"
+    },
+    {
+      "query": "ikat printed silk saree",
+      "gender": "female"
+    },
+    {
+      "query": "abstract print silk saree for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "georgette silk blend printed saree",
+      "gender": "female"
+    },
+    {
+      "query": "high end digital printed silk saree",
+      "gender": "female"
+    },
+    {
+      "query": "printed silk saree with silk blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "men's silk scarf with printed silk saree style motifs",
+      "gender": "male"
+    }
+  ]
+}

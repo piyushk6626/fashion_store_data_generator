@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sharara sets with minimal embroidery",
+    "start_date": "2026-10-30",
+    "peak_date": "2026-11-04",
+    "end_date": "2026-11-06",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal embroidery sharara set for women",
+      "gender": "female"
+    },
+    {
+      "query": "plain sharara suit set with minimal work women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered-free sharara set with blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight minimal sequin sharara set women",
+      "gender": "female"
+    },
+    {
+      "query": "solid color sharara set with minimal embroidery and dupatta women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel minimal embroidery sharara pants set women",
+      "gender": "female"
+    },
+    {
+      "query": "indowestern sharara set with minimal embroidery women",
+      "gender": "female"
+    },
+    {
+      "query": "wedding guest minimal work sharara set women",
+      "gender": "female"
+    },
+    {
+      "query": "kurta style sharara set with minimal embroidery women",
+      "gender": "female"
+    },
+    {
+      "query": "chic minimal embroidery sharara set for teen girls",
+      "gender": "female"
+    }
+  ]
+}

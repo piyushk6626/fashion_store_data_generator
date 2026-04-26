@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tonal brown monochrome dressing",
+    "start_date": "2026-09-15",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-11-10",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 56
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tonal brown monochrome outfit mens shirts trousers",
+      "gender": "male"
+    },
+    {
+      "query": "women tonal brown monochrome blazer trousers set",
+      "gender": "female"
+    },
+    {
+      "query": "mens camel to chocolate tonal brown matching knitwear set",
+      "gender": "male"
+    },
+    {
+      "query": "women mocha brown monochrome styling dress and coat",
+      "gender": "female"
+    },
+    {
+      "query": "mens brown-on-brown monochrome workwear outfit chinos overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "women chocolate brown monochrome office outfit blazer skirt",
+      "gender": "female"
+    },
+    {
+      "query": "mens tonal brown monochrome sneakers outfit with beige brown tones",
+      "gender": "male"
+    },
+    {
+      "query": "women tonal brown monochrome loungewear set lounge set",
+      "gender": "female"
+    },
+    {
+      "query": "mens earthy tonal brown monochrome layering outfit t-shirt overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "tonal brown monochrome dressing ideas sweater vest trousers",
+      "gender": "female"
+    }
+  ]
+}

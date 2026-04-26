@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sheer layering shirts",
+    "start_date": "2026-02-25",
+    "peak_date": "2026-03-16",
+    "end_date": "2026-04-19",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sheer layering shirt women long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "men sheer button up layering shirt slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "black sheer mesh top for layering women",
+      "gender": "female"
+    },
+    {
+      "query": "white semi sheer blouse layering for women",
+      "gender": "female"
+    },
+    {
+      "query": "sheer ribbed undershirt layering top women",
+      "gender": "female"
+    },
+    {
+      "query": "men sheer chiffon shirt overlay for layering",
+      "gender": "male"
+    },
+    {
+      "query": "sheer longline shirt layering cardigan style women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel sheer wrap blouse layering top women",
+      "gender": "female"
+    },
+    {
+      "query": "sheer turtleneck top layering men",
+      "gender": "male"
+    },
+    {
+      "query": "sheer short sleeve layering shirt unisex",
+      "gender": "female"
+    }
+  ]
+}

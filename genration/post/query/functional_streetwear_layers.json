@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Functional streetwear layers",
+    "start_date": "2026-07-19",
+    "peak_date": "2026-08-12",
+    "end_date": "2026-09-10",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "functional streetwear utility jacket layering pieces",
+      "gender": "male"
+    },
+    {
+      "query": "women's utility jacket for layering streetwear",
+      "gender": "female"
+    },
+    {
+      "query": "men's tactical hoodie with zip layer for streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "women's zip-up tech fleece hoodie layering streetwear",
+      "gender": "female"
+    },
+    {
+      "query": "men's oversized bomber jacket with utility pockets for streetwear layering",
+      "gender": "male"
+    },
+    {
+      "query": "women's utility parka coat for functional streetwear layering",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight rain shell jacket for streetwear layering",
+      "gender": "male"
+    },
+    {
+      "query": "women's lightweight packable shell jacket for streetwear layers",
+      "gender": "female"
+    },
+    {
+      "query": "men's cargo vest layering over hoodie streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "unisex functional streetwear layering set jacket and vest",
+      "gender": "female"
+    }
+  ]
+}

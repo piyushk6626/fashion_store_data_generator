@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Statement blouse trend",
+    "start_date": "2026-10-20",
+    "peak_date": "2026-10-27",
+    "end_date": "2026-10-30",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Velvet & Bow Statement Blouses (Festive Party Looks)",
+      "direction_summary": "Show statement blouses as the main character—bow ties, puff sleeves, and rich festive fabrics paired with simple bottoms so the top does the talking. Emphasize “one blouse, multiple parties” styling for the 10/20–10/30 window.",
+      "example_post_concept": "A fast montage reel: 3 outfit changes in one spot—each time the blouse is the hero (bow detail close-up, sleeve movement, final full look).",
+      "trend_logic": "Festive statement blouses spike around the late-October lead-up to holiday events; bows, puff sleeves, and dramatic necklines naturally drive shareable “instant look” content and visual before/after styling. This direction matches the trend peak (10/27) with party-ready styling that feels timely.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Create a transition reel: start with plain tee + jeans, then quick swap to a bow-front statement blouse and the full “going-out” look with the same bottoms. Add on-screen text: “Top does the work.”"
+        },
+        {
+          "post_idea": "Post an outfit breakdown carousel featuring 4 blouse styles (bow, ruffle neck, puff sleeve, corset-inspired) with 1 recommended bottom each. Include close-up slides of the sleeve/neck detail so viewers understand the “statement” in seconds."
+        },
+        {
+          "post_idea": "Film a GRWM where you style a velvet or satin statement blouse three ways: tuck + belt, half-tuck with trousers, and with a mini skirt. End with a final look shot under warm lighting to match the festive vibe."
+        },
+        {
+          "post_idea": "Make a styling video that focuses only on neckline + cuff details: show how changing the front tuck height changes the silhouette. Use quick cuts and a “before/after” crop overlay on the shoulders."
+        },
+        {
+          "post_idea": "Share a reel doing a “party uniform” formula: statement blouse + sleek pants + one accessory. Show one accessory swap (earrings, bag, shoes) while keeping the blouse constant to highlight how it elevates the look."
+        }
+      ]
+    },
+    {
+      "title": "Print Power Statement Blouses (Fall-to-Party Mix & Match)",
+      "direction_summary": "Lean into bold prints and standout textures—florals, checks, or graphic dots—paired with neutral layers to keep the blouse front-and-center. Create content that makes mix-and-match feel effortless and festive.",
+      "example_post_concept": "A carousel titled “3 prints, 1 skirt” where each card swaps only the blouse print while the skirt, shoes, and bag stay consistent.",
+      "trend_logic": "Statement blouses trend because they deliver instant personality; in festive late-October cycles, print variation and texture cues (sheen, ruffles, structured shoulders) drive repeat viewing and saves. Mix-and-match formats perform well during peak weeks because they reduce decision fatigue.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Post a transition reel: show the same blazer + trousers, then snap on different printed statement blouses one by one. Add quick zooms on the print to make the “wow” moment obvious."
+        },
+        {
+          "post_idea": "Create a carousel “How to style a statement blouse without overthinking”: 1) with a cardigan layer, 2) with a corset belt, 3) with a cropped jacket. For each slide, show the full outfit and the hero detail close-up."
+        },
+        {
+          "post_idea": "Film a styling video using the “one-color bottom” rule: pick a neutral skirt or pants and style 3 different printed statement blouses with it. Keep camera framing consistent so viewers can compare prints easily."
+        },
+        {
+          "post_idea": "Do an outfit breakdown reel with a checklist overlay: ‘neckline check, sleeve volume, tuck height.’ Show your final look after each mini adjustment so the viewer learns the technique, not just the outfit."
+        },
+        {
+          "post_idea": "Share a quick “dinner date to drinks” transition reel: start with your statement blouse under an open layer, then remove the layer for the full neckline reveal. Add text overlay: “From cozy to festive in 10 seconds.”"
+        }
+      ]
+    }
+  ]
+}

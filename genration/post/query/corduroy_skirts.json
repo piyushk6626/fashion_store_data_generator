@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Corduroy skirts",
+    "start_date": "2026-09-10",
+    "peak_date": "2026-09-29",
+    "end_date": "2026-10-28",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "corduroy midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy pencil skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy A-line skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy mini skirt with buttons women",
+      "gender": "female"
+    },
+    {
+      "query": "wide wale corduroy skirt women high waisted",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy pleated skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy skirt men straight fit",
+      "gender": "male"
+    },
+    {
+      "query": "corduroy utility skirt men",
+      "gender": "male"
+    },
+    {
+      "query": "corduroy maxi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex corduroy skirt casual",
+      "gender": "male"
+    }
+  ]
+}

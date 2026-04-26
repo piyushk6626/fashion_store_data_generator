@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Beadwork-detail tops",
+    "start_date": "2026-10-24",
+    "peak_date": "2026-11-17",
+    "end_date": "2026-12-17",
+    "peak_height": 65.0,
+    "trend_type": "Random",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bead embellished detail tops",
+      "gender": "female"
+    },
+    {
+      "query": "beaded neckline blouse",
+      "gender": "female"
+    },
+    {
+      "query": "beadwork embroidered camisole top",
+      "gender": "female"
+    },
+    {
+      "query": "beaded trim crop top",
+      "gender": "female"
+    },
+    {
+      "query": "beaded lace sleeve top",
+      "gender": "female"
+    },
+    {
+      "query": "beadwork detail t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "beaded button front top",
+      "gender": "female"
+    },
+    {
+      "query": "men's bead embroidered shirt top",
+      "gender": "male"
+    },
+    {
+      "query": "beadwork detail peplum top",
+      "gender": "female"
+    },
+    {
+      "query": "beadwork embellished tunic top",
+      "gender": "female"
+    }
+  ]
+}

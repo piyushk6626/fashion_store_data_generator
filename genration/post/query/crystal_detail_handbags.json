@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Crystal-detail handbags",
+    "start_date": "2026-11-17",
+    "peak_date": "2026-11-22",
+    "end_date": "2026-11-24",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "crystal embellished handbags",
+      "gender": "female"
+    },
+    {
+      "query": "sparkly crystal detail shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "gemstone rhinestone clutch bag with crystal detailing",
+      "gender": "female"
+    },
+    {
+      "query": "crystal strap evening handbag",
+      "gender": "female"
+    },
+    {
+      "query": "small crystal crossbody bag women",
+      "gender": "female"
+    },
+    {
+      "query": "designer crystal bag with rhinestone hardware",
+      "gender": "female"
+    },
+    {
+      "query": "crystal beaded evening tote handbag",
+      "gender": "female"
+    },
+    {
+      "query": "crystal mini handbag for party",
+      "gender": "female"
+    },
+    {
+      "query": "crystal detail top handle bag",
+      "gender": "female"
+    },
+    {
+      "query": "men's crystal embellished handbag rhinestone",
+      "gender": "male"
+    }
+  ]
+}

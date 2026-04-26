@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Eco-conscious handloom kurtas",
+    "start_date": "2026-09-06",
+    "peak_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "eco friendly handloom kurta for men organic cotton",
+      "gender": "male"
+    },
+    {
+      "query": "women handloom kurta eco conscious natural dyes",
+      "gender": "female"
+    },
+    {
+      "query": "sustainable handloom cotton kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "eco conscious handloom kurta with khadi cotton fabric men",
+      "gender": "male"
+    },
+    {
+      "query": "women handloom kurti sustainable bamboo cotton",
+      "gender": "female"
+    },
+    {
+      "query": "handloom kurta made with organic cotton breathable everyday wear",
+      "gender": "male"
+    },
+    {
+      "query": "eco dye handloom kurta for men festive occasion",
+      "gender": "male"
+    },
+    {
+      "query": "women eco friendly handloom kurta in pastels block print",
+      "gender": "female"
+    },
+    {
+      "query": "kids eco conscious handloom kurta organic cotton",
+      "gender": "male"
+    },
+    {
+      "query": "unisex handloom organic cotton kurta sustainable fashion",
+      "gender": "female"
+    }
+  ]
+}

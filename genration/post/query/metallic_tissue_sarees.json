@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Metallic tissue sarees",
+    "start_date": "2026-10-23",
+    "peak_date": "2026-10-31",
+    "end_date": "2026-11-02",
+    "peak_height": 93.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "metallic tissue saree with zari border",
+      "gender": "female"
+    },
+    {
+      "query": "silver metallic tissue saree for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "gold metallic tissue saree with blouse piece",
+      "gender": "female"
+    },
+    {
+      "query": "rose gold metallic tissue saree party wear",
+      "gender": "female"
+    },
+    {
+      "query": "shimmer metallic tissue saree for festive season",
+      "gender": "female"
+    },
+    {
+      "query": "iridescent metallic tissue saree with contrast pallu",
+      "gender": "female"
+    },
+    {
+      "query": "designer metallic tissue saree with heavy border",
+      "gender": "female"
+    },
+    {
+      "query": "metallic tissue saree for bridal function (lightweight)",
+      "gender": "female"
+    },
+    {
+      "query": "metallic tissue saree for women casual evening events",
+      "gender": "female"
+    },
+    {
+      "query": "metallic shimmer tissue saree saree drape for mature women",
+      "gender": "female"
+    }
+  ]
+}

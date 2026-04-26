@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pastel menswear kurtas",
+    "start_date": "2026-11-02",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-11-15",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pastel menswear kurta shirt for men",
+      "gender": "male"
+    },
+    {
+      "query": "light blue pastel kurta for men regular fit",
+      "gender": "male"
+    },
+    {
+      "query": "mint green cotton kurta pajama set for men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel pink short kurta for men festival wear",
+      "gender": "male"
+    },
+    {
+      "query": "ivory and pastel color kurta for men with slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "pastel menswear kurta with embroidery neckline",
+      "gender": "male"
+    },
+    {
+      "query": "pastel kurta for men lightweight breathable fabric",
+      "gender": "male"
+    },
+    {
+      "query": "pastel color block kurta for men casual traditional",
+      "gender": "male"
+    },
+    {
+      "query": "pastel kurta for women inspired menswear style",
+      "gender": "female"
+    },
+    {
+      "query": "pastel unisex kurta in cotton for spring occasion",
+      "gender": "female"
+    }
+  ]
+}

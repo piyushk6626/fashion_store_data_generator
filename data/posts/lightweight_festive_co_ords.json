@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Lightweight festive co-ords",
+    "start_date": "2026-08-17",
+    "peak_date": "2026-08-26",
+    "end_date": "2026-08-27",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Featherlight co-ord sets (day-to-night glow)",
+      "direction_summary": "Show how lightweight festive co-ords can go from late-summer daytime hangs to night events without changing the whole look—just swap a layer or accessory.",
+      "example_post_concept": "A split-screen reel: “Coffee run co-ord” (matching set, cropped cardigan) → “Dinner sparkle” (same set, metallic bag + statement earrings + hair slick back).",
+      "trend_logic": "With the trend peaking around late August, people want festive outfits that don’t feel heavy. Lightweight co-ords hit the ‘looks dressed up fast’ pattern and perform well as transitions/reels.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel: “11am → 9pm” in the same lightweight co-ord. Start with flat sandals and a cropped wrap, then swap to heeled mules and a glowy lip for night."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: feature 3 lightweight festive co-ord colorways (sage, champagne, blush). For each slide, show shoe + bag pairings and one quick styling swap."
+        },
+        {
+          "post_idea": "GRWM: style a matching top + bottom with a sheer layer over top for a breezy festive vibe. Close with a quick wind-blown styling shot to emphasize the light fabric movement."
+        },
+        {
+          "post_idea": "Styling video: demonstrate “one set, two vibes”—same co-ord, switch between a fitted corset-style belt and a relaxed scarf tie. Include side-by-side look snaps."
+        },
+        {
+          "post_idea": "Reel concept: “Too hot for sequins?” answer with a lightweight co-ord + subtle shine. Show close-up fabric texture, then full-body walking shots to prove it’s festive but wearable."
+        }
+      ]
+    },
+    {
+      "title": "Festive co-ords, accessory-first styling",
+      "direction_summary": "Make the co-ord the base and push the festive energy through fast, practical add-ons—bows, metallics, hairpieces, and mini layering—optimized for quick content.",
+      "example_post_concept": "Carousel: “7 accessory edits for the same co-ord.” Each slide shows one change (bow clip, mini bag, charm belt, layered chains) with a before/after comparison frame.",
+      "trend_logic": "Accessory-first styling is a reliable short-form trend because it’s fast, visually satisfying, and repeatable. It also matches late-August festive demand: festive without committing to heavier outfits.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel tutorial: “Accessory-first festive co-ords.” Use a matching set as the constant background and show 5 accessory edits with quick text callouts on-screen."
+        },
+        {
+          "post_idea": "Transition reel: from casual matching co-ord to festive in 10 seconds. Clip on a bow hair accessory + swap to a mini metallic bag—keep the outfit unchanged for maximum impact."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: style a lightweight co-ord with two layering options—cropped cardigan vs. lightweight blazer. End with a frame showing which accessories change most (earrings + bag)."
+        },
+        {
+          "post_idea": "Styling video: show how to add a charm belt over a matching set for instant festivity. Include a close-up of the belt placement and a full mirror shot for proportion checks."
+        },
+        {
+          "post_idea": "GRWM: “festive co-ord but make it airy.” Build the look around a statement necklace or stacked earrings, then finish with glossy nail polish + matching lip to tie the vibe together."
+        }
+      ]
+    }
+  ]
+}

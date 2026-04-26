@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Chocolate brown tailoring",
+    "start_date": "2026-09-18",
+    "peak_date": "2026-10-07",
+    "end_date": "2026-11-08",
+    "peak_height": 78.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "chocolate brown blazer tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "women chocolate brown suit jacket structured tailoring",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown wool tailoring suit set jacket trousers",
+      "gender": "male"
+    },
+    {
+      "query": "women chocolate brown tailored blazer with notch lapel",
+      "gender": "female"
+    },
+    {
+      "query": "dark chocolate brown dress pants tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "chocolate brown tailored trousers high waisted women",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown two piece suit slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "women chocolate brown business suit blazer and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown fashion tailoring coat or overcoat",
+      "gender": "male"
+    },
+    {
+      "query": "chocolate brown tailored matching set skirt and blazer",
+      "gender": "female"
+    }
+  ]
+}

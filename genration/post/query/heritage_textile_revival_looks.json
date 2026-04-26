@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Heritage textile revival looks",
+    "start_date": "2026-11-06",
+    "peak_date": "2026-11-14",
+    "end_date": "2026-11-15",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "heritage textile revival look set with vintage-inspired patterns",
+      "gender": "female"
+    },
+    {
+      "query": "heritage textile revival style men's outfits with woven jacquard texture",
+      "gender": "male"
+    },
+    {
+      "query": "folk inspired textile print shirt men heritage revival style",
+      "gender": "male"
+    },
+    {
+      "query": "women's heritage textile revival dresses with woven fabric and vintage motifs",
+      "gender": "female"
+    },
+    {
+      "query": "heritage textile revival cardigan knit with traditional patterns",
+      "gender": "female"
+    },
+    {
+      "query": "men's heritage textile revival tweed jacket look woven texture",
+      "gender": "male"
+    },
+    {
+      "query": "unisex heritage textile revival scarf shawl with traditional motifs",
+      "gender": "male"
+    },
+    {
+      "query": "heritage textile revival patchwork tote bag textile look",
+      "gender": "female"
+    },
+    {
+      "query": "heritage textile revival linen pants woven stripe rustic style",
+      "gender": "male"
+    },
+    {
+      "query": "heritage textile revival streetwear look with textured fabrics jacquard",
+      "gender": "female"
+    }
+  ]
+}

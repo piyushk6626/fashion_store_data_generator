@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Satin wide-leg pants",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-19",
+    "end_date": "2026-11-20",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "satin wide leg pants for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's satin wide leg trousers",
+      "gender": "male"
+    },
+    {
+      "query": "high waist satin wide leg pants women's",
+      "gender": "female"
+    },
+    {
+      "query": "satin wide leg pants in black for women",
+      "gender": "female"
+    },
+    {
+      "query": "champagne satin wide leg pants women occasion",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy satin wide leg pants women",
+      "gender": "female"
+    },
+    {
+      "query": "silky satin wide leg trousers men evening wear",
+      "gender": "male"
+    },
+    {
+      "query": "pleated satin wide leg pants women",
+      "gender": "female"
+    },
+    {
+      "query": "satin wide leg pants with elastic waist women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel satin wide leg pants set women",
+      "gender": "female"
+    }
+  ]
+}

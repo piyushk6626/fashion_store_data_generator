@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Ruched bodycon dresses",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-12-02",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "ruched bodycon dress midi",
+      "gender": "female"
+    },
+    {
+      "query": "ruched bodycon maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve ruched bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "strapless ruched bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "ruched knit bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "high neck ruched bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "ruched mesh bodycon mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "ruched bodycon dress for party night out",
+      "gender": "female"
+    },
+    {
+      "query": "black ruched bodycon dress with stretch",
+      "gender": "female"
+    },
+    {
+      "query": "red ruched bodycon dress for date night",
+      "gender": "female"
+    }
+  ]
+}

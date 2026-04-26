@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Open-knit spring sweaters",
+    "start_date": "2026-03-01",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-04-12",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 42
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "open knit spring sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "men's open knit spring cardigan sweater",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight open knit sweater for spring",
+      "gender": "female"
+    },
+    {
+      "query": "open weave knit sweater spring layering top",
+      "gender": "male"
+    },
+    {
+      "query": "open-knit crewneck sweater spring",
+      "gender": "female"
+    },
+    {
+      "query": "open knit V-neck sweater women spring",
+      "gender": "female"
+    },
+    {
+      "query": "boho open knit sweater spring festival",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed open knit cardigan spring sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "oversized open knit sweater for spring women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex open knit sweater spring neutral colors",
+      "gender": "male"
+    }
+  ]
+}

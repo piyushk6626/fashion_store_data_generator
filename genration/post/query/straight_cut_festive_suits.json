@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Straight-cut festive suits",
+    "start_date": "2026-03-06",
+    "peak_date": "2026-03-15",
+    "end_date": "2026-03-18",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "straight cut festive suit jacket set",
+      "gender": "male"
+    },
+    {
+      "query": "straight leg festive suit trousers set",
+      "gender": "male"
+    },
+    {
+      "query": "men's straight-cut wedding suit slim straight fit",
+      "gender": "male"
+    },
+    {
+      "query": "women's straight-cut festive suit blazer trouser set",
+      "gender": "female"
+    },
+    {
+      "query": "straight cut holiday suit for men two piece",
+      "gender": "male"
+    },
+    {
+      "query": "women tailored straight cut party suit blazer and pants",
+      "gender": "female"
+    },
+    {
+      "query": "kids straight cut festive suit blazer and pants",
+      "gender": "male"
+    },
+    {
+      "query": "men straight fit Christmas suit in velvet or textured fabric",
+      "gender": "male"
+    },
+    {
+      "query": "unisex straight-cut festive suit set blazer pants",
+      "gender": "female"
+    },
+    {
+      "query": "straight cut formal occasion suit for men dinner party",
+      "gender": "male"
+    }
+  ]
+}

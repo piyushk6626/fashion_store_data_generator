@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Comfortable day-event ethnic wear",
+    "start_date": "2026-08-09",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-21",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "comfortable day event ethnic wear kurta set",
+      "gender": "male"
+    },
+    {
+      "query": "men breathable cotton kurta pajama for daytime function",
+      "gender": "male"
+    },
+    {
+      "query": "women comfortable ethnic wear maxi kurti for day events",
+      "gender": "female"
+    },
+    {
+      "query": "women lightweight anarkali kurta for daytime wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "men casual festive ethnic wear short kurta with churidar",
+      "gender": "male"
+    },
+    {
+      "query": "women comfy ethnic co-ord set with kurti and palazzo pants",
+      "gender": "female"
+    },
+    {
+      "query": "unstitched cotton ethnic suit for comfortable day event",
+      "gender": "female"
+    },
+    {
+      "query": "men summer ready ethnic wear indo western kurta jacket",
+      "gender": "male"
+    },
+    {
+      "query": "women comfortable day party saree with blouse soft drape",
+      "gender": "female"
+    },
+    {
+      "query": "comfortable ethnic wear set for engagement day (kurta or kurti)",
+      "gender": "female"
+    }
+  ]
+}

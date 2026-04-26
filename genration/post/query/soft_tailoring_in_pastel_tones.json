@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft tailoring in pastel tones",
+    "start_date": "2026-02-18",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-04-19",
+    "peak_height": 67.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pastel color soft tailoring blazer for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's pastel soft suit jacket relaxed tailoring",
+      "gender": "female"
+    },
+    {
+      "query": "men's pastel tailored blazer soft structured fit",
+      "gender": "male"
+    },
+    {
+      "query": "pastel tone waistcoat soft tailoring vest set",
+      "gender": "male"
+    },
+    {
+      "query": "soft tailored trousers in pastel tones men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel pink tailored wide-leg suit trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel blue soft tailoring blazer and trousers set",
+      "gender": "female"
+    },
+    {
+      "query": "elegant pastel toned soft blazer for office wear women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight pastel suit jacket soft tailoring men summer",
+      "gender": "male"
+    },
+    {
+      "query": "unisex pastel soft tailoring shirt-jacket blazer style",
+      "gender": "female"
+    }
+  ]
+}

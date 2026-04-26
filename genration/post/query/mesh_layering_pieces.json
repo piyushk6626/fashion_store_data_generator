@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Mesh layering pieces",
+    "start_date": "2026-04-16",
+    "peak_date": "2026-05-03",
+    "end_date": "2026-05-22",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 36
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "mesh layering top for women sheer long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "mesh bodysuit layering piece women's",
+      "gender": "female"
+    },
+    {
+      "query": "men's mesh long sleeve top for layering under shirts",
+      "gender": "male"
+    },
+    {
+      "query": "men's sheer mesh tank top layering streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "black mesh cardigan layering piece women",
+      "gender": "female"
+    },
+    {
+      "query": "white mesh polo shirt layering men",
+      "gender": "male"
+    },
+    {
+      "query": "colorful mesh overlay top for layering women festival",
+      "gender": "female"
+    },
+    {
+      "query": "mesh vest layering piece unisex street style",
+      "gender": "male"
+    },
+    {
+      "query": "plus size mesh layering top women's sheer tunic",
+      "gender": "female"
+    },
+    {
+      "query": "mesh crop top layering piece women going out outfit",
+      "gender": "female"
+    }
+  ]
+}

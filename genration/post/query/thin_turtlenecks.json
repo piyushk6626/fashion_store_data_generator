@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Thin turtlenecks",
+    "start_date": "2026-08-30",
+    "peak_date": "2026-10-03",
+    "end_date": "2026-11-02",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "thin ribbed turtleneck sweater",
+      "gender": "female"
+    },
+    {
+      "query": "men's slim fit thin turtleneck long sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight merino wool turtleneck top",
+      "gender": "female"
+    },
+    {
+      "query": "fine knit skinny turtleneck shirt",
+      "gender": "male"
+    },
+    {
+      "query": "stretch jersey thin turtleneck top",
+      "gender": "female"
+    },
+    {
+      "query": "cashmere blend thin turtleneck sweater",
+      "gender": "male"
+    },
+    {
+      "query": "mock neck slim fit thin sweater (turtleneck style)",
+      "gender": "male"
+    },
+    {
+      "query": "thin turtleneck layering base top slim",
+      "gender": "female"
+    },
+    {
+      "query": "thin turtleneck sweater in black",
+      "gender": "male"
+    },
+    {
+      "query": "white thin turtleneck slim fit women’s top",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Evening mesh layers",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-11",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Evening Mesh Layering Glow-Up",
+      "direction_summary": "Create a festive series showing how to style sheer mesh layers for night-outs—built for party lights, candlelit dinners, and holiday events. Focus on smart layering combos, styling tricks, and finishing touches that make mesh look elevated (not messy).",
+      "example_post_concept": "A Reel that starts with a plain slip dress, layers a mesh top over it, adds a satin bralette strap detail, then ends with styling cues for “day-to-evening” festive lighting.",
+      "trend_logic": "Mesh layers spike around late-season festivities because they photograph beautifully under club lighting and holiday sparkle. The “evening” framing keeps it practical (how-to layering + party finish) and matches a predictable 7-day run leading into a peak period.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM: Layer a fitted satin slip with an embellished mesh long-sleeve, then show 3 quick adjustments (tuck at the waist, roll cuffs for volume, highlight neckline). End with a lighting test close-up to show the glow."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: Slide-by-slide styling formulas like “mesh top + corset belt,” “mesh skirt over bodycon,” and “mesh cardigan over mini dress,” each with what to wear underneath for opacity and comfort."
+        },
+        {
+          "post_idea": "Transition reel: Start with a basic black dress, add mesh as the final layer to turn it “party ready,” then overlay on-screen text: ‘before: simple / after: evening mesh layers.’"
+        },
+        {
+          "post_idea": "Styling video: Show how to prevent mesh from looking sheer in the wrong places—use seamless under-bodysuits, adhesive tape at seams, and a matching bra layer for a clean silhouette."
+        },
+        {
+          "post_idea": "Reel focused on movement: Walk-and-turn clip where you layer a short mesh overlay over a slip skirt, then add a sparkly accessory (choker or drop earrings) timed to the beat for festive effect."
+        },
+        {
+          "post_idea": "Carousel: ‘3 ways to wear the same mesh’—version 1: mesh over a mock-neck tank, version 2: mesh as a statement sleeve with a strap detail, version 3: mesh on top of a longline bra for that evening texture."
+        },
+        {
+          "post_idea": "Mini tutorial reel: Layering order hack—show the exact sequence (base layer → supportive bra/underlayer → mesh layer → waistband tie or belt) and finish with styling tips for party-ready drape."
+        }
+      ]
+    }
+  ]
+}

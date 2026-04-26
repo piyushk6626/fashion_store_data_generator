@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Flowy palazzo sets",
+    "start_date": "2026-04-21",
+    "peak_date": "2026-05-24",
+    "end_date": "2026-06-19",
+    "peak_height": 63.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "flowy palazzo pants set matching top for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's chiffon palazzo set sleeveless top wide leg pants",
+      "gender": "female"
+    },
+    {
+      "query": "boho flared palazzo set blouse co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "high waist palazzo set with satin camisole top women",
+      "gender": "female"
+    },
+    {
+      "query": "wide leg palazzo lounge set soft drapey fabric women",
+      "gender": "female"
+    },
+    {
+      "query": "printed palazzo co-ord set women resort vacation",
+      "gender": "female"
+    },
+    {
+      "query": "women's pleated palazzo set with button front shirt",
+      "gender": "female"
+    },
+    {
+      "query": "men's flowy palazzo pants set loose top co-ord",
+      "gender": "male"
+    },
+    {
+      "query": "men's wide leg palazzo set lightweight linen blend",
+      "gender": "male"
+    },
+    {
+      "query": "unisex flowy palazzo set matching set wide leg pants",
+      "gender": "male"
+    }
+  ]
+}

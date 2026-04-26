@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Heritage Maharashtrian styling elements",
+    "start_date": "2026-08-31",
+    "peak_date": "2026-09-08",
+    "end_date": "2026-09-11",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Patanwadi Pop: Maharashtrian Festive Mix-and-Match",
+      "direction_summary": "Build modern festive looks by mixing heritage Maharashtrian signatures—like Nauvari-inspired drape vibes, Kolhapuri loafer energy, and traditional motifs—into wearable everyday silhouettes.",
+      "example_post_concept": "A fast transition reel showing 3 outfit swaps using the same base (kurta co-ord or short kurta + pants) but changing the “heritage element” each time (motif dupatta, Kolhapuri footwear, statement earrings).",
+      "trend_logic": "Festive trends spike around identity details—people want instantly recognizable cultural cues styled in a fresh, trend-friendly way. This direction converts heritage elements into modular styling choices viewers can recreate quickly, matching a typical festive peak window.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a plain kurta co-ord and add a heritage motif dupatta + Kolhapuri-style footwear for the “switch”—screen text reveals the transformation in seconds."
+        },
+        {
+          "post_idea": "Carousel: “3 ways to wear a Nauvari-inspired drape vibe” with step-by-step outfit breakdown photos (angle shots + how to secure the pleats/edges)."
+        },
+        {
+          "post_idea": "GRWM: Maharashtrian festive desk-to-dinner look using a printed kurta + straight pants, then finishing with statement jhumkas and a patterned potli bag for instant tradition."
+        },
+        {
+          "post_idea": "Transition reel: Same top, different heritage bottom—try a dhoti-style pant, then a flared palazzo, then a slim fit, each paired with a matching heritage accessory cue (belt/sash/earrings)."
+        },
+        {
+          "post_idea": "Styling video: Create a “temple-to-party” look by layering a short waistcoat over a traditional kurta and swapping only the accessories (bangles vs. earrings) to change the vibe."
+        },
+        {
+          "post_idea": "Outfit breakdown post: Showcase a complete look map—main print, dupatta color, footwear tone, and jewelry metals—so viewers can recreate the palette in under 30 seconds."
+        }
+      ]
+    },
+    {
+      "title": "Motif Spotlight: Tambdi Choli, Bandhani + Statement Accessories",
+      "direction_summary": "Center the look around heritage pattern stories—bandhani/tambdi-inspired prints, marigold-orange palettes, and traditional ornament shapes—then style them with minimal modern silhouettes.",
+      "example_post_concept": "A close-up styling reel that zooms into bandhani-like texture and tambdi-inspired color, then pulls back to reveal the final outfit with sleek hair and modern jewelry balance.",
+      "trend_logic": "Pattern-forward festive dressing often trends because it’s visually scroll-stopping and easy to spotlight with close-ups. Highlighting motif textures and color stories fits the peak period when audiences search for “what to wear” inspiration that looks authentic on camera.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Texture check” — slow-motion close-ups of bandhani-style dupatta/print fabric, then a quick cut to the full outfit with modern flats or heels."
+        },
+        {
+          "post_idea": "Carousel: Color palette guide for Heritage Maharashtrian styling (marigold, tambdi-red, mustard, sea-green) with one outfit formula per color and accessory suggestions."
+        },
+        {
+          "post_idea": "Styling video: Build a festive saree alternative—wear a printed wrap/sari-drape look over a fitted inner, then finish with a metallic waist belt and layered bangles."
+        },
+        {
+          "post_idea": "GRWM: Minimal silhouette + bold tradition—sleek kurta with an exaggerated printed dupatta and oversized traditional earrings; show how it photographs under festival lighting."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Jewelry-first styling”—start with one signature piece (temple-inspired necklace or jhumkas), then pick the dupatta print tone and footwear to match the metal shade."
+        }
+      ]
+    }
+  ]
+}

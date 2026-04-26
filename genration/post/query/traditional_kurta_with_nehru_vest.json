@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Traditional kurta with Nehru vest",
+    "start_date": "2026-09-01",
+    "peak_date": "2026-09-07",
+    "end_date": "2026-09-08",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men traditional kurta with Nehru vest combo",
+      "gender": "male"
+    },
+    {
+      "query": "boys kurta pajama with Nehru jacket vest set",
+      "gender": "male"
+    },
+    {
+      "query": "women ethnic kurti with Nehru vest layering jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men embroidered kurta with Nehru waistcoat vest",
+      "gender": "male"
+    },
+    {
+      "query": "men plain solid color kurta with Nehru collar vest",
+      "gender": "male"
+    },
+    {
+      "query": "men wedding wear kurta Nehru vest and churidar",
+      "gender": "male"
+    },
+    {
+      "query": "men formal festive kurta with Nehru vest in brocade fabric",
+      "gender": "male"
+    },
+    {
+      "query": "women anarkali kurta with Nehru vest waistcoat",
+      "gender": "female"
+    },
+    {
+      "query": "men khadi kurta with Nehru vest traditional ethnic set",
+      "gender": "male"
+    },
+    {
+      "query": "unisex ethnic kurta with Nehru vest waistcoat",
+      "gender": "female"
+    }
+  ]
+}

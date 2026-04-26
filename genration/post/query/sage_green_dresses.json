@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sage green dresses",
+    "start_date": "2026-02-14",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-04-08",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sage green midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green satin slip dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green chiffon dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green lace dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green floral print dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green sweater dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green bridesmaid dress",
+      "gender": "female"
+    },
+    {
+      "query": "sage green formal dress",
+      "gender": "female"
+    }
+  ]
+}

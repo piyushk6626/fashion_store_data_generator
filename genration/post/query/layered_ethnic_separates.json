@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Layered ethnic separates",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-13",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "layered ethnic separates set for women (kurta + vest + dupatta)",
+      "gender": "female"
+    },
+    {
+      "query": "men's layered ethnic wear set (bandhgala + kurta layering pieces)",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered kurta with matching waistcoat layering outfit",
+      "gender": "female"
+    },
+    {
+      "query": "longline ethnic vest to layer over kurta",
+      "gender": "male"
+    },
+    {
+      "query": "boho layered ethnic top and bottom set with tassels and embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "ethnic co-ord layers for women kurti + palazzo + dupatta look",
+      "gender": "female"
+    },
+    {
+      "query": "festive layered ethnic separates for men (kurta layering with jacket)",
+      "gender": "male"
+    },
+    {
+      "query": "traditional layering ethnic skirt and tunic combo with scarf",
+      "gender": "female"
+    },
+    {
+      "query": "workwear to wedding layered ethnic separates in neutral tones",
+      "gender": "female"
+    },
+    {
+      "query": "unisex ethnic layering outfit (layered poncho or shrug over kurta)",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Traditional-meets-glam ethnic styling",
+    "start_date": "2026-10-19",
+    "peak_date": "2026-10-24",
+    "end_date": "2026-10-26",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "traditional glam ethnic kurti set with sequin work for festive nights",
+      "gender": "female"
+    },
+    {
+      "query": "bridal style indo western lehenga with glam embellishments and traditional embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "men's traditional sherwani with modern glam details like sequins and brocade",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic fusion saree with statement blouse and glam embellishments for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "silk anarkali gown with embellished neckline and traditional glam look",
+      "gender": "female"
+    },
+    {
+      "query": "men's festive bandhgala jacket with traditional embroidery and party-ready shine",
+      "gender": "male"
+    },
+    {
+      "query": "workwear ethnic glam co-ord set (kurta + pants) with shimmer accents",
+      "gender": "female"
+    },
+    {
+      "query": "kids traditional glam ethnic outfit with embroidery and festive sparkle",
+      "gender": "female"
+    },
+    {
+      "query": "unisex fusion ethnic cape or drape top with embellishments for celebrations",
+      "gender": "male"
+    },
+    {
+      "query": "traditional meets glam ethnic maxi dress with Indian-inspired motifs and shimmer",
+      "gender": "female"
+    }
+  ]
+}

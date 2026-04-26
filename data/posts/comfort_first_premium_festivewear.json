@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Comfort-first premium festivewear",
+    "start_date": "2026-10-28",
+    "peak_date": "2026-11-06",
+    "end_date": "2026-11-09",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Cozy Luxe Loungewear → Partywear",
+      "direction_summary": "Turn festive plans into an outfit that starts comfy and ends “premium event-ready,” focusing on lounge-to-party styling with elevated fabrics and smart silhouettes.",
+      "example_post_concept": "A transition reel: in soft knit set + slippers (warm-up) → quick styling swap with a statement layer, sleek shoes, and festive accessories (going out).",
+      "trend_logic": "As festive season ramps up (late Oct through peak in early Nov), audiences increasingly search for outfits that feel premium but don’t sacrifice comfort—soft textures, relaxed fits, and fast styling transformations perform well during high-intent event weeks.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel showing the “comfort-first” start: matching knit top + relaxed trousers with cozy socks, then cut to the same base upgraded with a structured cropped jacket and festive earrings."
+        },
+        {
+          "post_idea": "GRWM: style a premium sweat-set with a satin midi skirt overlay (or skirt tuck) for a polished holiday look—quick screen text like “keep it comfy, make it festive.”"
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: 4 ways to wear one luxe cardigan—day errands, dinner, party, late-night—highlighting texture (ribbed knit, brushed fleece) and small upgrades."
+        },
+        {
+          "post_idea": "Styling video using a “slip-on dress” moment: show how a comfy jersey holiday dress gets elevated with a belt, sleek boots, and a statement clutch without changing the base."
+        },
+        {
+          "post_idea": "Reel: “Warm feet, cute fit” with a winter-friendly shoe swap—start in supportive loafers, finish in festive heeled ankle boots, keeping the outfit silhouette consistent."
+        },
+        {
+          "post_idea": "Before/after reel of a one-piece: demonstrate how adding a premium vest + scarf turns an everyday knit romper into festive dinnerwear in under 30 seconds."
+        }
+      ]
+    },
+    {
+      "title": "Temperature-Ready Festive Layers",
+      "direction_summary": "Build outfits that manage cold-to-warm moments (street, venue, photos) using breathable-but-warm layers—think premium knit, outerwear, and effortless accessories that look intentional in every frame.",
+      "example_post_concept": "A styling video with a “3-layer formula” for peak weekend: base knit, festive mid-layer, statement outer—finish with hair/neck accessory for camera-ready photos.",
+      "trend_logic": "Around the peak festive window, weather swings and venue temperatures drive “layering that still looks chic.” Premium comfort layering also matches the trend’s promise: dress up without feeling restricted.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “3-layer formula” for Nov 6 energy—each slide shows base knit, insulating mid-layer, and a sleek coat, with caption callouts for what to remove indoors."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: show a fitted thermal base under a dress with a cozy blazer—camera cut points at the neckline/waist to prove it’s flattering, not bulky."
+        },
+        {
+          "post_idea": "Transition reel: street-to-indoors—start with a puffer or wrap over a festive sweater dress, then remove the outer layer to reveal a clean silhouette for dinner."
+        },
+        {
+          "post_idea": "Styling video: accessory-first upgrade—demonstrate how swapping to a satin headband, festive scarf, and mini bag turns a comfy sweater outfit into a holiday “look.”"
+        },
+        {
+          "post_idea": "Reel with close-ups: show “fabric premium” cues (soft rib knit, brushed fleece, smooth satin) while you style a matching top + trouser set for photos that look expensive."
+        },
+        {
+          "post_idea": "GRWM: create a comfortable festive monochrome using layered knits (turtleneck + cardigan + longline coat), then finish with festive sparkle at the earrings only (so it stays easy)."
+        }
+      ]
+    }
+  ]
+}

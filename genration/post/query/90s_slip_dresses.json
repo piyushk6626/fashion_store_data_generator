@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "90s slip dresses",
+    "start_date": "2026-02-10",
+    "peak_date": "2026-03-20",
+    "end_date": "2026-04-16",
+    "peak_height": 65.0,
+    "trend_type": "Random",
+    "cycle_length": 65
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "90s slip dress satin bias cut midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "vintage 1990s slip dress with spaghetti straps",
+      "gender": "female"
+    },
+    {
+      "query": "90s minimalist slip dress longline satin evening dress",
+      "gender": "female"
+    },
+    {
+      "query": "90s slip dress with cowl neck bodycon fit",
+      "gender": "female"
+    },
+    {
+      "query": "90s slip dress lace trim sheer panel going out dress",
+      "gender": "female"
+    },
+    {
+      "query": "90s silk-like slip dress in satin rose print",
+      "gender": "female"
+    },
+    {
+      "query": "90s slip dress for women slip midi dress with side slits",
+      "gender": "female"
+    },
+    {
+      "query": "1990s slip dress men satin or silky nightwear style",
+      "gender": "male"
+    },
+    {
+      "query": "90s slip dress unisex minimalist satin slip style",
+      "gender": "male"
+    },
+    {
+      "query": "90s slip dress casual day to night outfit women",
+      "gender": "female"
+    }
+  ]
+}

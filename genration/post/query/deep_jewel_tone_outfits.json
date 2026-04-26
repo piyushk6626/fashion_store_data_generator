@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Deep jewel-tone outfits",
+    "start_date": "2026-01-15",
+    "peak_date": "2026-02-09",
+    "end_date": "2026-02-27",
+    "peak_height": 71.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "deep jewel tone outfit set women",
+      "gender": "female"
+    },
+    {
+      "query": "emerald green satin slip dress outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "royal blue velvet blazer outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "deep burgundy knit co ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "smaragd green long sleeve wrap dress women",
+      "gender": "female"
+    },
+    {
+      "query": "purple jewel tone evening dress women",
+      "gender": "female"
+    },
+    {
+      "query": "teal and emerald jewel tone casual outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "plum jewel tone suit jacket and trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "dark garnet red monochrome outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "deep jewel tone midi dress outfit unisex",
+      "gender": "male"
+    }
+  ]
+}

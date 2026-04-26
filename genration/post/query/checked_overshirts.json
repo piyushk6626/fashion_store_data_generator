@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Checked overshirts",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-10-03",
+    "end_date": "2026-11-02",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "checked overshirt jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "women checked overshirt shacket",
+      "gender": "female"
+    },
+    {
+      "query": "tartan checked overshirt casual jacket",
+      "gender": "male"
+    },
+    {
+      "query": "small check overshirt layered shirt jacket",
+      "gender": "female"
+    },
+    {
+      "query": "black and white checked overshirt men",
+      "gender": "male"
+    },
+    {
+      "query": "brown checked flannel overshirt women",
+      "gender": "female"
+    },
+    {
+      "query": "beige check overshirt lightweight shacket",
+      "gender": "male"
+    },
+    {
+      "query": "checked overshirt for men workwear",
+      "gender": "male"
+    },
+    {
+      "query": "checked overshirt women utility style",
+      "gender": "female"
+    },
+    {
+      "query": "oversized checked shacket overshirt unisex",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Strappy flat sandals",
+    "start_date": "2026-04-25",
+    "peak_date": "2026-05-19",
+    "end_date": "2026-06-08",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 44
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "strappy flat sandals for women",
+      "gender": "female"
+    },
+    {
+      "query": "flat thong sandals with ankle straps women",
+      "gender": "female"
+    },
+    {
+      "query": "minimal strappy flat sandals nude and tan",
+      "gender": "female"
+    },
+    {
+      "query": "lace up strappy flat sandals women summer",
+      "gender": "female"
+    },
+    {
+      "query": "chunky sole strappy flat sandals women",
+      "gender": "female"
+    },
+    {
+      "query": "strappy flat sandals with low block heel alternative",
+      "gender": "female"
+    },
+    {
+      "query": "men's strappy flat sandals",
+      "gender": "male"
+    },
+    {
+      "query": "men's minimalist ankle strap flat sandals",
+      "gender": "male"
+    },
+    {
+      "query": "unisex strappy flat sandals slip on",
+      "gender": "female"
+    },
+    {
+      "query": "kids strappy flat sandals summer",
+      "gender": "female"
+    }
+  ]
+}

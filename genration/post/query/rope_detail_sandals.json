@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rope-detail sandals",
+    "start_date": "2026-04-14",
+    "peak_date": "2026-05-14",
+    "end_date": "2026-06-21",
+    "peak_height": 69.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 68
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "rope detail sandals for women",
+      "gender": "female"
+    },
+    {
+      "query": "rope strap sandals with braided detail",
+      "gender": "female"
+    },
+    {
+      "query": "men rope detail sandals flat",
+      "gender": "male"
+    },
+    {
+      "query": "rope tie gladiator sandals",
+      "gender": "female"
+    },
+    {
+      "query": "knotted rope sandals slip on",
+      "gender": "female"
+    },
+    {
+      "query": "braided rope sandal heels",
+      "gender": "female"
+    },
+    {
+      "query": "rope detail thong sandals",
+      "gender": "female"
+    },
+    {
+      "query": "rope lace-up sandals with woven straps",
+      "gender": "female"
+    },
+    {
+      "query": "men braided rope sandals summer",
+      "gender": "male"
+    },
+    {
+      "query": "unisex rope detail sandals pool beach",
+      "gender": "male"
+    }
+  ]
+}

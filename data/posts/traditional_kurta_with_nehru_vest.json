@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Traditional kurta with Nehru vest",
+    "start_date": "2026-09-01",
+    "peak_date": "2026-09-07",
+    "end_date": "2026-09-08",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Festive Kurta + Nehru Vest Styling Sprint",
+      "direction_summary": "Create a week-of-festive content series that shows how a traditional kurta instantly feels modern when layered with a Nehru vest—different silhouettes, textures, and occasions across the same core outfit formula.",
+      "example_post_concept": "A 7-day carousel where the first slide explains the “kurta + Nehru vest” base, and each following slide shows one specific festive variation (color/material/shoe + accessory pairing).",
+      "trend_logic": "Traditional kurta layering with a Nehru vest is a repeatable festive staple (easy to style, photo-friendly, and culturally rooted), which naturally matches a 7-day peak window leading up to the festival cycle. The format variety (reels, GRWM, outfit breakdown, transitions) keeps the same trend fresh without feeling repetitive.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with an unlayered kurta and quickly transition into the Nehru vest with a snap-on overlay, then show 3 angles of the final look with festive background beats."
+        },
+        {
+          "post_idea": "GRWM video: Style a solid kurta (front buttoned) with a patterned Nehru vest, then finish with juttis + a pocket square—close-up the fabric texture at the end for that “buy-this” moment."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: Slide 1 shows the kurta neckline and vest collar alignment; slides 2–4 show how sleeve fit, vest length, and waist definition change the whole silhouette."
+        },
+        {
+          "post_idea": "Styling video: Do a ‘3 vest swaps’ concept over the same kurta—solid black vest, embroidered vest, and subtle jacquard vest—then end with which one looks best for daytime pooja vs night parties."
+        },
+        {
+          "post_idea": "Transition reel: Button up sequence reel—show the Nehru vest being worn over the kurta (no talking), then cut to a festive table/mandap-style setting for the mood reveal."
+        },
+        {
+          "post_idea": "Lookbook reel: Create a ‘where to wear’ reel—temple/house function, family dinner, and sibling wedding guest—each scene features the same kurta + different Nehru vest styling (brooch, watch, belt or no belt)."
+        },
+        {
+          "post_idea": "Carousel: “Color pairing that never fails” using kurta base colors (ivory, maroon, teal) with matching vest tones—include quick swap captions for accessories like oxidized earrings and a slim chain."
+        }
+      ]
+    }
+  ]
+}

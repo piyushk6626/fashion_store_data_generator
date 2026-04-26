@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Ethnic wear with devotional color themes",
+    "start_date": "2026-09-04",
+    "peak_date": "2026-09-13",
+    "end_date": "2026-09-15",
+    "peak_height": 85.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "devotional color theme ethnic wear saree with temple inspired motifs",
+      "gender": "female"
+    },
+    {
+      "query": "ethnic wear in auspicious devotional colors salwar kameez set",
+      "gender": "female"
+    },
+    {
+      "query": "navratri special ethnic wear lehenga in traditional festive colors",
+      "gender": "female"
+    },
+    {
+      "query": "puja wear kurta set in maroon gold cream devotional palette",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic wear co-ord set with devotional color themes like saffron and mustard",
+      "gender": "female"
+    },
+    {
+      "query": "temple festival ethnic wear anarkali dress in traditional auspicious colors",
+      "gender": "female"
+    },
+    {
+      "query": "men's ethnic kurta pajama set in red gold devotional colors",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic wear with religious motifs and devotional color schemes ethnic dress",
+      "gender": "female"
+    },
+    {
+      "query": "kids ethnic wear for festival in devotional colors (saree lehenga set)",
+      "gender": "female"
+    },
+    {
+      "query": "unisex ethnic wear dupatta stole and kurta in devotional color themes",
+      "gender": "male"
+    }
+  ]
+}

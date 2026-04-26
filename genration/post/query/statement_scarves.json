@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Statement scarves",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-29",
+    "end_date": "2026-03-04",
+    "peak_height": 67.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "statement scarf oversized print scarf",
+      "gender": "female"
+    },
+    {
+      "query": "bold pattern statement scarf lightweight",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit statement scarf winter scarf",
+      "gender": "female"
+    },
+    {
+      "query": "designer style statement scarf for women satin",
+      "gender": "female"
+    },
+    {
+      "query": "large square silk statement scarf print",
+      "gender": "female"
+    },
+    {
+      "query": "men's statement scarf bold color knit scarf",
+      "gender": "male"
+    },
+    {
+      "query": "men oversized scarf statement style wool blend",
+      "gender": "male"
+    },
+    {
+      "query": "trending graphic scarf statement unisex",
+      "gender": "male"
+    },
+    {
+      "query": "statement scarf for formal outfit silk scarf",
+      "gender": "female"
+    },
+    {
+      "query": "statement scarf fringe tassel boho scarf",
+      "gender": "female"
+    }
+  ]
+}

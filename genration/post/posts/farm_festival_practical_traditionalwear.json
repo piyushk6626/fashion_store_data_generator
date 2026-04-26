@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Farm-festival practical traditionalwear",
+    "start_date": "2026-01-03",
+    "peak_date": "2026-01-09",
+    "end_date": "2026-01-10",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Farm-Festival Fit Checks: Practical Traditionalwear",
+      "direction_summary": "Create a week-long series of practical, farm-festival-ready traditional outfits that look styled but are built for movement—walking fields, market runs, and evening bonfires. Each post shows how to wear traditional pieces in a modern, functional way.",
+      "example_post_concept": "A “Farm-Festival Fit Checks” reel featuring three traditional looks with close-ups on pockets, breathable layers, and how to style scarves for windy outdoor settings.",
+      "trend_logic": "This trend peaks around a festive farm-festival vibe where people want traditionalwear that’s comfortable and practical for daytime activities and cooler evenings. A daily fit-check format with visual “proof” (movement shots, details, outfit breakdowns) matches how audiences engage with real outfit inspiration during short holiday cycles.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM reel: style a traditional kurta set with a utility-style belt/sash, then show the full outfit in motion (walking + sitting) for farm-ground comfort."
+        },
+        {
+          "post_idea": "Carousel “Market-to-Field Traditional”: 6 slides showing one base traditional outfit remixed with different footwear (flat, ankle boots, sandals) and a practical sling/bag placement."
+        },
+        {
+          "post_idea": "Transition reel: from daytime farm work look to dusk festival look by swapping a scarf/dupatta and layering a light outer piece—keep the same traditional silhouette."
+        },
+        {
+          "post_idea": "Outfit breakdown post: close-up details of breathable natural-fiber textures, how to roll sleeves/adjust hems, and where to add pockets without changing the traditional look."
+        },
+        {
+          "post_idea": "Styling video: 3 ways to tie a traditional headscarf for wind—show the tie methods clearly, then film quick head-turn shots outdoors for “real weather” proof."
+        },
+        {
+          "post_idea": "Reel “Color Field Match”: pick 2 earthy traditional colorways (mustard/olive/indigo) and show how to style them with matching accessories for photo-ready farm backgrounds."
+        },
+        {
+          "post_idea": "Quick tutorial post: how to style a traditional dress/salwar with a practical underskirt or breathable slip layer for comfort during festival walking and sitting."
+        }
+      ]
+    }
+  ]
+}

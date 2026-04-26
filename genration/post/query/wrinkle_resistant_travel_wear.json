@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Wrinkle-resistant travel wear",
+    "start_date": "2026-06-28",
+    "peak_date": "2026-08-03",
+    "end_date": "2026-08-25",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 58
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "wrinkle resistant travel outfit for men",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle-free travel dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "wrinkle resistant travel pants men",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle free button down travel shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle resistant travel blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "packable wrinkle resistant travel sets women",
+      "gender": "female"
+    },
+    {
+      "query": "wrinkle resistant travel chinos slim fit men",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle-free lightweight travel skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "easy care wrinkle resistant travel wear unisex",
+      "gender": "male"
+    },
+    {
+      "query": "wrinkle resistant travel wear for flight commuting women",
+      "gender": "female"
+    }
+  ]
+}

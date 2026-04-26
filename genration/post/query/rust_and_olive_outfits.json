@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rust and olive outfits",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-09-24",
+    "end_date": "2026-10-26",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "rust and olive outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "rust and olive utility jacket outfit",
+      "gender": "male"
+    },
+    {
+      "query": "olive cargo pants rust shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "olive chinos rust knit sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "rust and olive boho dress",
+      "gender": "female"
+    },
+    {
+      "query": "olive skirt with rust top outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "rust and olive casual two piece set women",
+      "gender": "female"
+    },
+    {
+      "query": "rust and olive workwear jumpsuit",
+      "gender": "female"
+    },
+    {
+      "query": "rust and olive fall outfit women cardigan",
+      "gender": "female"
+    },
+    {
+      "query": "rust and olive unisex matching set",
+      "gender": "male"
+    }
+  ]
+}

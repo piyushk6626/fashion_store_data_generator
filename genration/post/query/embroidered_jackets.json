@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Embroidered jackets",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "embroidered denim jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered bomber jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered varsity jacket unisex",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered suede jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered utility jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered biker jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered leather jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered patchwork jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered jacket for wedding guest women",
+      "gender": "female"
+    }
+  ]
+}

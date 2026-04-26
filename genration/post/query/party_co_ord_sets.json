@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Party co-ord sets",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-13",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "women party co-ord set sequin top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "men party co-ord set shirt and trousers matching set",
+      "gender": "male"
+    },
+    {
+      "query": "womens satin co-ord set camisole and wide leg trousers for party",
+      "gender": "female"
+    },
+    {
+      "query": "mens velvet co-ord set blazer and trousers for wedding guest party",
+      "gender": "male"
+    },
+    {
+      "query": "girls kids party co-ord set matching dress top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "womens embellished crop jacket and trousers co-ord set for night out",
+      "gender": "female"
+    },
+    {
+      "query": "mens linen co-ord set shirt and shorts for summer party",
+      "gender": "male"
+    },
+    {
+      "query": "womens lounge to party co-ord set matching top and mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "womens printed co-ord set matching blouse and trousers for party",
+      "gender": "female"
+    },
+    {
+      "query": "mens coordinated two piece party set t-shirt and cargo trousers",
+      "gender": "male"
+    }
+  ]
+}

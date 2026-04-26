@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Heritage Maharashtrian styling elements",
+    "start_date": "2026-08-31",
+    "peak_date": "2026-09-08",
+    "end_date": "2026-09-11",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Maharashtrian heritage saree with traditional motifs and border",
+      "gender": "female"
+    },
+    {
+      "query": "Nauvari saree drape traditional Maharashtrian styling elements",
+      "gender": "female"
+    },
+    {
+      "query": "Maharashtrian wedding saree with kasuti-inspired embroidery and temple border",
+      "gender": "female"
+    },
+    {
+      "query": "Kolhapuri chappal inspired footwear for Maharashtrian heritage outfits",
+      "gender": "female"
+    },
+    {
+      "query": "Maharashtrian traditional kurta set with pheta (turban) styling elements",
+      "gender": "male"
+    },
+    {
+      "query": "Peshwai style bandhgala jacket for Maharashtrian heritage look",
+      "gender": "male"
+    },
+    {
+      "query": "Men’s Maharashtrian traditional waistcoat with gota work and ethnic embroidery",
+      "gender": "male"
+    },
+    {
+      "query": "Maharashtrian vintage look lehenga choli with heritage embroidery and motifs",
+      "gender": "female"
+    },
+    {
+      "query": "Kids Maharashtrian heritage outfit (saree or kurta) for wedding function",
+      "gender": "female"
+    },
+    {
+      "query": "Unisex heritage Maharashtrian inspired bandhani scarf and stole for festive styling",
+      "gender": "male"
+    }
+  ]
+}

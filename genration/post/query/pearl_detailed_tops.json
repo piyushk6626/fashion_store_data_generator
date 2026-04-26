@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pearl-detailed tops",
+    "start_date": "2026-11-10",
+    "peak_date": "2026-11-19",
+    "end_date": "2026-11-20",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pearl embellished blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl detailed button down shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl trim knit top women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl beaded camisole top women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl detailed satin top women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished t shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl detailed shirt for men",
+      "gender": "male"
+    },
+    {
+      "query": "pearl button detail polo shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "pearled neckline top unisex",
+      "gender": "male"
+    },
+    {
+      "query": "pearl detailed top for teen girls",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Relaxed straight-fit trousers",
+    "start_date": "2026-09-03",
+    "peak_date": "2026-10-09",
+    "end_date": "2026-11-11",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 69
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "relaxed straight fit trousers for men",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed straight leg trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "men's loose straight-fit chinos",
+      "gender": "male"
+    },
+    {
+      "query": "women's relaxed straight-fit cotton trousers",
+      "gender": "female"
+    },
+    {
+      "query": "wide relaxed straight trousers casual everyday",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed straight-fit linen blend trousers",
+      "gender": "female"
+    },
+    {
+      "query": "mens relaxed straight-leg dress trousers",
+      "gender": "male"
+    },
+    {
+      "query": "women relaxed straight-leg smart trousers",
+      "gender": "female"
+    },
+    {
+      "query": "tapered relaxed straight trousers (not skinny)",
+      "gender": "male"
+    },
+    {
+      "query": "high waist relaxed straight trousers women",
+      "gender": "female"
+    }
+  ]
+}

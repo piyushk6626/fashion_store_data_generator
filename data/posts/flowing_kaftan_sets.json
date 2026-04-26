@@ -1,0 +1,73 @@
+{
+  "trend": {
+    "trend": "Flowing kaftan sets",
+    "start_date": "2026-03-08",
+    "peak_date": "2026-03-20",
+    "end_date": "2026-03-21",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "direction_count": 2,
+  "cycle_length": 13,
+  "generated_post_count": 13,
+  "directions": [
+    {
+      "title": "Caftan Set Styling—Glow-Up in Motion",
+      "direction_summary": "Create fast, festive content that shows how flowing kaftan sets move—cinematic drape shots, transitions, and quick styling swaps for the same set.",
+      "example_post_concept": "A transition reel that starts with a plain flowing kaftan set look, then adds accessories, then switches footwear/hairstyle while the fabric movement stays the hero.",
+      "trend_logic": "Festive “flowing” sets naturally trend on visual motion (wind/drape/turns). Short-form transitions and GRWMs map perfectly to peak-date hype and repeatable styling for the same outfit base.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: film a 3-second “spin test” of a kaftan set—walk, turn, then close-up on the hem swish to prove the drape in motion."
+        },
+        {
+          "post_idea": "Transition reel: start with the kaftan worn loose, then quick cut to a half-tuck + belt moment (same set) with on-screen “festive fit upgrade” text."
+        },
+        {
+          "post_idea": "GRWM: style the kaftan set for a dinner vibe—show hair slick-back, statement earrings, and a bold lip while the kaftan fabric frames the face."
+        },
+        {
+          "post_idea": "Outfit breakdown: carousel showing 4 micro-looks from one set—belted, open-layer with mini bag, monochrome tone-on-tone, and matching sandals."
+        },
+        {
+          "post_idea": "Styling video: “how to tie it for 3 different lengths”—demonstrate knot placement so the kaftan reads short/medium/long without changing outfits."
+        },
+        {
+          "post_idea": "Transition reel: swap from flat to heeled sandals mid-motion—record the same walkway to highlight how the flowing silhouette changes."
+        },
+        {
+          "post_idea": "Content angle for shoppers: reel that shows close-ups of fabric + stitching/kaftan cuff details, then ends with a full fit reveal on a festive backdrop."
+        }
+      ]
+    },
+    {
+      "title": "Event-Ready Kaftan Sets (Easy Looks, Big Impact)",
+      "direction_summary": "Focus on practical, ready-to-wear festive use-cases—what to pair the set with for specific moments, plus quick packing and care tips that keep the look flawless.",
+      "example_post_concept": "A carousel titled “Kaftan Set for Every Plan” with 5 slides: brunch, family dinner, date night, travel day, and party-lite—each slide shows the exact pairings.",
+      "trend_logic": "Festive kaftan sets win when they’re positioned as multi-event solutions. Clear, scenario-based styling content performs well during peak periods and encourages quick purchase decisions.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Kaftan Set for 3 Plans”—brunch with raffia bag, sunset photos with gold hoops, and dinner with strappy heels (one set, different add-ons)."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: show how to style the set with a lightweight layering piece (cropped cardigan or sheer wrap) for indoor-to-outdoor festive temps."
+        },
+        {
+          "post_idea": "Styling video: pack-with-me—fold the kaftan set, then do a quick “no-fuss refresh” steam/wear shot to prove it stays flowy after travel."
+        },
+        {
+          "post_idea": "Reel: “accessory math” where you keep the kaftan set constant and test 3 earring options (chunky, delicate, cuff) while the camera stays on movement."
+        },
+        {
+          "post_idea": "Transition reel: go from casual daytime kaftan set to festive night—add a waist bag + bolder lip + changed footwear in quick cuts."
+        },
+        {
+          "post_idea": "Carousel checklist: “Festive Kaftan Set Must-Haves”—show belt, statement earrings, clutch size, and one hair option, ending with a full look photo."
+        }
+      ]
+    }
+  ]
+}

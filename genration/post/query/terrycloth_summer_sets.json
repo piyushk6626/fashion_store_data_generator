@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Terrycloth summer sets",
+    "start_date": "2026-04-13",
+    "peak_date": "2026-05-03",
+    "end_date": "2026-05-30",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "terrycloth summer set two piece matching outfit",
+      "gender": "female"
+    },
+    {
+      "query": "terry cloth short set women button down top matching shorts",
+      "gender": "female"
+    },
+    {
+      "query": "men's terrycloth summer set t-shirt and shorts lounge set",
+      "gender": "male"
+    },
+    {
+      "query": "unisex terry cloth matching set shirt and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "terrycloth polo top and shorts set summer",
+      "gender": "male"
+    },
+    {
+      "query": "terrycloth crop top and skirt set summer",
+      "gender": "female"
+    },
+    {
+      "query": "terrycloth lounge set matching long sleeve top shorts",
+      "gender": "female"
+    },
+    {
+      "query": "beige terrycloth co-ord set summer matching shorts and top",
+      "gender": "female"
+    },
+    {
+      "query": "white terrycloth set women oversized hoodie and shorts",
+      "gender": "female"
+    },
+    {
+      "query": "bold color terry cloth summer set women matching set",
+      "gender": "female"
+    }
+  ]
+}

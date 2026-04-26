@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Longline waistcoats",
+    "start_date": "2026-08-29",
+    "peak_date": "2026-10-03",
+    "end_date": "2026-10-25",
+    "peak_height": 53.0,
+    "trend_type": "Random",
+    "cycle_length": 57
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "longline waistcoat men",
+      "gender": "male"
+    },
+    {
+      "query": "extended length waistcoat jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "longline waistcoat vest tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "black longline waistcoat formal vest",
+      "gender": "male"
+    },
+    {
+      "query": "brown longline waistcoat tweed style",
+      "gender": "male"
+    },
+    {
+      "query": "longline waistcoat for wedding guest",
+      "gender": "male"
+    },
+    {
+      "query": "longline waistcoat for work smart casual",
+      "gender": "male"
+    },
+    {
+      "query": "longline waistcoat dressy layering vest women",
+      "gender": "female"
+    },
+    {
+      "query": "longline waistcoat vest blazer style women",
+      "gender": "female"
+    },
+    {
+      "query": "longline waistcoat cardigan style women",
+      "gender": "female"
+    }
+  ]
+}

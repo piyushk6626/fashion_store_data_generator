@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Dusty pink tailoring",
+    "start_date": "2026-06-16",
+    "peak_date": "2026-07-19",
+    "end_date": "2026-08-04",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "dusty pink blazer tailored fit",
+      "gender": "female"
+    },
+    {
+      "query": "dusty rose suit jacket slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "dusty pink tailored trousers",
+      "gender": "female"
+    },
+    {
+      "query": "dusty rose tailored suit pants",
+      "gender": "male"
+    },
+    {
+      "query": "dusty pink tailored blazer mens",
+      "gender": "male"
+    },
+    {
+      "query": "dusty pink double breasted blazer",
+      "gender": "female"
+    },
+    {
+      "query": "dusty rose structured blazer office wear",
+      "gender": "female"
+    },
+    {
+      "query": "dusty pink tailored suit set blazer and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "dusty pink wool blend suit blazer",
+      "gender": "male"
+    },
+    {
+      "query": "dusty rose tailoring dress suit or matching set",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Ruffle sarees",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-10",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "ruffle saree with blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "organza ruffle saree for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered ruffle saree for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "boho ruffle saree with tassel detailing",
+      "gender": "female"
+    },
+    {
+      "query": "ruffled pallu saree lightweight chiffon",
+      "gender": "female"
+    },
+    {
+      "query": "designer ruffle saree party wear",
+      "gender": "female"
+    },
+    {
+      "query": "pastel ruffle saree for daytime events",
+      "gender": "female"
+    },
+    {
+      "query": "black ruffle saree with fitted blouse",
+      "gender": "female"
+    },
+    {
+      "query": "red ruffle saree for bridal functions",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle saree drape with matching blouse (size inclusive)",
+      "gender": "female"
+    }
+  ]
+}

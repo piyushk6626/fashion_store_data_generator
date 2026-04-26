@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Statement dupatta trend",
+    "start_date": "2026-11-05",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-16",
+    "peak_height": 93.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "statement dupatta for wedding wear women",
+      "gender": "female"
+    },
+    {
+      "query": "heavy embellished statement dupatta with border for festive outfits",
+      "gender": "female"
+    },
+    {
+      "query": "designer statement dupatta for party wear women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered statement dupatta with mirror work women",
+      "gender": "female"
+    },
+    {
+      "query": "organza statement dupatta with sequin work for cocktail outfit",
+      "gender": "female"
+    },
+    {
+      "query": "silk statement dupatta for ethnic wear women",
+      "gender": "female"
+    },
+    {
+      "query": "statement dupatta set with matching kurti for festive season",
+      "gender": "female"
+    },
+    {
+      "query": "men statement dupatta style stole for indo western outfits",
+      "gender": "male"
+    },
+    {
+      "query": "unisex statement dupatta style dupatta scarf for events",
+      "gender": "male"
+    },
+    {
+      "query": "printed statement dupatta in bold colors for casual ethnic wear women",
+      "gender": "female"
+    }
+  ]
+}

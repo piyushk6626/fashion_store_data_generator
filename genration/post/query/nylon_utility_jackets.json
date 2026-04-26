@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Nylon utility jackets",
+    "start_date": "2026-06-21",
+    "peak_date": "2026-07-12",
+    "end_date": "2026-08-01",
+    "peak_height": 66.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "nylon utility jacket men lightweight water resistant",
+      "gender": "male"
+    },
+    {
+      "query": "nylon utility jacket women lightweight water resistant",
+      "gender": "female"
+    },
+    {
+      "query": "men nylon tactical utility jacket multi pocket",
+      "gender": "male"
+    },
+    {
+      "query": "women nylon tactical utility jacket cargo pockets",
+      "gender": "female"
+    },
+    {
+      "query": "oversized nylon utility jacket unisex streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "cropped nylon utility jacket women street style",
+      "gender": "female"
+    },
+    {
+      "query": "men black nylon utility jacket with hood",
+      "gender": "male"
+    },
+    {
+      "query": "women olive nylon utility jacket with drawstring waist",
+      "gender": "female"
+    },
+    {
+      "query": "retro nylon utility jacket men vintage inspired",
+      "gender": "male"
+    },
+    {
+      "query": "nylon utility jacket kids boys girls lightweight outdoor",
+      "gender": "male"
+    }
+  ]
+}

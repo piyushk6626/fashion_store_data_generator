@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Tassel-detail dupattas",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-19",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Tassel-Show Closeups",
+      "direction_summary": "Make tassels the hero—tight shots, movement, and texture. Content focuses on how the tassel detail elevates plain festive looks and how to style around it without overdoing it.",
+      "example_post_concept": "A quick transition reel that starts with a plain kurta, then a tassel-detail dupatta reveal with close-up sways and outfit cut-ins.",
+      "trend_logic": "Tassel-detail dupattas are highly visual; festive audiences stop for movement + texture. Closeups and transition-style edits match the peak around mid-October celebrations and feel “new” even with simple base outfits.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel: “Before” without the dupatta vs “After” with a tassel-detail dupatta—cut to three close-up angles of the tassels moving as you walk."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: show 4 neck-to-waist styling zones (pinned drape, tassel placement, sleeve pairing, bottom silhouette) using the same dupatta on different kurtas."
+        },
+        {
+          "post_idea": "Styling video (10–15s): one drape method tutorial—how to position the tassels at the shoulder seam so they frame your face in photos."
+        },
+        {
+          "post_idea": "Reel with B-roll: film tassels against a plain wall then against patterned fabric to prove “contrast works” and avoid clashing during festive lighting."
+        },
+        {
+          "post_idea": "GRWM: do a quick makeup + hair setup while the camera stays on dupatta tassel detailing as you secure it (hands + safety pins + final sway shot)."
+        },
+        {
+          "post_idea": "Comparison reel: “No tassels vs tassels” by restyling the same plain dupatta base—use a split screen to highlight why tassels read festive instantly."
+        }
+      ]
+    },
+    {
+      "title": "Festive Outfit Formulas (No-Fuss)",
+      "direction_summary": "Give practical, repeatable outfit recipes built around tassel dupattas—what to wear them with, where to keep the rest minimal, and how to style for different festive moments.",
+      "example_post_concept": "A reel series showing one dupatta worn three ways: day puja, evening dinner, and wedding function—each with a different kurta silhouette and footwear.",
+      "trend_logic": "Fast fashion audiences want quick formulas during festive peaks. Dupattas act as the statement piece, so “pairing rules” perform well and reduce decision fatigue during the 10/8–10/19 window.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown reel: one tassel dupatta styled with (1) solid straight kurta, (2) A-line kurta, (3) waist-seamed kurta—show how tassels balance each silhouette."
+        },
+        {
+          "post_idea": "Styling video: “Minimal base, maximum tassel” — pair a plain kurta + simple earrings, then add only one extra element (belt or bangles) for a cohesive festive look."
+        },
+        {
+          "post_idea": "Carousel: 5 footwear pairings for tassel dupattas (juttis, kolhapuris, block heels, sandals, mojaris) with a close-up of tassels near the waist in each slide."
+        },
+        {
+          "post_idea": "GRWM for a festive dinner: style the dupatta for seated photos (drape angle + pin placement) so tassels don’t pool—final shot includes a sitting sway clip."
+        },
+        {
+          "post_idea": "Transition reel: “From ceremony to function” by swapping only the bottom—straight pants → palazzo → straight pants—keeping the tassel dupatta consistent as the hero piece."
+        }
+      ]
+    }
+  ]
+}

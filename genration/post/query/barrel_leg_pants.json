@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Barrel-leg pants",
+    "start_date": "2026-02-15",
+    "peak_date": "2026-03-01",
+    "end_date": "2026-03-16",
+    "peak_height": 48.0,
+    "trend_type": "Random",
+    "cycle_length": 29
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "barrel leg pants for women",
+      "gender": "female"
+    },
+    {
+      "query": "women’s wide barrel leg trousers",
+      "gender": "female"
+    },
+    {
+      "query": "high waisted barrel leg pants women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s barrel leg jeans straight wide leg",
+      "gender": "male"
+    },
+    {
+      "query": "men’s barrel leg trousers tapered ankle",
+      "gender": "male"
+    },
+    {
+      "query": "corduroy barrel leg pants",
+      "gender": "female"
+    },
+    {
+      "query": "linen barrel leg pants summer",
+      "gender": "female"
+    },
+    {
+      "query": "tailored barrel leg suit pants",
+      "gender": "male"
+    },
+    {
+      "query": "barrel leg pants for petite women",
+      "gender": "female"
+    },
+    {
+      "query": "barrel leg pants men relaxed fit",
+      "gender": "male"
+    }
+  ]
+}

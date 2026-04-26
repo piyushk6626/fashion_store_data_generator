@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Shine-texture handbags",
+    "start_date": "2026-11-06",
+    "peak_date": "2026-11-14",
+    "end_date": "2026-11-17",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "shiny texture handbags with metallic finish",
+      "gender": "female"
+    },
+    {
+      "query": "glossy leather shine handbag",
+      "gender": "female"
+    },
+    {
+      "query": "sequined shine texture crossbody bag",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather shine handbag shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "metallic satin shine handbag clutch",
+      "gender": "female"
+    },
+    {
+      "query": "sparkly textured mini handbag women",
+      "gender": "female"
+    },
+    {
+      "query": "iridescent shine texture tote bag",
+      "gender": "female"
+    },
+    {
+      "query": "shimmer textured handbag with metallic hardware",
+      "gender": "female"
+    },
+    {
+      "query": "shiny textured handbag for men (metallic finish)",
+      "gender": "male"
+    },
+    {
+      "query": "statement shine texture handbag unisex",
+      "gender": "female"
+    }
+  ]
+}

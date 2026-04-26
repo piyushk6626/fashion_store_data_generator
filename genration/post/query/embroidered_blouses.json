@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Embroidered blouses",
+    "start_date": "2026-02-08",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-04-11",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "embroidered blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "women boho embroidered peasant blouse",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered long sleeve blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered blouse with puff sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered silk blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "linen embroidered blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered casual blouse women v neck",
+      "gender": "female"
+    },
+    {
+      "query": "men embroidered shirt blouse style",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered button up shirt men traditional",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered blouse unisex linen top",
+      "gender": "male"
+    }
+  ]
+}

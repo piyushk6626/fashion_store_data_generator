@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft power suits",
+    "start_date": "2026-09-16",
+    "peak_date": "2026-10-20",
+    "end_date": "2026-11-25",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 70
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft power suits for women",
+      "gender": "female"
+    },
+    {
+      "query": "soft power blazer and trousers set women",
+      "gender": "female"
+    },
+    {
+      "query": "soft tailoring suits in neutral colors women",
+      "gender": "female"
+    },
+    {
+      "query": "soft power suits for men",
+      "gender": "male"
+    },
+    {
+      "query": "soft tailored suit jacket and pants set men",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed soft power suit in beige navy men",
+      "gender": "male"
+    },
+    {
+      "query": "soft power oversized suit women",
+      "gender": "female"
+    },
+    {
+      "query": "soft power slim fit suit men",
+      "gender": "male"
+    },
+    {
+      "query": "soft power business casual suit set for women",
+      "gender": "female"
+    },
+    {
+      "query": "soft power wedding guest suit men",
+      "gender": "male"
+    }
+  ]
+}

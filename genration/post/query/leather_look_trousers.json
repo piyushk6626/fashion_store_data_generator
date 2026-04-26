@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Leather-look trousers",
+    "start_date": "2026-01-12",
+    "peak_date": "2026-02-03",
+    "end_date": "2026-02-24",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "leather look trousers for men",
+      "gender": "male"
+    },
+    {
+      "query": "leather-effect skinny trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "women's leather-look straight leg trousers",
+      "gender": "female"
+    },
+    {
+      "query": "leather-look wide leg trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "black faux leather trousers men slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "brown faux leather look trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "stretch leather look leggings trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "leather-look cargo trousers",
+      "gender": "male"
+    },
+    {
+      "query": "leather look trousers for women high waisted",
+      "gender": "female"
+    },
+    {
+      "query": "new season leather-look trousers faux leather pants",
+      "gender": "female"
+    }
+  ]
+}

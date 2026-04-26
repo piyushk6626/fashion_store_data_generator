@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight cropped cardigans",
+    "start_date": "2026-02-07",
+    "peak_date": "2026-03-09",
+    "end_date": "2026-04-09",
+    "peak_height": 76.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 61
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight cropped cardigan sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "cropped cardigan lightweight knit top for summer women",
+      "gender": "female"
+    },
+    {
+      "query": "short cardigan sweater breathable lightweight layer women",
+      "gender": "female"
+    },
+    {
+      "query": "summer cropped button-up cardigan lightweight women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cropped cardigan in linen blend women",
+      "gender": "female"
+    },
+    {
+      "query": "men lightweight cropped cardigan sweater",
+      "gender": "male"
+    },
+    {
+      "query": "short knit cardigan lightweight summer men",
+      "gender": "male"
+    },
+    {
+      "query": "cropped cardigan sweater with buttons lightweight men",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight cropped cardigan unisex",
+      "gender": "female"
+    },
+    {
+      "query": "teen girls lightweight cropped cardigan",
+      "gender": "female"
+    }
+  ]
+}

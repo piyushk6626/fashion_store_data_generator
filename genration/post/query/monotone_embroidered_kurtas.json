@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Monotone embroidered kurtas",
+    "start_date": "2026-03-11",
+    "peak_date": "2026-03-17",
+    "end_date": "2026-03-20",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "monotone embroidered kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "solid color embroidered kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "black monochrome embroidered short kurta",
+      "gender": "male"
+    },
+    {
+      "query": "white-on-white embroidered kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "beige monotone embroidered kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "minimal solid color threadwork kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "monotone embroidered kurta for women",
+      "gender": "female"
+    },
+    {
+      "query": "solid colour embroidered long kurti women",
+      "gender": "female"
+    },
+    {
+      "query": "neutral monochrome embroidered kurti for festive wear women",
+      "gender": "female"
+    },
+    {
+      "query": "kids monochrome embroidered kurta for boys",
+      "gender": "male"
+    }
+  ]
+}

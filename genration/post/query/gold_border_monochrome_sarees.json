@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gold border monochrome sarees",
+    "start_date": "2026-10-14",
+    "peak_date": "2026-10-20",
+    "end_date": "2026-10-22",
+    "peak_height": 85.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gold border monochrome saree for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "black and gold border monochrome saree with zari work",
+      "gender": "female"
+    },
+    {
+      "query": "white saree with gold border monochrome bridal wear",
+      "gender": "female"
+    },
+    {
+      "query": "cream saree with gold border monochrome silk saree",
+      "gender": "female"
+    },
+    {
+      "query": "navy blue monochrome saree with gold border for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "maroon monochrome saree with thin gold border",
+      "gender": "female"
+    },
+    {
+      "query": "georgette monochrome saree with gold border and contrast pallu",
+      "gender": "female"
+    },
+    {
+      "query": "banarasi style monochrome saree with gold border",
+      "gender": "female"
+    },
+    {
+      "query": "party wear monochrome saree with gold foil border",
+      "gender": "female"
+    },
+    {
+      "query": "designer monochrome saree with ornate gold border",
+      "gender": "female"
+    }
+  ]
+}

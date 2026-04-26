@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Quilted vests",
+    "start_date": "2026-09-22",
+    "peak_date": "2026-10-11",
+    "end_date": "2026-11-01",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 40
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "quilted vest men",
+      "gender": "male"
+    },
+    {
+      "query": "quilted puffer vest for men",
+      "gender": "male"
+    },
+    {
+      "query": "women's quilted vest jacket",
+      "gender": "female"
+    },
+    {
+      "query": "quilted utility vest women",
+      "gender": "female"
+    },
+    {
+      "query": "stand collar quilted vest",
+      "gender": "male"
+    },
+    {
+      "query": "zip up quilted vest with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "quilted bodywarmer vest for layering",
+      "gender": "male"
+    },
+    {
+      "query": "padded quilted vest for cold weather",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight quilted vest",
+      "gender": "male"
+    },
+    {
+      "query": "women's oversized quilted vest",
+      "gender": "female"
+    }
+  ]
+}

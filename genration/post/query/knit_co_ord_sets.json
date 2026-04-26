@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Knit co-ord sets",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-20",
+    "end_date": "2026-02-16",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 46
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "knit co-ord set for women matching top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "womens ribbed knit co ord set two piece outfit",
+      "gender": "female"
+    },
+    {
+      "query": "knitted cardigan and knit trousers co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit co-ord set sweater and pants women",
+      "gender": "female"
+    },
+    {
+      "query": "knit co-ord set for men matching sweater and joggers",
+      "gender": "male"
+    },
+    {
+      "query": "mens cable knit co ord set matching knit top and bottoms",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed knit co-ord set lounge wear two piece men",
+      "gender": "male"
+    },
+    {
+      "query": "neutral knit co ord set women beige sage two piece outfit",
+      "gender": "female"
+    },
+    {
+      "query": "knit co-ord set for maternity matching knit top and leggings",
+      "gender": "female"
+    },
+    {
+      "query": "knit co ord set casual date night two piece set women",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Short kurtas with relaxed pants",
+    "start_date": "2026-02-13",
+    "peak_date": "2026-02-20",
+    "end_date": "2026-02-23",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "short kurta with relaxed fit pants set",
+      "gender": "male"
+    },
+    {
+      "query": "men's short kurta and loose trousers two piece set",
+      "gender": "male"
+    },
+    {
+      "query": "women's short kurti with palazzo pants set",
+      "gender": "female"
+    },
+    {
+      "query": "short kurta tunic with relaxed trousers for casual wear",
+      "gender": "male"
+    },
+    {
+      "query": "men short kurta with linen loose pants",
+      "gender": "male"
+    },
+    {
+      "query": "women short kurti with wide-leg relaxed pants",
+      "gender": "female"
+    },
+    {
+      "query": "summer short kurta with comfortable relaxed trousers",
+      "gender": "male"
+    },
+    {
+      "query": "festive short kurta with matching loose pants",
+      "gender": "male"
+    },
+    {
+      "query": "cotton short kurta with breathable loose pants",
+      "gender": "male"
+    },
+    {
+      "query": "short kurti with straight relaxed pants everyday co-ord",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cape lehengas",
+    "start_date": "2026-11-02",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-12",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cape lehenga set for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "designer cape lehenga choli with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "cape lehenga in velvet for festive party",
+      "gender": "female"
+    },
+    {
+      "query": "short cape lehenga skirt for engagement function",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered cape lehenga with heavy work",
+      "gender": "female"
+    },
+    {
+      "query": "net cape lehenga for evening wedding",
+      "gender": "female"
+    },
+    {
+      "query": "pastel cape lehenga with flowy cape",
+      "gender": "female"
+    },
+    {
+      "query": "red cape lehenga with sheer cape sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "lehenga with cape style skirt for kids wedding",
+      "gender": "female"
+    },
+    {
+      "query": "men's cape lehenga style sherwani with detachable cape",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "White sneakers with dresses",
+    "start_date": "2026-02-19",
+    "peak_date": "2026-03-24",
+    "end_date": "2026-04-20",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "white sneakers to wear with dresses",
+      "gender": "female"
+    },
+    {
+      "query": "white casual sneakers with midi dress outfit",
+      "gender": "female"
+    },
+    {
+      "query": "white low top sneakers for summer dresses",
+      "gender": "female"
+    },
+    {
+      "query": "white leather sneakers with shirt dress",
+      "gender": "female"
+    },
+    {
+      "query": "white platform sneakers with maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "white sneakers for women sundress",
+      "gender": "female"
+    },
+    {
+      "query": "white sneakers and dress combo for men",
+      "gender": "male"
+    },
+    {
+      "query": "white sneakers to wear with button down dress shirt and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "white sneakers with formal dress shoes alternative wedding guest",
+      "gender": "male"
+    },
+    {
+      "query": "unisex white sneakers for dress outfits",
+      "gender": "male"
+    }
+  ]
+}

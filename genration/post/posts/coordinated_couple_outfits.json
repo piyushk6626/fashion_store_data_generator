@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Coordinated couple outfits",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-08",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Matchy Sets, Big Energy",
+      "direction_summary": "Create coordinated couple looks that feel festive and intentional—same color story, shared silhouettes, or one “matching hero” piece. Posts focus on quick styling so followers can copy the vibe fast.",
+      "example_post_concept": "A transition reel showing two outfits that are clearly coordinated (same color + complementary textures), ending with a couple mirror shot and close-ups of the matching details.",
+      "trend_logic": "Coordinated couple outfits reliably spike around festive dates because they’re highly shareable and photogenic; “matchy but not boring” formats (transition reels, outfit breakdowns) are especially native to the trend cycle leading into the peak.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel: start with her look, then cut to his look—both in the same holiday color (e.g., forest green or red) but different silhouettes; finish with a couple side-by-side spin shot."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown titled “1 Color, 2 Fits”: slide 1 shows the matching color palette, slides 2–5 show each garment from head to toe with a quick “why it matches” caption for each step."
+        },
+        {
+          "post_idea": "GRWM: both people get ready in frame—grab the same “hero piece” first (matching knit set or coordinated beanies), then style partner pieces around it with fast close-up clips."
+        },
+        {
+          "post_idea": "Styling video: one ring-light shot where both wear coordinated accessories (same gold chain + matching nail/earring color), then quick cuts to show how the rest of the outfit complements without cloning."
+        },
+        {
+          "post_idea": "Before/after transition reel: show a “not coordinated” try, then swap to a coordinated couple version by changing only 2 items (one top + one shoe color), ending in a holiday-ready couple photo pose."
+        }
+      ]
+    },
+    {
+      "title": "Pattern Play + Coordinated Texture",
+      "direction_summary": "Lean into festive patterns (plaid, stripes, holiday prints) and coordinated textures (knit + satin, denim + velvet) so the outfits look like a set even when the pieces aren’t identical. Posts emphasize visual pairing rules.",
+      "example_post_concept": "An outfit breakdown where the couple wears different prints but the same color anchors, with text overlays highlighting the “anchor color” and the texture contrast.",
+      "trend_logic": "Festive seasons drive demand for looks that read “together” in photos; pattern/texture coordination is a practical way to achieve that while keeping outfits distinct—perfect for the peak days where people want holiday content ideas fast.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown reel: two different plaid tops (her plaid, his plaid) but the same accent color; use on-screen labels to call out the shared color thread and texture match."
+        },
+        {
+          "post_idea": "Carousel “Texture Match Cheatsheet”: show 4 coordinated texture combos (knit + satin, denim + velvet, cotton + faux leather, sweater + corduroy) with a mini mock outfit formula for each."
+        },
+        {
+          "post_idea": "Styling video: start with a basic tee + jeans for both, then add festive layers (matching cardigan color for her, matching jacket shade for him) and end with a coordinated holiday street-style clip."
+        },
+        {
+          "post_idea": "Transition reel with zooms: her outfit has a holiday print skirt, his outfit has a solid that matches the print’s main color; include quick close-ups of the color match in the fabric."
+        },
+        {
+          "post_idea": "GRWM duet-style: each person assembles their look from 3 items—1 shared color base, 1 coordinated texture layer, 1 matching accessory—and the final shot is a couple “point to the match” moment."
+        }
+      ]
+    }
+  ]
+}

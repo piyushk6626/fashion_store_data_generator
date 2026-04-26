@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Parachute pants",
+    "start_date": "2026-04-17",
+    "peak_date": "2026-05-19",
+    "end_date": "2026-06-21",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 65
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "parachute pants men",
+      "gender": "male"
+    },
+    {
+      "query": "parachute cargo pants men",
+      "gender": "male"
+    },
+    {
+      "query": "nylon parachute track pants men",
+      "gender": "male"
+    },
+    {
+      "query": "wide leg parachute pants men",
+      "gender": "male"
+    },
+    {
+      "query": "parachute pants women",
+      "gender": "female"
+    },
+    {
+      "query": "women parachute cargo pants",
+      "gender": "female"
+    },
+    {
+      "query": "black parachute pants women nylon",
+      "gender": "female"
+    },
+    {
+      "query": "parachute jogger pants unisex",
+      "gender": "male"
+    },
+    {
+      "query": "water resistant parachute pants",
+      "gender": "female"
+    },
+    {
+      "query": "parachute pants streetwear utility pants",
+      "gender": "male"
+    }
+  ]
+}

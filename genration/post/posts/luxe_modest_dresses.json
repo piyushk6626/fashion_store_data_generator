@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Luxe modest dresses",
+    "start_date": "2026-03-10",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-03-22",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Jewelled Layering for Modest Glam",
+      "direction_summary": "Show how to keep dresses modest while dialing up “luxe” with structured layers, satin shine, and statement embellishments that pop in festive lighting.",
+      "example_post_concept": "A quick reel featuring the same modest dress styled three ways: belted satin wrap, lace-trim sleeves add-on, and jeweled hijab pin/neck detailing—ending with a close-up macro of fabric + hardware.",
+      "trend_logic": "Festive luxe modest dressing trends spike around event season, and viewers love quick visual transformations that prove modesty can still feel high-drama and camera-ready.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to luxe a modest dress” — start with the base dress, then add a satin slip layer, a structured belt, and a jeweled brooch for a final close-up of shine."
+        },
+        {
+          "post_idea": "Carousel: outfit breakdown of a high-neck midi with embellished cuffs—slide by slide show neck/arm coverage, how the fabric drapes, and what accessories make it look expensive."
+        },
+        {
+          "post_idea": "Styling video: demonstrate how to convert a modest long-sleeve dress into an evening-ready look with a tailored waist tie + satin scarf detail (fast cuts, front/back views)."
+        },
+        {
+          "post_idea": "Transition reel: daytime to festive—same dress, swap flats for embellished heels, add a layered necklace, and switch to a glossy makeup look while keeping coverage consistent."
+        },
+        {
+          "post_idea": "Outfit breakdown: show the “luxe silhouette rule” using one dress—frame it with different outer layers (cropped blazer vs. long duster) while highlighting how modest lines stay elegant."
+        },
+        {
+          "post_idea": "Reel (close-up focus): macro shots of lace trim, satin panels, and zipper hardware on a modest festive dress, with on-screen text calling out why each detail reads “luxury.”"
+        }
+      ]
+    },
+    {
+      "title": "Color-Rich Festive Neutrals & Jewelled Necks",
+      "direction_summary": "Lean into a festive palette—deep jewel tones and soft neutrals—pairing luxe modest dresses with statement neck/shoulder styling that feels ceremonial without revealing.",
+      "example_post_concept": "A carousel of “bestsellers by tone”: emerald, plum, champagne, and black, each showing a modest dress + one signature neck detail (brooch scarf, statement collar, or embellished hijab pin).",
+      "trend_logic": "During the peak of festive periods, engagement rises for color-driven styling and “signature detail” concepts that make modest dresses look custom, premium, and event-appropriate.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM: get ready for a celebration using one modest dress in emerald—focus on how a statement neck scarf/brooch elevates the look while keeping the neckline covered."
+        },
+        {
+          "post_idea": "Carousel: “Choose your festive tone” — show 4 luxe modest dress shades with matching modest accessories (gold earrings, satin clutch, and covered hairstyle or wrap)."
+        },
+        {
+          "post_idea": "Styling video: demonstrate the ‘one jewel detail’ method—keep everything streamlined, then place a brooch/collar piece at the neckline to create a luxe focal point."
+        },
+        {
+          "post_idea": "Reel: “Plum to champagne” outfit swap—same dress shape, change the styling by adjusting the belt position + swapping bag/shawl color for a high-end festive vibe."
+        },
+        {
+          "post_idea": "Outfit breakdown: show how to style a modest midi with a detachable cape/overlay (instant transformation) and end with a side-walk turn for fabric movement."
+        },
+        {
+          "post_idea": "Transition reel: from indoor dinner lighting to outdoor night lighting—film the same dress in both settings to prove the color and shine read luxe on camera."
+        }
+      ]
+    }
+  ]
+}

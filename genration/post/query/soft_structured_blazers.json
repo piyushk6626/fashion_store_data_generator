@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft structured blazers",
+    "start_date": "2026-09-15",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-11-08",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft structured blazer women",
+      "gender": "female"
+    },
+    {
+      "query": "men's soft structured blazer jacket",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight unstructured blazer with soft structure",
+      "gender": "female"
+    },
+    {
+      "query": "relaxed fit soft blazer for work",
+      "gender": "male"
+    },
+    {
+      "query": "stretch soft structured blazer women office",
+      "gender": "female"
+    },
+    {
+      "query": "linen blend soft structured blazer for summer",
+      "gender": "male"
+    },
+    {
+      "query": "single breasted soft structured blazer tailored fit",
+      "gender": "female"
+    },
+    {
+      "query": "boxy yet soft structured blazer oversize",
+      "gender": "female"
+    },
+    {
+      "query": "neutral tone beige soft structured blazer",
+      "gender": "male"
+    },
+    {
+      "query": "black soft structured blazer with notch lapel",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal bridesmaid lehengas",
+    "start_date": "2026-11-01",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-12",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal bridesmaid lehenga with dupatta set",
+      "gender": "female"
+    },
+    {
+      "query": "simple pastel bridesmaid lehenga choli online",
+      "gender": "female"
+    },
+    {
+      "query": "sleek modern lehenga for bridesmaids minimal design",
+      "gender": "female"
+    },
+    {
+      "query": "monochrome minimal bridesmaid lehenga with embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "plain crepe bridesmaid lehenga with light work",
+      "gender": "female"
+    },
+    {
+      "query": "budget minimal bridesmaid lehenga under $200",
+      "gender": "female"
+    },
+    {
+      "query": "short lehenga for bridesmaid minimalist look",
+      "gender": "female"
+    },
+    {
+      "query": "fusion minimal bridesmaid lehenga gown style",
+      "gender": "female"
+    },
+    {
+      "query": "ivory minimal bridesmaid lehenga with soft embellishments",
+      "gender": "female"
+    },
+    {
+      "query": "minimal bridesmaid lehenga set for women wedding function",
+      "gender": "female"
+    }
+  ]
+}

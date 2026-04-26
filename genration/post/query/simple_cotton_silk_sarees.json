@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Simple cotton-silk sarees",
+    "start_date": "2026-08-26",
+    "peak_date": "2026-09-05",
+    "end_date": "2026-09-06",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "simple cotton silk saree for daily wear",
+      "gender": "female"
+    },
+    {
+      "query": "cotton silk saree plain design with soft drape",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cotton silk saree for summer wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "minimal border cotton silk saree solid color",
+      "gender": "female"
+    },
+    {
+      "query": "office wear cotton silk saree in neutral shades",
+      "gender": "female"
+    },
+    {
+      "query": "handloom style cotton silk saree plain weave",
+      "gender": "female"
+    },
+    {
+      "query": "premium cotton silk saree with subtle sheen",
+      "gender": "female"
+    },
+    {
+      "query": "women’s simple cotton silk saree with small zari border",
+      "gender": "female"
+    },
+    {
+      "query": "simple cotton silk saree for college ethnic wear",
+      "gender": "female"
+    },
+    {
+      "query": "unstitched cotton silk saree fabric for saree drape",
+      "gender": "female"
+    }
+  ]
+}

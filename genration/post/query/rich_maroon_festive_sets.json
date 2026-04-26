@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rich maroon festive sets",
+    "start_date": "2026-10-17",
+    "peak_date": "2026-10-23",
+    "end_date": "2026-10-26",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "maroon festive set for women embellished matching co-ord",
+      "gender": "female"
+    },
+    {
+      "query": "rich maroon wedding guest outfit set women sequin top skirt",
+      "gender": "female"
+    },
+    {
+      "query": "maroon traditional festival set women kurti with palazzo matching set",
+      "gender": "female"
+    },
+    {
+      "query": "maroon party wear set women velvet blouse lehenga set",
+      "gender": "female"
+    },
+    {
+      "query": "deep maroon festive co-ord set women satin top trouser set",
+      "gender": "female"
+    },
+    {
+      "query": "men's maroon festive set kurta pajama matching outfit",
+      "gender": "male"
+    },
+    {
+      "query": "maroon sherwani style festive set men embroidered kurta set",
+      "gender": "male"
+    },
+    {
+      "query": "maroon festive waistcoat and kurta set men wedding look",
+      "gender": "male"
+    },
+    {
+      "query": "maroon festive set unisex satin co-ord set matching top bottom",
+      "gender": "female"
+    },
+    {
+      "query": "maroon rich festive set kids matching traditional outfit set",
+      "gender": "female"
+    }
+  ]
+}

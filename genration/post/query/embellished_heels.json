@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Embellished heels",
+    "start_date": "2026-11-10",
+    "peak_date": "2026-11-16",
+    "end_date": "2026-11-19",
+    "peak_height": 98.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "embellished heels with rhinestones women",
+      "gender": "female"
+    },
+    {
+      "query": "sequin embellished high heels for party women",
+      "gender": "female"
+    },
+    {
+      "query": "bejeweled statement heels with gemstone details women",
+      "gender": "female"
+    },
+    {
+      "query": "gold embellished heels strappy stilettos women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished block heel sandals women",
+      "gender": "female"
+    },
+    {
+      "query": "crystal embellished pointed toe heels women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered embellished heels for weddings women",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered or embellished heels men dress shoes",
+      "gender": "male"
+    },
+    {
+      "query": "bling embellished loafers with jeweled heel men",
+      "gender": "male"
+    },
+    {
+      "query": "embellished heeled boots with crystal details unisex",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Handloom cotton sarees",
+    "start_date": "2026-10-07",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-10-17",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Festive Handloom Fit Checks",
+      "direction_summary": "Show how handloom cotton sarees work for real festive moments—comfortable drape, breathable fabric, and easy styling swaps. Posts focus on quick visual proof and ready-to-wear looks.",
+      "example_post_concept": "A fast reel opening shot: handloom cotton saree draped in 3 seconds, then 3 festive styling variants on the same saree with on-screen text like “Day puja → Evening function → Dinner”.",
+      "trend_logic": "Festive cycles peak around mid-month, so content that looks ‘instantly usable’ and repeats with multiple styling outcomes performs well. Handloom cotton is naturally breathable and lightweight, which fits festive day-to-night needs and trending comfort-first fashion.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a close-up of the handloom texture, then do a 3-step saree drape over a neutral outfit base. End with a bright festive border shot while captions highlight “lightweight + airy”. "
+        },
+        {
+          "post_idea": "Carousel: “3 festive looks, 1 handloom saree” with step-by-step outfit breakdown—same saree styled with (1) classic blouse, (2) contrast blouse, (3) pre-pleated/half-tuck for easy carrying. Include tight crop photos of the border and pallu."
+        },
+        {
+          "post_idea": "GRWM: Style a handloom cotton saree with a temple-jewelry inspired stack (earrings + bangles) and a matching potli bag; show the final look in mirror angles and a quick comfort check (walking + sitting)."
+        },
+        {
+          "post_idea": "Transition reel: From day puja (soft bun, minimal earrings) to evening function (sleek hair + statement jhumkas) using the same handloom saree. Use split-screen transitions every 2–3 seconds."
+        },
+        {
+          "post_idea": "Styling video: Create a ‘modern festive’ blouse pairing—show 2 blouse neck options (square neck vs. V neck) on the same saree with quick cuts to how the border frames the neckline."
+        }
+      ]
+    },
+    {
+      "title": "Pallu & Texture Content Drops",
+      "direction_summary": "Make the saree the hero by turning handloom details into repeatable, highly visual content. These posts educate lightly through texture, border focus, and care/handling mini-tips that feel trendy.",
+      "example_post_concept": "Outfit breakdown reel where the camera only moves: start at the weave close-up, then pan to the border, then to the pleats—every shot has a short caption like “How to show the border at festive events”.",
+      "trend_logic": "Handloom cotton trends thrive on tactile storytelling—people want to ‘see the weave’ and understand what makes it special. Texture-first content aligns with short-form discovery and works especially during festive peaks when shoppers seek authenticity and craftsmanship cues.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown: Use an overhead camera angle to show pleat alignment and pallu placement; add on-screen text “where to pin so it stays secure for celebrations”."
+        },
+        {
+          "post_idea": "Carousel: “Border check” featuring 6 close-up crops of handloom borders—each slide shows how to position the pallu so the design sits perfectly in photos (front + side angles)."
+        },
+        {
+          "post_idea": "Reel: Fabric test—smooth, stretch, and drape demo on a handloom cotton saree to show why it’s comfortable for festive hours. End with a walking shot to prove airflow and ease."
+        },
+        {
+          "post_idea": "Styling video: Show how to pair the saree with different footwear vibes—kolhapuri-inspired flats vs. strappy heels—while keeping the look consistent with the saree border color. Include a quick side-by-side comparison."
+        },
+        {
+          "post_idea": "Transition reel: Before/after styling where you take the same saree from casual drape to fully festive—add belt/sash alternative, then finish with the right blouse tuck and a potli bag. Keep cuts tight and captioned. "
+        }
+      ]
+    }
+  ]
+}

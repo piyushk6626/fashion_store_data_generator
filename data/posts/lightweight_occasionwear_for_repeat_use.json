@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Lightweight occasionwear for repeat use",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-14",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Repeat-Ready Festive Layers",
+      "direction_summary": "Show how to build lightweight occasion outfits that reuse the same pieces across multiple events, with quick layer swaps for a “new look” feel.",
+      "example_post_concept": "A carousel titled “1 dress, 3 festive looks” with color/strap swaps and different overlay styling using the same base silhouette.",
+      "trend_logic": "Lightweight occasionwear is most clickable during festive weeks because people attend multiple gatherings; the repeat-use angle matches real behavior and reduces outfit fatigue while still looking styled for each moment.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Same base, new vibe” using one lightweight midi dress—Day-to-dinner swap with a sheer layer, then add a statement belt and change shoes for night."
+        },
+        {
+          "post_idea": "Carousel: “Build a repeat capsule” featuring 4 pieces (light blazer, satin skirt, knit top, dressy flats) with mini captions showing the exact event pairings for each day of the festive stretch."
+        },
+        {
+          "post_idea": "Transition reel: outfit 1 is “holiday brunch” (shorter jacket + soft scarf), outfit 2 is “party dinner” (same pieces, different layering order + bolder earrings)."
+        },
+        {
+          "post_idea": "Outfit breakdown video: how to style a lightweight wrap dress two ways—add a cardigan for comfort, then switch to a cropped festive layer for photos—without changing the main silhouette."
+        },
+        {
+          "post_idea": "Styling video: “One fabric, three occasions” with a lightweight satin or crepe set—show how you switch between relaxed, semi-formal, and dressy using only accessories and a layer."
+        }
+      ]
+    },
+    {
+      "title": "Packable Occasionwear for On-the-Go Hosts",
+      "direction_summary": "Focus on travel-friendly, wrinkle-resistant, and easy-to-rewear occasion fits—perfect for hosts who move between parties and don’t have time to re-style from scratch.",
+      "example_post_concept": "A GRWM reel in a small travel bag setup: pick 2 tops + 1 layer and create a polished occasion look in under 5 minutes.",
+      "trend_logic": "Festive weeks create back-to-back plans; viewers search for looks that are easy to transport and quickly refreshed, making packable, repeatable styling feel timely and practical.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM reel: “From suitcase to celebration” using packable separates—show the exact folding/rolling method in the intro, then style into a dinner-ready look with one statement add-on."
+        },
+        {
+          "post_idea": "Styling video: “Wrinkle-proof festive” featuring a lightweight trouser + blouse combo—demonstrate a quick steam-free refresh (hand smoothing + accessory reset) before the door."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: “Host uniform → party look” using the same knit or satin base; swap only the outer layer (kimono vs blazer) and show the color-matching formula."
+        },
+        {
+          "post_idea": "Transition reel: outfit from “casual pre-party” (sleek flats + light cardigan) to “photo moment” (swap to heels + add a festive hair accessory) using a side-by-side comparison."
+        },
+        {
+          "post_idea": "Reel: “3-minute rewear challenge” where you repeat the same top under different lightweight layers (sheer overlay, cropped jacket, fitted cardigan) and end with a single accessory change for each look."
+        }
+      ]
+    }
+  ]
+}

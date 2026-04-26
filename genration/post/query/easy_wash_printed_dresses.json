@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Easy-wash printed dresses",
+    "start_date": "2026-07-05",
+    "peak_date": "2026-07-23",
+    "end_date": "2026-08-22",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "easy-wash printed midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "machine washable printed maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "washable cotton printed swing dress",
+      "gender": "female"
+    },
+    {
+      "query": "easy-care printed wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "no-fuss printed shirt dress machine washable",
+      "gender": "female"
+    },
+    {
+      "query": "easy-wash printed casual summer dress",
+      "gender": "female"
+    },
+    {
+      "query": "printed tea dress easy care wash",
+      "gender": "female"
+    },
+    {
+      "query": "washable graphic print shift dress",
+      "gender": "female"
+    },
+    {
+      "query": "easy-wash printed boho dress",
+      "gender": "female"
+    },
+    {
+      "query": "easy-wash printed dress unisex",
+      "gender": "male"
+    }
+  ]
+}

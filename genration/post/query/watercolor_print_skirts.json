@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Watercolor print skirts",
+    "start_date": "2026-03-03",
+    "peak_date": "2026-03-28",
+    "end_date": "2026-04-25",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "watercolor print midi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor floral A-line skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print maxi skirt summer women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print wrap skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print pleated skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print pencil skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print skirt boho women",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print skirt for girls",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor print skirt men",
+      "gender": "male"
+    },
+    {
+      "query": "unisex watercolor print skirt",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Straight kurtas with cigarette pants",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-21",
+    "end_date": "2026-08-22",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "straight kurta with cigarette pants set men",
+      "gender": "male"
+    },
+    {
+      "query": "slim straight kurta and cigarette pants combo for men",
+      "gender": "male"
+    },
+    {
+      "query": "cotton straight kurta with cigarette trousers for men",
+      "gender": "male"
+    },
+    {
+      "query": "formal straight kurta pajama cigarette fit pants men",
+      "gender": "male"
+    },
+    {
+      "query": "printed straight kurta with cigarette pants men",
+      "gender": "male"
+    },
+    {
+      "query": "kurta with cigarette pants for festive wear men",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic straight kurta with cigarette trousers for women",
+      "gender": "female"
+    },
+    {
+      "query": "long straight kurti with cigarette pants women set",
+      "gender": "female"
+    },
+    {
+      "query": "minimal plain straight kurta set with cigarette pants for women",
+      "gender": "female"
+    },
+    {
+      "query": "co-ord straight kurta and cigarette pants women western ethnic look",
+      "gender": "female"
+    }
+  ]
+}

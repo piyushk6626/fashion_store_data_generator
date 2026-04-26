@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Oversized wool coats",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-18",
+    "end_date": "2026-02-24",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "oversized wool overcoat men",
+      "gender": "male"
+    },
+    {
+      "query": "womens oversized wool coat longline",
+      "gender": "female"
+    },
+    {
+      "query": "oversized double breasted wool coat",
+      "gender": "female"
+    },
+    {
+      "query": "chunky wool blend oversized coat with belt",
+      "gender": "female"
+    },
+    {
+      "query": "men oversized wool pea coat",
+      "gender": "male"
+    },
+    {
+      "query": "unisex oversized wool coat with hoodie",
+      "gender": "male"
+    },
+    {
+      "query": "oversized wool coat in camel color",
+      "gender": "female"
+    },
+    {
+      "query": "oversized wool coat for fall winter workwear",
+      "gender": "female"
+    },
+    {
+      "query": "plus size oversized wool coat",
+      "gender": "female"
+    },
+    {
+      "query": "oversized wool coat streetwear 2026",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Elegant festive cotton outfits",
+    "start_date": "2026-08-15",
+    "peak_date": "2026-08-24",
+    "end_date": "2026-08-27",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "elegant festive cotton dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "women cotton embroidered festive outfit set",
+      "gender": "female"
+    },
+    {
+      "query": "men elegant festive cotton kurta pajama set",
+      "gender": "male"
+    },
+    {
+      "query": "festive cotton tunic and trousers outfit for men",
+      "gender": "male"
+    },
+    {
+      "query": "women pastel elegant cotton festival co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "women white cotton festive dress with embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "men cotton festive ethnic wear set for Eid",
+      "gender": "male"
+    },
+    {
+      "query": "kid boy elegant festive cotton outfit set",
+      "gender": "male"
+    },
+    {
+      "query": "kid girl elegant festive cotton dress outfit",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight cotton festive outfit set",
+      "gender": "female"
+    }
+  ]
+}

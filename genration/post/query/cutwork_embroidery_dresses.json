@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cutwork embroidery dresses",
+    "start_date": "2026-04-22",
+    "peak_date": "2026-05-19",
+    "end_date": "2026-06-09",
+    "peak_height": 78.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cutwork embroidery midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "cutwork embroidery mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "white cutwork embroidered sundress",
+      "gender": "female"
+    },
+    {
+      "query": "boho cutwork embroidery lace trim dress",
+      "gender": "female"
+    },
+    {
+      "query": "black cutwork embroidery lace dress",
+      "gender": "female"
+    },
+    {
+      "query": "pastel cutwork embroidery summer dress",
+      "gender": "female"
+    },
+    {
+      "query": "cutwork embroidery shift dress",
+      "gender": "female"
+    },
+    {
+      "query": "cutwork embroidery wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "cutwork embroidery dress for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered cutout cutwork detail dress",
+      "gender": "female"
+    }
+  ]
+}

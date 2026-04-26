@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Statement red dresses",
+    "start_date": "2026-11-01",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-11-14",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "statement red dress for women party",
+      "gender": "female"
+    },
+    {
+      "query": "red bodycon dress statement style women",
+      "gender": "female"
+    },
+    {
+      "query": "red sequin statement dress women evening",
+      "gender": "female"
+    },
+    {
+      "query": "red wrap dress statement women wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "red satin slip dress statement women",
+      "gender": "female"
+    },
+    {
+      "query": "red long sleeve statement dress women cocktail",
+      "gender": "female"
+    },
+    {
+      "query": "plus size red statement dress women",
+      "gender": "female"
+    },
+    {
+      "query": "mini red statement dress women going out",
+      "gender": "female"
+    },
+    {
+      "query": "red corset dress statement women",
+      "gender": "female"
+    },
+    {
+      "query": "red statement dress formal occasion",
+      "gender": "female"
+    }
+  ]
+}

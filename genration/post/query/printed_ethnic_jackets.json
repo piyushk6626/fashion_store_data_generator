@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Printed ethnic jackets",
+    "start_date": "2026-09-03",
+    "peak_date": "2026-09-12",
+    "end_date": "2026-09-15",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "printed ethnic bomber jacket for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's printed ethnic casual jacket",
+      "gender": "male"
+    },
+    {
+      "query": "women embroidered print ethnic jacket short",
+      "gender": "female"
+    },
+    {
+      "query": "men embroidered pattern ethnic jacket",
+      "gender": "male"
+    },
+    {
+      "query": "boho printed ethnic jacket with fringe women",
+      "gender": "female"
+    },
+    {
+      "query": "tribal print ethnic denim jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "block print style ethnic jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "vintage inspired printed ethnic jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "printed ethnic workwear jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "printed ethnic jacket unisex festival outerwear",
+      "gender": "female"
+    }
+  ]
+}

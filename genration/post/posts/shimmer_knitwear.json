@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Shimmer knitwear",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-11",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Holiday Shimmer Knitwear: “Glow Up” Styling Week",
+      "direction_summary": "Create festive, glow-forward content that shows how shimmer knitwear moves from day-to-night. Focus on practical styling formulas, close-up texture shots, and quick outfit swaps that make the sparkle feel wearable (not costume-y).",
+      "example_post_concept": "A 7-day series where each post spotlights a different shimmer knitwear moment—close-up knit texture, styling hack, and a quick transition to the next outfit.",
+      "trend_logic": "Shimmer knitwear is naturally festive (itch-free sparkle, cozy texture, party-ready shine), and a 7-day push works perfectly for the peak window. The content angles—texture close-ups, outfit breakdowns, and transition reels—match how audiences seek “what it looks like in real life” during the holiday shopping cycle.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a top-down close-up of the knit shimmer catching light, then do a 3-second outfit reveal with matching bottoms and statement shoes as the beat drops."
+        },
+        {
+          "post_idea": "Carousel: “Shimmer knitwear base layer” breakdown—3 styling cards showing (1) with straight-leg denim, (2) with a satin midi skirt, (3) with a sleek trouser; each card includes one accessory tweak to keep it festive."
+        },
+        {
+          "post_idea": "GRWM: Put on a shimmer knit top and do a quick toggle between two looks—one with a long pendant + mini bag, one with a bow headband + tights—record the sparkle in daylight vs indoor light."
+        },
+        {
+          "post_idea": "Transition reel: Walk-out-of-closet to door moment—one side styling with an oversized cardigan/shimmer knit combo for dinner, then transition to a fitted skirt/heels setup for drinks."
+        },
+        {
+          "post_idea": "Styling video: Show how to tame shine—bra-friendly layering with a seamless cami under the knit, then demonstrate a “smooth silhouette” tuck/half-tuck with a quick mirror check."
+        },
+        {
+          "post_idea": "Outfit breakdown: Post the “holiday uniform” using one shimmer knit piece—pair it with tailored trousers + belt, then add a scarf or gloves in the final 2 seconds for a complete look."
+        },
+        {
+          "post_idea": "Reel: Fabric test-style—close-up shots of the knit’s shimmer texture while you sit, walk, and gesture (no slow posing), ending with a caption listing the best occasion for that exact shine level (party/date/family dinner)."
+        }
+      ]
+    }
+  ]
+}

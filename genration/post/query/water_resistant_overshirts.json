@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Water-resistant overshirts",
+    "start_date": "2026-06-23",
+    "peak_date": "2026-07-24",
+    "end_date": "2026-08-26",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "water-resistant overshirt jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "men's lightweight waterproof overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "women's water-resistant overshirt jacket",
+      "gender": "female"
+    },
+    {
+      "query": "waterproof utility overshirt with hood",
+      "gender": "male"
+    },
+    {
+      "query": "water-repellent flannel overshirt jacket",
+      "gender": "male"
+    },
+    {
+      "query": "water-resistant denim overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "women water-repellent overshirt for rainy days",
+      "gender": "female"
+    },
+    {
+      "query": "longline water-resistant overshirt coat",
+      "gender": "male"
+    },
+    {
+      "query": "water-resistant overshirt in khaki or olive",
+      "gender": "male"
+    },
+    {
+      "query": "breathable water-resistant overshirt lightweight layer",
+      "gender": "female"
+    }
+  ]
+}

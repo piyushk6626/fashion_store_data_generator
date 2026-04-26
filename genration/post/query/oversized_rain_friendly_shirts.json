@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Oversized rain-friendly shirts",
+    "start_date": "2026-07-11",
+    "peak_date": "2026-07-30",
+    "end_date": "2026-08-21",
+    "peak_height": 74.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "oversized water resistant rain shirt jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "oversized rain poncho shirt with hood unisex",
+      "gender": "female"
+    },
+    {
+      "query": "men’s oversized lightweight waterproof button-up rain shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women’s oversized rainproof shirt lightweight storm coat style",
+      "gender": "female"
+    },
+    {
+      "query": "oversized quick dry rain shirt long sleeve with snap buttons",
+      "gender": "male"
+    },
+    {
+      "query": "oversized flannel style water resistant rain shirt jacket",
+      "gender": "male"
+    },
+    {
+      "query": "oversized corduroy look water repellent rain overshirt men",
+      "gender": "male"
+    },
+    {
+      "query": "women’s oversized water repellent utility rain shirt with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "oversized packable waterproof rain shirt breathable",
+      "gender": "female"
+    },
+    {
+      "query": "oversized rain friendly overshirt hoodie style waterproof men and women",
+      "gender": "male"
+    }
+  ]
+}

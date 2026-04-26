@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "70s flared pants",
+    "start_date": "2026-09-10",
+    "peak_date": "2026-10-01",
+    "end_date": "2026-10-26",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 46
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "70s flared pants women high waist",
+      "gender": "female"
+    },
+    {
+      "query": "vintage 70s bell bottom jeans men",
+      "gender": "male"
+    },
+    {
+      "query": "retro 70s wide leg flared trousers unisex",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy 70s flare pants women",
+      "gender": "female"
+    },
+    {
+      "query": "suede or faux suede flared pants 1970s women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s flared jeans 70s style bootcut fit",
+      "gender": "male"
+    },
+    {
+      "query": "tropical print 70s flared pants women boho",
+      "gender": "female"
+    },
+    {
+      "query": "black high rise bell bottom pants 70s women",
+      "gender": "female"
+    },
+    {
+      "query": "70s flared pants with zipper front vintage women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s 70s disco flared pants performance",
+      "gender": "male"
+    }
+  ]
+}

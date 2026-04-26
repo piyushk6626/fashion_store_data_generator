@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pastel co-ord sets",
+    "start_date": "2026-02-06",
+    "peak_date": "2026-03-02",
+    "end_date": "2026-04-07",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pastel co-ord set matching top and bottom for women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel two piece co-ord set set blazer and trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel co-ord set satin shirt and trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel co-ord set knitted rib top and skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel co-ord set matching hoodie and joggers women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel co-ord set matching shirt and shorts men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel two piece co-ord set linen shirt and trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel co-ord set crewneck and track pants men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel co-ord set for girls age 8-14 matching dress and cardigan",
+      "gender": "female"
+    },
+    {
+      "query": "pastel co-ord set for tweens matching skirt and top women",
+      "gender": "female"
+    }
+  ]
+}

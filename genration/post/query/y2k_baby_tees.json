@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Y2K baby tees",
+    "start_date": "2026-02-24",
+    "peak_date": "2026-03-17",
+    "end_date": "2026-04-17",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Y2K baby tee crop top graphic t-shirt",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K fitted baby tee with long sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K baby tee rhinestone logo crop t-shirt",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K baby tee striped ribbed crop top",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K baby tee tie dye crop t-shirt",
+      "gender": "female"
+    },
+    {
+      "query": "men Y2K baby tee small logo crop t-shirt",
+      "gender": "male"
+    },
+    {
+      "query": "Y2K baby tee vintage washed crop t-shirt",
+      "gender": "male"
+    },
+    {
+      "query": "Y2K baby tee seamless fitted crop top",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K baby tee oversized boxy fit crop t-shirt",
+      "gender": "female"
+    },
+    {
+      "query": "Y2K baby tee 90s style cropped t-shirt for teens",
+      "gender": "female"
+    }
+  ]
+}

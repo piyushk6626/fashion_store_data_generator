@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "All-white textured outfits",
+    "start_date": "2026-08-24",
+    "peak_date": "2026-09-28",
+    "end_date": "2026-10-31",
+    "peak_height": 59.0,
+    "trend_type": "Random",
+    "cycle_length": 68
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "all-white textured set outfit for men",
+      "gender": "male"
+    },
+    {
+      "query": "white textured two piece outfit summer set for women",
+      "gender": "female"
+    },
+    {
+      "query": "white seersucker textured co-ord set men",
+      "gender": "male"
+    },
+    {
+      "query": "white knit matching set textured pullover and pants women",
+      "gender": "female"
+    },
+    {
+      "query": "white linen textured outfit matching shirt and trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "all white waffle knit loungewear set women",
+      "gender": "female"
+    },
+    {
+      "query": "white eyelet embroidery textured outfit set",
+      "gender": "female"
+    },
+    {
+      "query": "white crochet textured two piece outfit",
+      "gender": "female"
+    },
+    {
+      "query": "all white textured blazer and trousers outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "all-white textured midi dress and cardigan set women",
+      "gender": "female"
+    }
+  ]
+}

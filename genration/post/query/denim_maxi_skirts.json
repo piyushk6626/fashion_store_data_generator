@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Denim maxi skirts",
+    "start_date": "2026-09-28",
+    "peak_date": "2026-10-30",
+    "end_date": "2026-11-15",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "denim maxi skirt women high waisted",
+      "gender": "female"
+    },
+    {
+      "query": "long blue denim skirt women A-line maxi",
+      "gender": "female"
+    },
+    {
+      "query": "denim maxi skirt women front slit",
+      "gender": "female"
+    },
+    {
+      "query": "women washed denim maxi skirt boho style",
+      "gender": "female"
+    },
+    {
+      "query": "women black denim maxi skirt button front",
+      "gender": "female"
+    },
+    {
+      "query": "denim maxi skirt women side zipper fitted",
+      "gender": "female"
+    },
+    {
+      "query": "denim maxi skirt men oversized loose fit",
+      "gender": "male"
+    },
+    {
+      "query": "men long denim skirt streetwear maxi",
+      "gender": "male"
+    },
+    {
+      "query": "denim maxi skirt women plus size",
+      "gender": "female"
+    },
+    {
+      "query": "denim maxi skirt women maternity friendly",
+      "gender": "female"
+    }
+  ]
+}

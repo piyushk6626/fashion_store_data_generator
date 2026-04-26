@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Festive anarkalis in deep colors",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-04",
+    "end_date": "2026-11-07",
+    "peak_height": 94.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "deep color festive anarkali kurta for women",
+      "gender": "female"
+    },
+    {
+      "query": "black velvet festive anarkali dress women with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "maroon embellished anarkali suit for wedding season women",
+      "gender": "female"
+    },
+    {
+      "query": "emerald green festive anarkali with heavy embroidery women",
+      "gender": "female"
+    },
+    {
+      "query": "navy blue festive anarkali kurti set with churidar women",
+      "gender": "female"
+    },
+    {
+      "query": "deep purple festive anarkali gown long kurta women party wear",
+      "gender": "female"
+    },
+    {
+      "query": "men's deep color festive anarkali kurta with embroidery",
+      "gender": "male"
+    },
+    {
+      "query": "men black gold embroidered anarkali kurta for festive occasion",
+      "gender": "male"
+    },
+    {
+      "query": "dark red festive anarkali kurta for men with matching stole",
+      "gender": "male"
+    },
+    {
+      "query": "deep colored festive anarkali kurta set women age 40+ wedding guest",
+      "gender": "female"
+    }
+  ]
+}

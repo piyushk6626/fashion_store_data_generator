@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Linen utility shirts",
+    "start_date": "2026-04-06",
+    "peak_date": "2026-05-11",
+    "end_date": "2026-06-08",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 63
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "linen utility shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "linen utility button-up shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "short sleeve linen utility shirt",
+      "gender": "male"
+    },
+    {
+      "query": "linen utility overshirt men",
+      "gender": "male"
+    },
+    {
+      "query": "linen field shirt utility pockets",
+      "gender": "male"
+    },
+    {
+      "query": "linen workwear utility shirt relaxed fit",
+      "gender": "male"
+    },
+    {
+      "query": "linen utility shirt in olive green",
+      "gender": "male"
+    },
+    {
+      "query": "linen utility shirt white for summer",
+      "gender": "male"
+    },
+    {
+      "query": "women linen utility shirt with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "linen utility shirt unisex relaxed",
+      "gender": "female"
+    }
+  ]
+}

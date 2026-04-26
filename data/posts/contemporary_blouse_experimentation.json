@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Contemporary blouse experimentation",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Sleeve + silhouette remix (the blouse lab)",
+      "direction_summary": "Show how to “experiment” with blouse shapes using mix-and-match styling—different sleeve volumes, collar moods, and waist options—built for festive season outfits.",
+      "example_post_concept": "A fast-cut styling video that starts with the same blouse, then swaps sleeve emphasis (cuffs/rolls), collar framing, and waist fit to create 4 distinct festive looks.",
+      "trend_logic": "Contemporary blouse experimentation trends on the idea of reworking one piece into multiple silhouettes; festive season rewards visible transformations that feel playful and camera-friendly.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “One blouse, 4 sleeve moods” — roll the cuffs, add volume with a half tuck, switch to a more structured collar look, and finish each with a festive accessory swap."
+        },
+        {
+          "post_idea": "Carousel: Outfit breakdown slides showing how changing the waist (full tuck vs. French tuck vs. belt over blouse) instantly makes the same blouse feel party-ready."
+        },
+        {
+          "post_idea": "Transition reel: start with a fitted blouse silhouette, then cut to the same blouse styled with a loose drawstring waist effect (belt + slight loosen at the hem) for a festive flare."
+        },
+        {
+          "post_idea": "Styling video: demonstrate “collar framing”—buttoning differently to create a more dramatic neckline, then pairing with statement earrings and a mini skirt for a holiday vibe."
+        },
+        {
+          "post_idea": "GRWM: pick one blouse and style it three ways—day-to-dinner layering (blazer, then cardigan), each version filmed as a quick step-by-step mirror moment."
+        },
+        {
+          "post_idea": "Short styling video: show how sleeve volume can be controlled using tucking/adjusting (shoulder fold, cuff tightening) and then pair each sleeve choice with a different festive bottom."
+        }
+      ]
+    },
+    {
+      "title": "Festive prints + texture experiments (edit the fabric, not the vibe)",
+      "direction_summary": "Focus on blouse experimentation through color/print contrast, fabric textures, and statement details—ruched, sheer layers, satin-ish finishes—styled with clean festive pairings.",
+      "example_post_concept": "A carousel of “texture edits” where the same blouse base is styled with sheer layering, faux-leather bottoms, and metallic accents for a modern festive look.",
+      "trend_logic": "Experimenting with blouse fabric feel and print contrast is a natural repeatable format for festive campaigns—viewers love before/after styling edits that look trendy and achievable.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Print pairing rules for festive blouses” — 3 swipe-able pairings (floral blouse + solid satin skirt, stripe blouse + metallic trousers, monochrome blouse + sparkle belt) with close-up fabric shots."
+        },
+        {
+          "post_idea": "Outfit breakdown: show a sheer or lightly textured blouse layered under a fitted festive top, then reveal the final look with a quick camera-close neckline + sleeve detail."
+        },
+        {
+          "post_idea": "Transition reel: start with a matte blouse look, then switch styling to a satin/metallic accent moment (belt + bag + earrings) so the blouse ‘reads’ more festive on camera."
+        },
+        {
+          "post_idea": "Styling video: “Ruching the vibe” — guide how to create a ruched effect at the waist or side seam (tuck + tie) and then pair it with a high-waist festive bottom."
+        },
+        {
+          "post_idea": "Reel: “Accessory experiments on the same blouse” — three quick overlays (scarf tied at neck, statement collar necklace, embellished headband) with the blouse neckline staying constant for a clear before/after."
+        }
+      ]
+    }
+  ]
+}

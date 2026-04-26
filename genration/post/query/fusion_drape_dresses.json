@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Fusion drape dresses",
+    "start_date": "2026-10-21",
+    "peak_date": "2026-10-31",
+    "end_date": "2026-11-01",
+    "peak_height": 96.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "fusion drape wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "draped fusion midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetrical drape fusion maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "kimono-inspired drape fusion dress",
+      "gender": "female"
+    },
+    {
+      "query": "scarf drape fusion dress with belt",
+      "gender": "female"
+    },
+    {
+      "query": "mermaid drape fusion evening dress",
+      "gender": "female"
+    },
+    {
+      "query": "fusion drape bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "unisex fusion drape dress long sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "mens fusion drape robe dress style",
+      "gender": "male"
+    },
+    {
+      "query": "plus size fusion drape maxi dress",
+      "gender": "female"
+    }
+  ]
+}

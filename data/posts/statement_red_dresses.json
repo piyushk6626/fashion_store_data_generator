@@ -1,0 +1,73 @@
+{
+  "trend": {
+    "trend": "Statement red dresses",
+    "start_date": "2026-11-01",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-11-14",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "direction_count": 2,
+  "cycle_length": 13,
+  "generated_post_count": 13,
+  "directions": [
+    {
+      "title": "Red Dress, Big Energy (Look 1–4)",
+      "direction_summary": "Quick, repeatable outfit formulas built around statement red dresses—designed for holiday photos, parties, and day-to-night. Expect punchy visuals: different silhouettes, shoe swaps, and bold accessory moments.",
+      "example_post_concept": "A reel that starts with the same red dress in four fast cuts (mini→midi→wrap details→back detail), each ending on a “party-ready in 10 seconds” caption.",
+      "trend_logic": "Statement red dresses spike around festive dates; this direction mirrors the common trend pattern of rapid outfit rotation and visible styling changes that drive saves and shares during the peak window.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to style one statement red dress” with rapid jump cuts—switch only the shoes + bag each time, keeping the dress as the hero."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown: “Dress-first styling” showing the same red dress worn with 4 different necklines of accessories (bold earrings, collar layering, scarf tie, statement chain)."
+        },
+        {
+          "post_idea": "GRWM: Create a holiday night look by pinning the waist and adding a red lip + gold hoop close-ups, then pan to the full outfit in flattering step-turns."
+        },
+        {
+          "post_idea": "Transition reel: From daytime casual red-dress styling (sneakers + denim jacket) to party red-dress styling (heels + clutch), using a single spin at the cut."
+        },
+        {
+          "post_idea": "Styling video: Show how to match the red dress to outerwear—try it with a black blazer, cropped puffer, and faux-fur for a “choose your vibe” sequence."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Red dress + belt hack” where you thread a belt over the fabric to define the waist; include before/after on the same dress."
+        },
+        {
+          "post_idea": "Reel: “Back detail moment” featuring a statement red dress with a quick close-up of the back/side cut-outs, then reveal the full look with strappy heels."
+        }
+      ]
+    },
+    {
+      "title": "Festive Styling Systems (Accessories + Texture)",
+      "direction_summary": "Focus on the small, fast changes that make a red dress feel fully festive: texture play, glam accessories, and styling micro-details. Posts lean on close-ups and practical swap ideas.",
+      "example_post_concept": "A carousel titled “Festive red dress finishers” featuring jeweled hair clips, metallic nails, and a clutch color map—each slide shows the exact swap on the outfit.",
+      "trend_logic": "During festive peaks, audiences hunt for “finishers” and low-effort glam upgrades; this direction taps that behavior with high-visual close-ups and tight, actionable styling swaps.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Accessory color chart” pairing the statement red dress with gold, silver, and black accessories—each slide shows the full look and the clutch/earring combo."
+        },
+        {
+          "post_idea": "Styling video: Add holiday texture—try the red dress with a faux-fur stole, velvet mini bag, and satin scarf; show each swap in one continuous take."
+        },
+        {
+          "post_idea": "GRWM: Hair + makeup that matches a statement red dress—include a quick tutorial for winged liner + matching nail color, then finish with the dress reveal."
+        },
+        {
+          "post_idea": "Transition reel: “Matte vs glossy” styling—same red dress, two different finishing levels (matte lip + minimal jewelry vs glossy lip + chandelier earrings)."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Monochrome red moment” using a red dress with matching red tights/shoes; show how to keep it flattering with different shades and underlayer neutrals."
+        },
+        {
+          "post_idea": "Reel: “Clutch test” where you hold up 3 clutches (metallic, black, red) in front of the camera, then each gets a quick outfit turnaround to prove the vibe."
+        }
+      ]
+    }
+  ]
+}

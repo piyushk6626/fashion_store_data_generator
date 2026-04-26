@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pleated mini skirts",
+    "start_date": "2026-03-06",
+    "peak_date": "2026-03-28",
+    "end_date": "2026-04-28",
+    "peak_height": 46.0,
+    "trend_type": "Random",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pleated mini skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "high waisted pleated mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "chiffon pleated mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "pleated mini skirt with elastic waistband",
+      "gender": "female"
+    },
+    {
+      "query": "pleated mini skirt plaid pattern",
+      "gender": "female"
+    },
+    {
+      "query": "pleated satin mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "black pleated mini skirt for party",
+      "gender": "female"
+    },
+    {
+      "query": "tennis skirt pleated mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "men pleated mini skirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex pleated mini skirt",
+      "gender": "male"
+    }
+  ]
+}

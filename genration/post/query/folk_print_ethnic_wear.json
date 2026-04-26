@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Folk-print ethnic wear",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-01-14",
+    "end_date": "2026-01-16",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "folk print ethnic wear for women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s folk print kurta ethnic wear",
+      "gender": "male"
+    },
+    {
+      "query": "folk embroidered ethnic dress with print women",
+      "gender": "female"
+    },
+    {
+      "query": "men’s boho folk print shirt ethnic tunic",
+      "gender": "male"
+    },
+    {
+      "query": "folk print maxi dress ethnic style women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex folk print co-ord set ethnic wear",
+      "gender": "female"
+    },
+    {
+      "query": "folk pattern ethnic wear set top and pants men",
+      "gender": "male"
+    },
+    {
+      "query": "folk print cotton ethnic wear kurta pajama women",
+      "gender": "female"
+    },
+    {
+      "query": "folk print ethnic wear for kids girls",
+      "gender": "female"
+    },
+    {
+      "query": "folk print ethnic wear for kids boys kurta set",
+      "gender": "male"
+    }
+  ]
+}

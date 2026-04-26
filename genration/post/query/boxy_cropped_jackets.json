@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Boxy cropped jackets",
+    "start_date": "2026-06-29",
+    "peak_date": "2026-07-22",
+    "end_date": "2026-08-11",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 43
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "boxy cropped jacket womens",
+      "gender": "female"
+    },
+    {
+      "query": "cropped boxy bomber jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "boxy cropped denim jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "cropped boxy leather jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "boxy cropped utility jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "men's boxy cropped jacket",
+      "gender": "male"
+    },
+    {
+      "query": "men cropped boxy bomber jacket",
+      "gender": "male"
+    },
+    {
+      "query": "men's cropped boxy denim jacket",
+      "gender": "male"
+    },
+    {
+      "query": "unisex boxy cropped jacket",
+      "gender": "male"
+    },
+    {
+      "query": "cropped boxy jacket oversize fit",
+      "gender": "female"
+    }
+  ]
+}

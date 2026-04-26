@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Luxe modest dresses",
+    "start_date": "2026-03-10",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-03-22",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "luxe modest maxi dress satin slip style",
+      "gender": "female"
+    },
+    {
+      "query": "designer modest wrap dress long sleeve luxe",
+      "gender": "female"
+    },
+    {
+      "query": "premium modest evening dress floor length lace sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "luxury modest long dress with belt waist satin",
+      "gender": "female"
+    },
+    {
+      "query": "high end modest A-line midi dress with long sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "elegant modest mother of the bride dress luxe chiffon",
+      "gender": "female"
+    },
+    {
+      "query": "modest cocktail dress luxe look long sleeve midi",
+      "gender": "female"
+    },
+    {
+      "query": "luxury modest dress with embroidered detailing and high neck",
+      "gender": "female"
+    },
+    {
+      "query": "men's luxe modest thobe-inspired long dress outfit",
+      "gender": "male"
+    },
+    {
+      "query": "unisex luxe modest long dress kaftan style premium fabric",
+      "gender": "male"
+    }
+  ]
+}

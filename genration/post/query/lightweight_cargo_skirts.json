@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight cargo skirts",
+    "start_date": "2026-04-28",
+    "peak_date": "2026-05-30",
+    "end_date": "2026-06-27",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight cargo skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "paperbag waist lightweight cargo skirt",
+      "gender": "female"
+    },
+    {
+      "query": "utility cargo midi skirt lightweight",
+      "gender": "female"
+    },
+    {
+      "query": "summer lightweight cargo mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "stretch twill lightweight cargo skirt",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cargo skirt with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "men’s lightweight cargo skirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex lightweight cargo skirt casual",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight cargo skirt in khaki olive",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cargo skirt for travel breathable",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Contrast collar polos",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-16",
+    "end_date": "2026-02-06",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 36
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "contrast collar polo shirts men",
+      "gender": "male"
+    },
+    {
+      "query": "contrast trim collar polo shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "two tone collar polo shirt slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "contrast edge polo shirt regular fit",
+      "gender": "male"
+    },
+    {
+      "query": "polo shirt with contrasting collar and placket",
+      "gender": "male"
+    },
+    {
+      "query": "color block collar polo shirt casual summer",
+      "gender": "female"
+    },
+    {
+      "query": "contrast collar knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "contrast collar golf polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "contrast collar polo shirt for boys",
+      "gender": "male"
+    },
+    {
+      "query": "contrast collar polo shirt for women petite",
+      "gender": "female"
+    }
+  ]
+}

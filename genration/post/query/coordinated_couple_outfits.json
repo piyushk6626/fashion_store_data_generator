@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Coordinated couple outfits",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-08",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "coordinated couple outfit set matching t-shirts",
+      "gender": "female"
+    },
+    {
+      "query": "matching couple hoodie outfits set for him and her",
+      "gender": "male"
+    },
+    {
+      "query": "coordinated couple outfits for wedding guest matching dress and suit",
+      "gender": "female"
+    },
+    {
+      "query": "matching couple streetwear outfits coordinated sneakers and tracksuits",
+      "gender": "male"
+    },
+    {
+      "query": "matching couple pajamas set for valentines day",
+      "gender": "female"
+    },
+    {
+      "query": "coordinated couple outfits for anniversary matching shirts and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "matching couple sweaters outfits set winter cozy holiday",
+      "gender": "female"
+    },
+    {
+      "query": "coordinated couple outfits matching denim jackets and jeans",
+      "gender": "male"
+    },
+    {
+      "query": "matching couple formalwear outfits coordinated blazers and dresses",
+      "gender": "female"
+    },
+    {
+      "query": "matching couple casual sets coordinated polo shirts and chinos",
+      "gender": "male"
+    }
+  ]
+}

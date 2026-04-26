@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bright tropical prints",
+    "start_date": "2026-04-13",
+    "peak_date": "2026-05-17",
+    "end_date": "2026-06-23",
+    "peak_height": 67.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 71
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bright tropical print shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "bright tropical print button up shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "tropical floral print summer dress bright colors",
+      "gender": "female"
+    },
+    {
+      "query": "tropical leaf print resort shirt men bright",
+      "gender": "male"
+    },
+    {
+      "query": "tropical print co-ord set bright summer women",
+      "gender": "female"
+    },
+    {
+      "query": "bright tropical print swim cover up women",
+      "gender": "female"
+    },
+    {
+      "query": "tropical print short sleeve tee men bright",
+      "gender": "male"
+    },
+    {
+      "query": "kids bright tropical print t-shirt",
+      "gender": "female"
+    },
+    {
+      "query": "unisex bright tropical print hoodie",
+      "gender": "male"
+    },
+    {
+      "query": "bright tropical print midi skirt summer women",
+      "gender": "female"
+    }
+  ]
+}

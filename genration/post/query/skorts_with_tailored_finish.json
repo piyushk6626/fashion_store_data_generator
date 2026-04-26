@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Skorts with tailored finish",
+    "start_date": "2026-02-05",
+    "peak_date": "2026-03-03",
+    "end_date": "2026-03-30",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tailored skort with belt loops structured waist",
+      "gender": "female"
+    },
+    {
+      "query": "high-waisted tailored skort with seam detailing",
+      "gender": "female"
+    },
+    {
+      "query": "workwear tailored skort knee length",
+      "gender": "female"
+    },
+    {
+      "query": "blazer style skort tailored finish office outfit",
+      "gender": "female"
+    },
+    {
+      "query": "pleated tailored skorts with crisp finish",
+      "gender": "female"
+    },
+    {
+      "query": "denim tailored skort structured fit",
+      "gender": "female"
+    },
+    {
+      "query": "black tailored skort with invisible back zipper",
+      "gender": "female"
+    },
+    {
+      "query": "tan or khaki tailored skort modern structured look",
+      "gender": "female"
+    },
+    {
+      "query": "men's tailored skort smart casual structured shorts",
+      "gender": "male"
+    },
+    {
+      "query": "unisex tailored skort tailored finish everyday travel",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Contemporary lehenga with simple dupatta",
+    "start_date": "2026-10-22",
+    "peak_date": "2026-11-02",
+    "end_date": "2026-11-03",
+    "peak_height": 98.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "contemporary lehenga with plain dupatta set",
+      "gender": "female"
+    },
+    {
+      "query": "modern lehenga choli with minimal dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "simple dupatta lehenga for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "designer contemporary lehenga with one color dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "pastel contemporary lehenga with lightweight dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered lehenga with solid color dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "sequined modern lehenga with simple dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "semi formal lehenga with plain dupatta for festivals",
+      "gender": "female"
+    },
+    {
+      "query": "bridal style contemporary lehenga with minimal dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "kids contemporary lehenga with simple dupatta",
+      "gender": "female"
+    }
+  ]
+}

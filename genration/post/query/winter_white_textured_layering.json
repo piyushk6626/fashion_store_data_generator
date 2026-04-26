@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Winter white textured layering",
+    "start_date": "2026-01-14",
+    "peak_date": "2026-02-10",
+    "end_date": "2026-02-22",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 39
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "winter white textured layering outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "white cable knit layered sweater set winter men",
+      "gender": "male"
+    },
+    {
+      "query": "white ribbed knit turtleneck layering piece men",
+      "gender": "male"
+    },
+    {
+      "query": "winter white textured layering cardigan men",
+      "gender": "male"
+    },
+    {
+      "query": "white teddy fleece lined jacket layering winter women",
+      "gender": "female"
+    },
+    {
+      "query": "winter white textured layering sweater dress cardigan women",
+      "gender": "female"
+    },
+    {
+      "query": "white chunky knit vest layered over long sleeve winter women",
+      "gender": "female"
+    },
+    {
+      "query": "winter white thermal base layer textured top women",
+      "gender": "female"
+    },
+    {
+      "query": "men winter white fleece vest layered outfit",
+      "gender": "male"
+    },
+    {
+      "query": "unisex winter white textured layering scarf and knitwear set",
+      "gender": "female"
+    }
+  ]
+}

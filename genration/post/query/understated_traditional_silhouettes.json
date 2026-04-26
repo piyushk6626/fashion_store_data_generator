@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Understated traditional silhouettes",
+    "start_date": "2026-08-16",
+    "peak_date": "2026-08-22",
+    "end_date": "2026-08-25",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "understated traditional kurta sets for everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "minimal traditional tunic dress with simple silhouette",
+      "gender": "female"
+    },
+    {
+      "query": "classic longline anarkali dress understated style",
+      "gender": "female"
+    },
+    {
+      "query": "men's traditional shirt kurta in solid neutral colors",
+      "gender": "male"
+    },
+    {
+      "query": "simple embroidered ethnic waistcoat vest traditional look",
+      "gender": "male"
+    },
+    {
+      "query": "modest traditional saree with subtle border and drape",
+      "gender": "female"
+    },
+    {
+      "query": "elegant modest ethnic co-ord set in understated colors",
+      "gender": "female"
+    },
+    {
+      "query": "traditional-style linen shirt kurta button down minimal",
+      "gender": "male"
+    },
+    {
+      "query": "understated traditional pleated maxi dress ethnic inspired",
+      "gender": "female"
+    },
+    {
+      "query": "unisex understated traditional silhouette robe-style top",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Smocked sundresses",
+    "start_date": "2026-04-07",
+    "peak_date": "2026-05-12",
+    "end_date": "2026-06-17",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 71
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "smocked sundress women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton smocked sundress midi",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle sleeve smocked sundress",
+      "gender": "female"
+    },
+    {
+      "query": "boho smocked sundress floral print",
+      "gender": "female"
+    },
+    {
+      "query": "ruffled smocked mini sundress summer dress",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered smocked sundress",
+      "gender": "female"
+    },
+    {
+      "query": "smocked tiered sundress with puff sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "smocked sundress beach vacation outfit",
+      "gender": "female"
+    },
+    {
+      "query": "smocked sundress for girls",
+      "gender": "female"
+    },
+    {
+      "query": "smocked sundress unisex casual summer dress",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Buttercream monochrome looks",
+    "start_date": "2026-09-07",
+    "peak_date": "2026-10-10",
+    "end_date": "2026-11-02",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 56
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "buttercream monochrome outfit set",
+      "gender": "female"
+    },
+    {
+      "query": "cream butter monochrome matching set top and pants",
+      "gender": "female"
+    },
+    {
+      "query": "buttercream one color capsule wardrobe women",
+      "gender": "female"
+    },
+    {
+      "query": "men buttercream monochrome shirt and trouser outfit",
+      "gender": "male"
+    },
+    {
+      "query": "men all cream butter monochrome look sweater and chinos",
+      "gender": "male"
+    },
+    {
+      "query": "buttercream monochrome knitwear set cardigan and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "buttercream monochrome summer dress with matching accessories",
+      "gender": "female"
+    },
+    {
+      "query": "buttercream monochrome athleisure set cream tracksuit",
+      "gender": "male"
+    },
+    {
+      "query": "buttercream monochrome office outfit blazer matching trousers",
+      "gender": "female"
+    },
+    {
+      "query": "kids buttercream monochrome outfit set matching top and bottom",
+      "gender": "female"
+    }
+  ]
+}

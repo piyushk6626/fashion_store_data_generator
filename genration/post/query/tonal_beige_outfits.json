@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tonal beige outfits",
+    "start_date": "2026-09-04",
+    "peak_date": "2026-10-04",
+    "end_date": "2026-11-03",
+    "peak_height": 66.0,
+    "trend_type": "Random",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tonal beige outfit set men",
+      "gender": "male"
+    },
+    {
+      "query": "beige on beige matching co ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "men monochrome beige summer outfit ideas",
+      "gender": "male"
+    },
+    {
+      "query": "women tonal neutral beige work outfit blazer trousers",
+      "gender": "female"
+    },
+    {
+      "query": "beige knit top and beige pants outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "men beige linen shirt beige chinos outfit",
+      "gender": "male"
+    },
+    {
+      "query": "tonal beige athleisure outfit set women",
+      "gender": "female"
+    },
+    {
+      "query": "men beige suede jacket beige trousers outfit",
+      "gender": "male"
+    },
+    {
+      "query": "neutral beige casual weekend outfit men women",
+      "gender": "female"
+    },
+    {
+      "query": "tonal beige wedding guest outfit dress women",
+      "gender": "female"
+    }
+  ]
+}

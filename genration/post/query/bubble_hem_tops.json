@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bubble hem tops",
+    "start_date": "2026-02-26",
+    "peak_date": "2026-03-18",
+    "end_date": "2026-04-16",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bubble hem top women",
+      "gender": "female"
+    },
+    {
+      "query": "tiered bubble hem blouse",
+      "gender": "female"
+    },
+    {
+      "query": "bubble hem t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "bubble hem knit top",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle bubble hem camisole",
+      "gender": "female"
+    },
+    {
+      "query": "cropped bubble hem top",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve bubble hem blouse",
+      "gender": "female"
+    },
+    {
+      "query": "bubble hem tunic top",
+      "gender": "female"
+    },
+    {
+      "query": "bubble hem top boys",
+      "gender": "male"
+    },
+    {
+      "query": "bubble hem hoodie top",
+      "gender": "male"
+    }
+  ]
+}

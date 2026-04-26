@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Traditional half-saree inspiration",
+    "start_date": "2025-12-31",
+    "peak_date": "2026-01-06",
+    "end_date": "2026-01-09",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "traditional half saree inspired outfit for women",
+      "gender": "female"
+    },
+    {
+      "query": "half saree look saree with blouse set traditional style",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian half saree inspiration kids girls traditional wear",
+      "gender": "female"
+    },
+    {
+      "query": "teen half saree inspired ethnic dress with matching blouse",
+      "gender": "female"
+    },
+    {
+      "query": "bridal inspired half saree outfit with heavy work and blouse",
+      "gender": "female"
+    },
+    {
+      "query": "silk half saree inspired festive wear for women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton half saree inspired daily traditional outfit with blouse",
+      "gender": "female"
+    },
+    {
+      "query": "designer half saree inspiration lehenga style drape with blouse",
+      "gender": "female"
+    },
+    {
+      "query": "traditional half saree inspired look for wedding function women",
+      "gender": "female"
+    },
+    {
+      "query": "half saree inspired two piece ethnic set skirt and blouse traditional",
+      "gender": "female"
+    }
+  ]
+}

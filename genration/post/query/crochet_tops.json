@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Crochet tops",
+    "start_date": "2026-04-14",
+    "peak_date": "2026-05-11",
+    "end_date": "2026-06-07",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "crochet crop top women",
+      "gender": "female"
+    },
+    {
+      "query": "crochet bralette top lingerie style women",
+      "gender": "female"
+    },
+    {
+      "query": "boho crochet tank top women",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve crochet top women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit crochet sweater vest top women",
+      "gender": "female"
+    },
+    {
+      "query": "men's crochet top shirt",
+      "gender": "male"
+    },
+    {
+      "query": "men's crochet polo knit top",
+      "gender": "male"
+    },
+    {
+      "query": "unisex crochet top festival knit top",
+      "gender": "male"
+    },
+    {
+      "query": "crochet halter top summer beach women",
+      "gender": "female"
+    },
+    {
+      "query": "crochet top kids girls boho knit top",
+      "gender": "female"
+    }
+  ]
+}

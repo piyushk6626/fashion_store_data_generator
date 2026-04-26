@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Straight kurtas with cigarette pants",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-21",
+    "end_date": "2026-08-22",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Kurta x Cigarette Pants: The Clean Silhouette",
+      "direction_summary": "Focus on the crisp, straight kurta + slim cigarette pant pairing, showing how to keep the look festive but streamlined. Build posts around styling details like hem length, waist tuck, and footwear.",
+      "example_post_concept": "A styling video that starts with a plain straight kurta and instantly transforms it into a festive straight-kurta + cigarette-pants look with belt/tuck + footwear swaps.",
+      "trend_logic": "Straight kurtas and cigarette pants both flatter with a long, narrow line—perfect for peak festive season where people want a polished, modern alternative to wide-leg styling. This direction matches the likely trend behavior of fast “before/after” silhouette proof and repeatable styling formulas.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to style a straight kurta with cigarette pants” showing (1) side-knot belt look, (2) clean front tuck, (3) open kurta over matching straight cigarette set—each cut faster than 3 seconds."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: highlight the silhouette—kurta length vs cigarette pant ankle break—with on-screen labels for “clean hem,” “no bunching,” and “festive finish.”"
+        },
+        {
+          "post_idea": "GRWM: adjust the waist first (small tuck/clip), then style accessories last—frame-by-frame from kurta buttons to slim pant cuff so the look stays crisp for an evening event."
+        },
+        {
+          "post_idea": "Transition reel: swap footwear from kolhapuris → sleek juttis → heels while keeping kurta front buttoning consistent, showing how the same set changes from family function to dinner."
+        },
+        {
+          "post_idea": "Styling video: demonstrate fabric mixing for festive—straight kurta in cotton/silk-blend + cigarette pants in crepe—using close-ups of drape and movement while walking."
+        }
+      ]
+    },
+    {
+      "title": "Festive Styling Hooks (Dupatta, Color, Footwear)",
+      "direction_summary": "Make the trend feel “event-ready” by centering duppatta styling, festive color blocking, and statement footwear. Posts should show quick, visual hacks that elevate the same core silhouette.",
+      "example_post_concept": "A carousel that starts with a neutral straight kurta + cigarette pants base and ends with 4 festive duppatta/footwear combos for the peak dates.",
+      "trend_logic": "During festive peaks, engagement spikes for quick visual upgrades (duppatta drape + footwear + color pop). This direction follows plausible trend loops: viewers save outfit formulas and recreate with their own wardrobe pieces.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Festive dupatta drapes that suit cigarette pants” with 4 frames—front pleats, one-shoulder diagonal, back fall with pin, and belt-attached—each paired with the straight kurta pose."
+        },
+        {
+          "post_idea": "Transition reel: keep the same kurta + cigarette pants on body, but change only the color accents—gold potli bag, contrast scarf, and tinted lip—ending in a fully festive look in under 12 seconds."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: show the ‘ankle-clean’ styling—how to avoid cigarette pant bunching using a quick cuff fold + shoe-choice alignment with a straight kurta hem."
+        },
+        {
+          "post_idea": "Styling video: “Statement shoe, minimal effort” where you style juttis/heels with straight kurta + cigarette pants and add one standout element (either earrings or bag) for balance."
+        },
+        {
+          "post_idea": "Reel: “Kurta buttoning hack for a festive waistline” while wearing cigarette pants—show 3 button positions (low, mid, high) and how it changes the silhouette on-camera. "
+        }
+      ]
+    }
+  ]
+}

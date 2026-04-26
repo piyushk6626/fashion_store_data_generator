@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rustic weave kurtas",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-01-10",
+    "end_date": "2026-01-11",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "rustic woven kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "handloom style rustic weave kurta shirt",
+      "gender": "male"
+    },
+    {
+      "query": "cotton linen blend rustic weave kurta",
+      "gender": "male"
+    },
+    {
+      "query": "earth tone (rust brown) woven kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "tribal pattern rustic weave kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "rustic weave short kurti for women",
+      "gender": "female"
+    },
+    {
+      "query": "handwoven look rustic weave kurti with sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "summer breathable rustic woven kurti",
+      "gender": "female"
+    },
+    {
+      "query": "rustic weave kurta set (kurta with churidar)",
+      "gender": "male"
+    },
+    {
+      "query": "rustic weave festive kurta for men ethnic wear",
+      "gender": "male"
+    }
+  ]
+}

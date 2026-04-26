@@ -1,0 +1,49 @@
+{
+  "trend": {
+    "trend": "Minimal festive family sets",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-09-14",
+    "end_date": "2026-09-16",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "direction_count": 1,
+  "cycle_length": 8,
+  "generated_post_count": 8,
+  "directions": [
+    {
+      "title": "Minimal Festive Family Set Styling",
+      "direction_summary": "Create a cohesive family look that feels festive but stays clean, minimal, and coordinated—matching silhouettes, muted holiday colors, and simple accessories. Content should show how each family member gets their “same vibe, different fit” version.",
+      "example_post_concept": "A Reel showing the family stepping in one by one wearing coordinated minimalist sets (neutral + one festive accent), then cutting to close-ups of fabric texture and matching details.",
+      "trend_logic": "Minimal festive sets are a real holiday behavior: families want coordinated photos without looking overly styled. The 9/8–9/16 window (pre-festivities → peak → wrap-up) favors fast, repeatable styling content like outfit breakdowns, GRWMs, and carousel photo guides that viewers can copy for gatherings.",
+      "post_count": 8,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Minimal Festive Family Sets in 5 Coordinating Rules” showing matching color palette, same silhouette lines, one shared accent (like bows/stripes), and simple footwear for all ages."
+        },
+        {
+          "post_idea": "GRWM Reel: style Mom’s minimal festive set for a family dinner—show top-to-bottom fit, then cut to the camera holding the matching Dad set and a kid-size version for quick visual coordination."
+        },
+        {
+          "post_idea": "Transition Reel: “From daily to festive in 10 seconds” switching a plain base outfit into a minimal festive family set using the same accent piece (belt/bow/scarf) across each family member."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: close-up flat-lay of fabric + details (knit texture, subtle festive print, clean seams) with text overlays labeling what makes it feel festive but still minimal."
+        },
+        {
+          "post_idea": "Styling video: “Kid-friendly minimal festive sets” showing how to choose comfy, non-fussy pieces (elastic waist, soft collar) while keeping the same festive color accent as the adults for matching photos."
+        },
+        {
+          "post_idea": "Reel: “Family photo attempt—round 1 to 3” where the family repositions in minimal festive sets, ending with a final frame using consistent colors so the lineup looks intentional."
+        },
+        {
+          "post_idea": "Carousel: “One set, three celebrations” showing how to re-style the same minimal festive family set for dinner, a casual visit, and a short outdoor walk using only small add-ons."
+        },
+        {
+          "post_idea": "Before/after transition reel: “Less matching, more coordinated” comparing mismatched holiday pieces vs minimal festive family sets with shared silhouette + one color cue for a cleaner look."
+        }
+      ]
+    }
+  ]
+}

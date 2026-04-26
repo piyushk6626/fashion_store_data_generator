@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Comfort-first premium festivewear",
+    "start_date": "2026-10-28",
+    "peak_date": "2026-11-06",
+    "end_date": "2026-11-09",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "premium festivewear co-ord set comfort first lounge satin matching set",
+      "gender": "female"
+    },
+    {
+      "query": "men's premium festivewear comfortable kurta set breathable fabric",
+      "gender": "male"
+    },
+    {
+      "query": "comfort-first premium festive dress satin crepe midi gown festive party",
+      "gender": "female"
+    },
+    {
+      "query": "men's festivewear premium knit blazer lightweight breathable formal casual",
+      "gender": "male"
+    },
+    {
+      "query": "premium festivewear comfortable ethnic wear set kurta pajama soft cotton",
+      "gender": "male"
+    },
+    {
+      "query": "comfort-first premium festivewear kaftan dress relaxed fit elegant holiday",
+      "gender": "female"
+    },
+    {
+      "query": "premium festivewear comfortable shimmer top with matching skirt for festive parties",
+      "gender": "female"
+    },
+    {
+      "query": "men's premium festivewear relaxed fit bandhgala jacket comfort fabric",
+      "gender": "male"
+    },
+    {
+      "query": "unisex comfort-first premium festivewear matching set holiday lounge to dinner",
+      "gender": "female"
+    },
+    {
+      "query": "premium festivewear comfortable styling for wedding guests satin midi dress",
+      "gender": "female"
+    }
+  ]
+}

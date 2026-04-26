@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Orange and saffron festive palettes",
+    "start_date": "2026-09-03",
+    "peak_date": "2026-09-10",
+    "end_date": "2026-09-13",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "saffron orange festive outfit for women",
+      "gender": "female"
+    },
+    {
+      "query": "orange and saffron wedding guest dress set",
+      "gender": "female"
+    },
+    {
+      "query": "men's orange kurta with saffron festive look",
+      "gender": "male"
+    },
+    {
+      "query": "orange and saffron traditional festive saree",
+      "gender": "female"
+    },
+    {
+      "query": "saffron orange embellished lehenga for women",
+      "gender": "female"
+    },
+    {
+      "query": "orange and saffron party wear jumpsuit women",
+      "gender": "female"
+    },
+    {
+      "query": "orange saffron festival co-ord set for women",
+      "gender": "female"
+    },
+    {
+      "query": "orange and saffron ethnic wear for men (sherwani-style)",
+      "gender": "male"
+    },
+    {
+      "query": "kids orange and saffron festive outfit",
+      "gender": "female"
+    },
+    {
+      "query": "men's saffron orange festive bandhgala or waistcoat",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight trench coats",
+    "start_date": "2026-09-07",
+    "peak_date": "2026-10-06",
+    "end_date": "2026-11-06",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 60
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight trench coat women water resistant",
+      "gender": "female"
+    },
+    {
+      "query": "mens lightweight trench coat breathable spring",
+      "gender": "male"
+    },
+    {
+      "query": "packable lightweight trench coat windbreaker style",
+      "gender": "male"
+    },
+    {
+      "query": "women lightweight trench coat belted mid length",
+      "gender": "female"
+    },
+    {
+      "query": "mens slim fit lightweight trench coat casual",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight trench coat for travel wrinkle resistant unlined",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight trench coat neutral beige cream summer",
+      "gender": "female"
+    },
+    {
+      "query": "mens lightweight trench coat black quick dry",
+      "gender": "male"
+    },
+    {
+      "query": "women lightweight trench coat with removable hood",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight trench coat lightweight layering outerwear",
+      "gender": "male"
+    }
+  ]
+}

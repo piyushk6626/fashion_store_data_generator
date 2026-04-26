@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Asymmetric hemlines",
+    "start_date": "2026-05-08",
+    "peak_date": "2026-05-24",
+    "end_date": "2026-06-24",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "asymmetric hemline dress women",
+      "gender": "female"
+    },
+    {
+      "query": "women high low asymmetric hem midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetric hem maxi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetric hemline blouse or top women",
+      "gender": "female"
+    },
+    {
+      "query": "women wrap dress asymmetric hem",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetric hemline jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetric hemline shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "men asymmetric hem t shirt",
+      "gender": "male"
+    },
+    {
+      "query": "men asymmetrical hem shorts or pants",
+      "gender": "male"
+    },
+    {
+      "query": "unisex asymmetric hemline streetwear hoodie",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Chocolate brown outfits",
+    "start_date": "2026-09-19",
+    "peak_date": "2026-10-12",
+    "end_date": "2026-11-05",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "chocolate brown outfit set for women",
+      "gender": "female"
+    },
+    {
+      "query": "dark brown casual outfit women matching set",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown blazer outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "men's chocolate brown suit jacket and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "chocolate brown mens casual outfit chinos and shirt",
+      "gender": "male"
+    },
+    {
+      "query": "chocolate brown dress outfit women day to night",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown jumpsuit outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown sweater outfit women fall winter",
+      "gender": "female"
+    },
+    {
+      "query": "chocolate brown streetwear outfit men hoodie and cargo pants",
+      "gender": "male"
+    },
+    {
+      "query": "chocolate brown co-ord set unisex",
+      "gender": "female"
+    }
+  ]
+}

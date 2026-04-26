@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "White kurtas with red dupattas",
+    "start_date": "2026-10-11",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-10-18",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "white kurta with red dupatta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "men white cotton kurta red dupatta festive wear",
+      "gender": "male"
+    },
+    {
+      "query": "white kurta with red dupatta for wedding guest men",
+      "gender": "male"
+    },
+    {
+      "query": "white embroidered kurta red dupatta for men",
+      "gender": "male"
+    },
+    {
+      "query": "red and white kurta with dupatta set for Eid men",
+      "gender": "male"
+    },
+    {
+      "query": "women white kurta with red dupatta ethnic set",
+      "gender": "female"
+    },
+    {
+      "query": "white anarkali kurta with red dupatta set for women",
+      "gender": "female"
+    },
+    {
+      "query": "women white kurti with red dupatta for festive party",
+      "gender": "female"
+    },
+    {
+      "query": "kids white kurta with red dupatta traditional outfit",
+      "gender": "male"
+    },
+    {
+      "query": "white kurta stole dupatta red for women ethnic wear",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Crochet summer tops",
+    "start_date": "2026-04-21",
+    "peak_date": "2026-05-09",
+    "end_date": "2026-05-30",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 39
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "crochet crop tops for summer",
+      "gender": "female"
+    },
+    {
+      "query": "boho crochet tank tops summer",
+      "gender": "female"
+    },
+    {
+      "query": "crochet knit sleeveless tops with square neck",
+      "gender": "female"
+    },
+    {
+      "query": "crochet summer top beach cover up",
+      "gender": "female"
+    },
+    {
+      "query": "crochet lace camisole summer top",
+      "gender": "female"
+    },
+    {
+      "query": "men's crochet summer shirt top",
+      "gender": "male"
+    },
+    {
+      "query": "men crochet knit tank top summer",
+      "gender": "male"
+    },
+    {
+      "query": "unisex crochet summer tops festival style",
+      "gender": "female"
+    },
+    {
+      "query": "plus size crochet summer tops",
+      "gender": "female"
+    },
+    {
+      "query": "teen crochet summer tops breathable knit",
+      "gender": "female"
+    }
+  ]
+}

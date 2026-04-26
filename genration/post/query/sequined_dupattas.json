@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sequined dupattas",
+    "start_date": "2026-10-10",
+    "peak_date": "2026-10-20",
+    "end_date": "2026-10-23",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sequined dupatta for wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "gold sequin dupatta for festive occasion",
+      "gender": "female"
+    },
+    {
+      "query": "silk blend sequin dupatta with border",
+      "gender": "female"
+    },
+    {
+      "query": "mirror work and sequin dupatta ethnic stole",
+      "gender": "female"
+    },
+    {
+      "query": "beaded sequin dupatta for party wear",
+      "gender": "female"
+    },
+    {
+      "query": "blue sequined dupatta for lehenga choli",
+      "gender": "female"
+    },
+    {
+      "query": "black sequin dupatta for evening anarkali",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight sequin dupatta for casual festive look",
+      "gender": "female"
+    },
+    {
+      "query": "men's sequined stole dupatta style for wedding",
+      "gender": "male"
+    },
+    {
+      "query": "unisex sequined dupatta wedding scarf",
+      "gender": "male"
+    }
+  ]
+}

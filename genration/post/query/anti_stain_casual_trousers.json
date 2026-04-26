@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Anti-stain casual trousers",
+    "start_date": "2026-06-23",
+    "peak_date": "2026-07-17",
+    "end_date": "2026-08-24",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "anti-stain casual trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "water resistant stain repellent chinos",
+      "gender": "male"
+    },
+    {
+      "query": "easy care anti stain straight leg trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "anti spill casual work trousers stain resistant",
+      "gender": "male"
+    },
+    {
+      "query": "machine washable stain resistant trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "anti-stain stretch casual pants slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "stain resistant lightweight golf trousers",
+      "gender": "male"
+    },
+    {
+      "query": "anti-stain everyday casual trousers women ankle length",
+      "gender": "female"
+    },
+    {
+      "query": "beige stain resistant casual trousers men",
+      "gender": "male"
+    },
+    {
+      "query": "kids anti stain casual trousers stain repellent",
+      "gender": "male"
+    }
+  ]
+}

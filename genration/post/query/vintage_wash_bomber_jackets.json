@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Vintage wash bomber jackets",
+    "start_date": "2026-09-21",
+    "peak_date": "2026-10-14",
+    "end_date": "2026-11-14",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "vintage wash bomber jacket",
+      "gender": "male"
+    },
+    {
+      "query": "men's vintage wash bomber jacket with ribbed cuffs",
+      "gender": "male"
+    },
+    {
+      "query": "women's vintage washed bomber jacket",
+      "gender": "female"
+    },
+    {
+      "query": "distressed vintage wash bomber jacket",
+      "gender": "male"
+    },
+    {
+      "query": "heritage vintage wash bomber jacket jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "oversized vintage wash bomber jacket for women",
+      "gender": "female"
+    },
+    {
+      "query": "retro vintage washed bomber jacket with zip front",
+      "gender": "male"
+    },
+    {
+      "query": "classic vintage wash bomber jacket slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "y2k vintage wash bomber jacket unisex",
+      "gender": "female"
+    },
+    {
+      "query": "youth vintage wash bomber jacket for boys",
+      "gender": "male"
+    }
+  ]
+}

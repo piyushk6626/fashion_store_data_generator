@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "One-shoulder tops",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-10-24",
+    "end_date": "2026-11-18",
+    "peak_height": 50.0,
+    "trend_type": "Random",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "one shoulder top for women",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder blouse women satin",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder crop top women going out",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder bodysuit for women",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder ribbed knit top women",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder top men streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "one shoulder t shirt men oversized",
+      "gender": "male"
+    },
+    {
+      "query": "asymmetrical one shoulder top unisex",
+      "gender": "male"
+    },
+    {
+      "query": "one shoulder top dressy for party",
+      "gender": "female"
+    },
+    {
+      "query": "one shoulder top long sleeve women",
+      "gender": "female"
+    }
+  ]
+}

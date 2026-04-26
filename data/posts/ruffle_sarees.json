@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Ruffle sarees",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-10",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Ruffle Saree Festive Switch-Ups (Nov 3–10)",
+      "direction_summary": "Make ruffle sarees feel trend-forward and easy to shop/replicate by showing multiple styling angles—party-ready silhouettes, blouse experiments, drape hacks, and fast accessorizing. Keep every post visually centered on the ruffles moving in light.",
+      "example_post_concept": "A series of quick reels where the ruffles are the “hero”: close-up transitions on fabric movement, then full outfit reveals with minimal on-screen text for what changed (blouse, drape style, accessories).",
+      "trend_logic": "Ruffles naturally photograph and move well on camera, which fits a 7-day festive hype cycle. By rotating concrete styling variations each day (drape, blouse shape, layering, styling close-ups), you mirror how real festive trends trend: repeated visual motif + new angles near the peak date.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Show a 10-second “Ruffle Saree Drape Hack” using quick overlays—start from pleats, then whip-pan to the final drape with the ruffles falling perfectly at the front."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: 5 slide recipe—Ruffle saree + fitted blouse + statement earrings + bangles + mini bag—each slide is a tight crop of the ruffle edge and how it’s styled for festive photos."
+        },
+        {
+          "post_idea": "GRWM reel: Put on the ruffle saree with a deep V vs square-neck blouse option (two looks in one reel) and end with a side-by-side comparison on movement and comfort."
+        },
+        {
+          "post_idea": "Transition reel: Start in a plain festive look, transition on beat to a ruffle saree reveal (same base accessories) to highlight how ruffles instantly upgrade the vibe for Diwali/celebration season."
+        },
+        {
+          "post_idea": "Styling video: Film a “Ruffle Saree Accessories That Match” guide—demonstrate how different earring shapes (jhumka vs studs) and hair styles (sleek bun vs soft waves) frame the ruffles."
+        },
+        {
+          "post_idea": "Reel with text cues: “Festive Color Pairing” using one ruffle saree in 3 color-styled versions (gold/green/red accent theme) showing which blouse shade and lip color make ruffles pop in flash photography."
+        },
+        {
+          "post_idea": "Carousel: “3 Ways to Style the Ruffle Edge” with close-up diagrams—show front drape, one-shoulder tilt, and waist-cuffed tuck so the ruffles look intentional in every photo angle."
+        }
+      ]
+    }
+  ]
+}

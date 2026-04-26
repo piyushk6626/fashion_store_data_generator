@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Layered shirt-and-knit looks",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-10-08",
+    "end_date": "2026-11-05",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 58
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "layered shirt and knit sweater outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "chunky knit cardigan over button down shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve knit top layered over t-shirt outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "turtleneck under shirt layering set women",
+      "gender": "female"
+    },
+    {
+      "query": "wool sweater vest layered over dress shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "overshirt plus knit jumper layering outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "casual flannel shirt under knit sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "half zip knit layered over plaid shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist knit pullover layered with collared shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "streetwear layered shirt and knit hoodie look women",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Red sarees with modern drape",
+    "start_date": "2026-10-15",
+    "peak_date": "2026-10-25",
+    "end_date": "2026-10-26",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Modern Drape How-Tos (Red Saree Remix)",
+      "direction_summary": "Show quick, repeatable ways to drape a red saree for modern festive looks—highlighting folds, styling points, and “before/after” transformation.",
+      "example_post_concept": "A fast 3-part carousel: “Classic tuck → side-drape hack → one-shoulder modern finish,” with close-up fold diagrams and final twirl shots.",
+      "trend_logic": "Modern drape is the hook of this trend; audiences love tutorial-style content during festive season peaks because it reduces effort and delivers instant wow. Red is visually dominant for thumbnails and reels.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start in a pinned classic drape, then transition to a contemporary side-drape in 15 seconds with on-screen fold steps and a final full look twirl."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: Close-up the pallu placement + waistband tuck for a modern drape, then show the full red look styled with one statement earring."
+        },
+        {
+          "post_idea": "GRWM: Create a “red saree, zero stress” modern drape using a ready-to-tie petticoat/waist tape look, finishing with a sleek bun and bold lip."
+        },
+        {
+          "post_idea": "Transition reel: Showcase the same red saree in two modern drapes—one sleek straight fall, one wrapped asymmetry—cut by outfit details (belted vs unbelted)."
+        },
+        {
+          "post_idea": "Styling video: Teach a modern pallu drape over the shoulder with a quick hand-movement pattern; end with how to secure it neatly for photos/dancing."
+        },
+        {
+          "post_idea": "Carousel: “3 modern red saree drapes in 60 seconds” using step-by-step frame captions—each slide shows a different tuck location and hem fall angle."
+        }
+      ]
+    },
+    {
+      "title": "Festive Styling Sets (Red + Modern Edge)",
+      "direction_summary": "Pair red sarees with modern festive styling—blouses, jewelry, footwear, and hair/makeup—focused on cohesive “festival-ready” combinations.",
+      "example_post_concept": "A styling video showing one red saree styled three ways for different occasions: puja, mehendi, and reception—each look has distinct blouse cuts and accessory beats.",
+      "trend_logic": "During the peak festive window, viewers shop for complete looks. Red sarees demand styling contrast (modern blouses, belts, statement jewelry) which performs well as set-based content and saves viewers decision fatigue.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Outfit breakdown of a red saree with a square-neck modern blouse—show sleeve detailing first, then reveal the full look with stacked bangles and a sleek clutch."
+        },
+        {
+          "post_idea": "Styling video: “Red saree + modern belt” look—wrap a thin metallic belt at the waist to sharpen the drape lines, then show how it changes the silhouette in motion."
+        },
+        {
+          "post_idea": "Carousel: Choose-your-occasion set—puja (light jewelry), mehendi (layered jhumkas), reception (dramatic earrings). Each slide shows the same red saree with different modern accessories."
+        },
+        {
+          "post_idea": "Transition reel: From traditional gold flats to statement stilettos/kolhapuris for the same red saree modern drape—highlight the moment the footwear changes the vibe."
+        },
+        {
+          "post_idea": "GRWM: Finish a modern draped red saree with camera-ready styling—show makeup close-ups (glow + liner), then a hair step that keeps the pallu visible for photos."
+        }
+      ]
+    }
+  ]
+}

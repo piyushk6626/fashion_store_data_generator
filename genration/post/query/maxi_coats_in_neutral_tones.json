@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Maxi coats in neutral tones",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-26",
+    "end_date": "2026-02-19",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "beige maxi coat women neutral tones",
+      "gender": "female"
+    },
+    {
+      "query": "camel longline maxi coat men neutral",
+      "gender": "male"
+    },
+    {
+      "query": "women taupe oversized maxi coat",
+      "gender": "female"
+    },
+    {
+      "query": "men oatmeal maxi overcoat neutral color",
+      "gender": "male"
+    },
+    {
+      "query": "neutral color long maxi coat wrap style",
+      "gender": "female"
+    },
+    {
+      "query": "belted maxi coat in neutral tones women",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist long maxi coat in beige gray women",
+      "gender": "female"
+    },
+    {
+      "query": "men long wool maxi coat in taupe",
+      "gender": "male"
+    },
+    {
+      "query": "neutral teddy maxi coat longline women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex neutral maxi coat long overcoat",
+      "gender": "male"
+    }
+  ]
+}

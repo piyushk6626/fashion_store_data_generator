@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Matching family ivory looks",
+    "start_date": "2026-08-20",
+    "peak_date": "2026-08-24",
+    "end_date": "2026-08-27",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "matching family outfits in ivory coordinated set",
+      "gender": "female"
+    },
+    {
+      "query": "ivory matching mother and daughter dress set",
+      "gender": "female"
+    },
+    {
+      "query": "matching ivory father and son outfits set",
+      "gender": "male"
+    },
+    {
+      "query": "matching ivory family pajama sets for all ages",
+      "gender": "male"
+    },
+    {
+      "query": "coordinated ivory family wedding guest outfits",
+      "gender": "female"
+    },
+    {
+      "query": "matching ivory linen outfits for family summer vacation",
+      "gender": "male"
+    },
+    {
+      "query": "matching ivory knit family lounge sets",
+      "gender": "female"
+    },
+    {
+      "query": "family photo matching ivory outfits neutral tones",
+      "gender": "female"
+    },
+    {
+      "query": "matching ivory button-down shirt and dress family set",
+      "gender": "male"
+    },
+    {
+      "query": "twins matching ivory outfits family coordinated look",
+      "gender": "female"
+    }
+  ]
+}

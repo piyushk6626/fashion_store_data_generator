@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Corset blouses with sarees",
+    "start_date": "2026-10-31",
+    "peak_date": "2026-11-09",
+    "end_date": "2026-11-10",
+    "peak_height": 95.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "corset blouse with saree for women",
+      "gender": "female"
+    },
+    {
+      "query": "corset top with saree styling blouse",
+      "gender": "female"
+    },
+    {
+      "query": "lace corset blouse for saree wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "sequin corset blouse paired with saree",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve corset blouse for saree party",
+      "gender": "female"
+    },
+    {
+      "query": "off shoulder corset blouse with saree",
+      "gender": "female"
+    },
+    {
+      "query": "satin corset blouse for silk saree",
+      "gender": "female"
+    },
+    {
+      "query": "square neck corset blouse with saree",
+      "gender": "female"
+    },
+    {
+      "query": "strap corset blouse with designer sarees",
+      "gender": "female"
+    },
+    {
+      "query": "teen girls corset blouse with saree",
+      "gender": "female"
+    }
+  ]
+}

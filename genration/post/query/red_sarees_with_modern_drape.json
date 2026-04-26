@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Red sarees with modern drape",
+    "start_date": "2026-10-15",
+    "peak_date": "2026-10-25",
+    "end_date": "2026-10-26",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "red saree with modern drape style for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "red draped saree with contemporary pleats and pallu",
+      "gender": "female"
+    },
+    {
+      "query": "modern red saree with pre-stitched blouse drape",
+      "gender": "female"
+    },
+    {
+      "query": "red saree with fusion draping for cocktail party",
+      "gender": "female"
+    },
+    {
+      "query": "red saree with sleek modern styling satin or silk blend",
+      "gender": "female"
+    },
+    {
+      "query": "red saree modern drape for festive wear women",
+      "gender": "female"
+    },
+    {
+      "query": "red saree with half-pallu modern twist design",
+      "gender": "female"
+    },
+    {
+      "query": "red saree with cape drape modern look",
+      "gender": "female"
+    },
+    {
+      "query": "red saree with net modern drape and statement border",
+      "gender": "female"
+    },
+    {
+      "query": "red saree modern drape for lehenga-style layered look",
+      "gender": "female"
+    }
+  ]
+}

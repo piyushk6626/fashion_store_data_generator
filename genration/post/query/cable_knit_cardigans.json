@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cable-knit cardigans",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-28",
+    "end_date": "2026-03-01",
+    "peak_height": 74.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cable knit cardigan sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "men's cable knit cardigan thick cozy sweater",
+      "gender": "male"
+    },
+    {
+      "query": "chunky cable knit cardigan button up",
+      "gender": "female"
+    },
+    {
+      "query": "men chunky cable knit cardigan with pockets",
+      "gender": "male"
+    },
+    {
+      "query": "cable knit cardigan longline duster",
+      "gender": "female"
+    },
+    {
+      "query": "cable knit cardigan crewneck pullover style",
+      "gender": "male"
+    },
+    {
+      "query": "neutral colored cable knit cardigan beige taupe women",
+      "gender": "female"
+    },
+    {
+      "query": "black cable knit cardigan men slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "oversized cable knit cardigan women for fall",
+      "gender": "female"
+    },
+    {
+      "query": "unisex cable knit cardigan sweater minimalist",
+      "gender": "male"
+    }
+  ]
+}

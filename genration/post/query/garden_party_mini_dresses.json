@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Garden-party mini dresses",
+    "start_date": "2026-02-12",
+    "peak_date": "2026-03-20",
+    "end_date": "2026-04-15",
+    "peak_height": 69.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 62
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "garden party mini dress with floral print",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless garden party mini dress pastel colors",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered garden party mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle sleeve garden party mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight linen garden party mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "boho garden party mini dress tiered skirt",
+      "gender": "female"
+    },
+    {
+      "query": "chiffon garden party mini dress with belt",
+      "gender": "female"
+    },
+    {
+      "query": "summer outdoor event mini dress garden party style",
+      "gender": "female"
+    },
+    {
+      "query": "kids garden party mini dress floral",
+      "gender": "female"
+    },
+    {
+      "query": "mens garden party short dress shirt dress mini",
+      "gender": "male"
+    }
+  ]
+}

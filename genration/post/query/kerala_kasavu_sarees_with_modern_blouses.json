@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Kerala kasavu sarees with modern blouses",
+    "start_date": "2026-08-08",
+    "peak_date": "2026-08-15",
+    "end_date": "2026-08-18",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Kerala kasavu saree with designer modern blouse",
+      "gender": "female"
+    },
+    {
+      "query": "Kasavu silk saree with contemporary blouse design",
+      "gender": "female"
+    },
+    {
+      "query": "Kerala mundum neriyathum saree with modern blouse for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "Kasavu saree for party wear with stylish off-shoulder blouse",
+      "gender": "female"
+    },
+    {
+      "query": "Kerala kasavu saree with full sleeve modern blouse",
+      "gender": "female"
+    },
+    {
+      "query": "Kasavu saree with backless trendy blouse for festive season",
+      "gender": "female"
+    },
+    {
+      "query": "Kerala kasavu saree with matching readymade blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "Traditional Kerala kasavu saree with modern cutwork blouse",
+      "gender": "female"
+    },
+    {
+      "query": "Kasavu saree with short blouse modern style",
+      "gender": "female"
+    },
+    {
+      "query": "Kerala kasavu saree with modern blouse for bridesmaid",
+      "gender": "female"
+    }
+  ]
+}

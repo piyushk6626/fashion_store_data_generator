@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Open-knit dresses",
+    "start_date": "2026-04-06",
+    "peak_date": "2026-05-11",
+    "end_date": "2026-06-14",
+    "peak_height": 59.0,
+    "trend_type": "Random",
+    "cycle_length": 69
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "open knit midi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit sweater dress with lace up front women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit cardigan dress sheer mesh women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit maxi dress for summer beach women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit bodycon dress women",
+      "gender": "female"
+    },
+    {
+      "query": "open knit long sleeve dress women neutral tones",
+      "gender": "female"
+    },
+    {
+      "query": "men's open knit sweater dress",
+      "gender": "male"
+    },
+    {
+      "query": "unisex open knit dress oversized",
+      "gender": "male"
+    },
+    {
+      "query": "open knit shift dress women fall",
+      "gender": "female"
+    },
+    {
+      "query": "open knit tea length dress women petite",
+      "gender": "female"
+    }
+  ]
+}

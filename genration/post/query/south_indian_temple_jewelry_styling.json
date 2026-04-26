@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "South Indian temple-jewelry styling",
+    "start_date": "2026-08-23",
+    "peak_date": "2026-08-27",
+    "end_date": "2026-08-30",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "South Indian temple jewelry set for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "traditional South Indian temple necklace with matching earrings",
+      "gender": "female"
+    },
+    {
+      "query": "temple jewelry choker necklace bridal look",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian temple style mangalsutra necklace",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian temple jewellery bangles set for weddings",
+      "gender": "female"
+    },
+    {
+      "query": "gold plated South Indian temple jewelry with Kundan stones",
+      "gender": "female"
+    },
+    {
+      "query": "South Indian temple jewelry styling for saree parties",
+      "gender": "female"
+    },
+    {
+      "query": "men's South Indian temple jewelry style necklace for traditional events",
+      "gender": "male"
+    },
+    {
+      "query": "unisex South Indian temple jewelry inspired neckpiece",
+      "gender": "male"
+    },
+    {
+      "query": "South Indian temple jewelry look for kids (baby temple necklace set)",
+      "gender": "female"
+    }
+  ]
+}

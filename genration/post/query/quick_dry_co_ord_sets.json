@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Quick-dry co-ord sets",
+    "start_date": "2026-06-06",
+    "peak_date": "2026-07-12",
+    "end_date": "2026-08-02",
+    "peak_height": 71.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 57
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "quick dry co-ord set women two piece lounge set",
+      "gender": "female"
+    },
+    {
+      "query": "quick-dry matching set women short sleeve top and shorts",
+      "gender": "female"
+    },
+    {
+      "query": "men quick dry co ord set moisture wicking t shirt and joggers",
+      "gender": "male"
+    },
+    {
+      "query": "quick drying co-ord set men lightweight two piece travel set",
+      "gender": "male"
+    },
+    {
+      "query": "quick dry knit co ord set women matching sweater skirt",
+      "gender": "female"
+    },
+    {
+      "query": "quick dry sporty co ord set women gym active two piece",
+      "gender": "female"
+    },
+    {
+      "query": "quick dry loungewear co-ord set women breathable matching set",
+      "gender": "female"
+    },
+    {
+      "query": "quick dry co-ord set men summer matching t shirt and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "quick-dry co ord set unisex festival matching set",
+      "gender": "male"
+    },
+    {
+      "query": "quick-dry co-ord set women ruched or ribbed two piece set",
+      "gender": "female"
+    }
+  ]
+}

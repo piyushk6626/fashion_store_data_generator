@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Handloom cotton sarees",
+    "start_date": "2026-10-07",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-10-17",
+    "peak_height": 74.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "handloom cotton saree for daily wear",
+      "gender": "female"
+    },
+    {
+      "query": "handloom cotton sarees with zari border",
+      "gender": "female"
+    },
+    {
+      "query": "organic cotton handloom saree women",
+      "gender": "female"
+    },
+    {
+      "query": "handloom cotton saree in earthy tones",
+      "gender": "female"
+    },
+    {
+      "query": "handwoven cotton saree pastel shades",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight handloom cotton saree for summer",
+      "gender": "female"
+    },
+    {
+      "query": "block print handloom cotton saree",
+      "gender": "female"
+    },
+    {
+      "query": "handloom cotton saree for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "handloom cotton saree with ikat weave",
+      "gender": "female"
+    },
+    {
+      "query": "men handloom cotton dhoti saree style drape cotton",
+      "gender": "male"
+    }
+  ]
+}

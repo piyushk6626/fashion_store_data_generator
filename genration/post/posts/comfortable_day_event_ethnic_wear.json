@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Comfortable day-event ethnic wear",
+    "start_date": "2026-08-09",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-21",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Day-to-Even Ethnic Glow-Ups",
+      "direction_summary": "Posts in this direction show how to style comfortable ethnic outfits for daytime festivities—then seamlessly shift to evening plans without sacrificing comfort.",
+      "example_post_concept": "A split-screen reel: same kurta set with two footwear + dupatta swaps, captioned “Day events to night hangouts in one outfit.”",
+      "trend_logic": "For festival/family-event season, audiences want repeat-wear solutions: breathable day looks that still photograph well, plus quick transformations that feel trend-native and practical.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “GRWM for a daytime mehndi/puja” featuring a lightweight kurta set, breathable fabric close-ups, and comfortable kolhapuri sandals; end with a quick ‘sit-test’ comfort moment."
+        },
+        {
+          "post_idea": "Carousel: “3 effortless day-event looks” (straight kurta + straight pants, A-line kurta + leggings, co-ord set) with one styling constant (same earrings) to keep it cohesive."
+        },
+        {
+          "post_idea": "Transition reel: show the outfit in natural daylight, then cut to evening—swap only dupatta drape + change footwear to elevate the same base look."
+        },
+        {
+          "post_idea": "Styling video: “Dupatta draping that doesn’t slip” with 2–3 real drape options you can do in under 30 seconds, shown on the same ethnic set."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Comfortable wedding guest energy, but day edition”—highlight pockets, relaxed seams, and how to balance volume (kurta shape) with fitted bottoms."
+        },
+        {
+          "post_idea": "Reel: “What I wore for a long family event” featuring a sit-and-walk montage, then a quick styling recap (bag size, hairstyle, jhumka choice)."
+        }
+      ]
+    },
+    {
+      "title": "Motion-Friendly Festive Sets",
+      "direction_summary": "Posts here focus on ethnic wear engineered for movement—easy silhouettes, lightweight layering, and styling that stays comfortable through ceremonies and mingling.",
+      "example_post_concept": "A styling video where the same festive set gets adjusted for movement: elastic waist reveal, sleeve roll-up, and walk-ready dupatta pinning.",
+      "trend_logic": "‘Comfortable day-event’ signals audiences are shopping for wearable festival pieces—movement-first styling and functional details are a consistent engagement hook during peak festive dates.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown carousel: “Festival comfort checklist” showing 5 visual details—elastic waist, breathable lining, soft drape, pocket placement, and adjustable dupatta styling."
+        },
+        {
+          "post_idea": "Transition reel: go from “temple/ceremony ready” to “lunch & photos” by switching only the belt/waist tie and adding a light stole for coverage without bulk."
+        },
+        {
+          "post_idea": "Styling video: “How to wear ethnic wear when you’ll be sitting all day”—show hem length decisions, straight-leg styling, and a comfortable flat-to-heel option for photos."
+        },
+        {
+          "post_idea": "Reel: “Shoe swap challenge” featuring the same day ethnic outfit paired with 3 comfort-first options (flats, sandals, block heels) to match different venues."
+        },
+        {
+          "post_idea": "Carousel: “Color-safe festive basics” with fabric-forward close-ups (cotton/silk-blend lookalikes, georgette drape) styled in 4 ways for daytime events using minimal accessories."
+        },
+        {
+          "post_idea": "GRWM reel: “The easiest coordinated set” where you style a matching kurta + pants with one statement accessory, then demonstrate movement (walking, sitting, hands-up pose) for proof."
+        }
+      ]
+    }
+  ]
+}

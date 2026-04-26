@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Dark floral dresses",
+    "start_date": "2026-09-20",
+    "peak_date": "2026-10-14",
+    "end_date": "2026-11-03",
+    "peak_height": 76.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 44
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "dark floral midi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "black floral maxi dress evening women",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral wrap dress long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "vintage dark floral tea dress",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral fit and flare dress",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral bodycon dress night out",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral chiffon dress with sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral skater dress casual women",
+      "gender": "female"
+    },
+    {
+      "query": "dark floral swing dress for women work to dinner",
+      "gender": "female"
+    },
+    {
+      "query": "unisex dark floral shirt dress",
+      "gender": "male"
+    }
+  ]
+}

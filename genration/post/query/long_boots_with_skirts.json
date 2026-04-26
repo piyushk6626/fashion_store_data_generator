@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Long boots with skirts",
+    "start_date": "2026-01-07",
+    "peak_date": "2026-01-29",
+    "end_date": "2026-02-27",
+    "peak_height": 71.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "long boots to wear with midi skirts",
+      "gender": "female"
+    },
+    {
+      "query": "knee high boots with long skirts outfit",
+      "gender": "female"
+    },
+    {
+      "query": "over the knee boots and skirt combo",
+      "gender": "female"
+    },
+    {
+      "query": "leather long boots with maxi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "chunky heel long boots with denim skirt",
+      "gender": "female"
+    },
+    {
+      "query": "lace-up tall boots with flowy skirt",
+      "gender": "female"
+    },
+    {
+      "query": "riding boots with long skirts",
+      "gender": "female"
+    },
+    {
+      "query": "women's long boots for skirt and dress layering",
+      "gender": "female"
+    },
+    {
+      "query": "men's tall boots with long coat or skirt style",
+      "gender": "male"
+    },
+    {
+      "query": "unisex long boots for skirt outfits",
+      "gender": "male"
+    }
+  ]
+}

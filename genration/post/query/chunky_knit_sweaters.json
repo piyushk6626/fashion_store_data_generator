@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Chunky knit sweaters",
+    "start_date": "2026-01-02",
+    "peak_date": "2026-01-21",
+    "end_date": "2026-02-23",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "chunky knit sweater men",
+      "gender": "male"
+    },
+    {
+      "query": "chunky knit pullover sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "oversized chunky knit sweater",
+      "gender": "female"
+    },
+    {
+      "query": "men's oversized chunky knit sweater",
+      "gender": "male"
+    },
+    {
+      "query": "turtleneck chunky knit sweater",
+      "gender": "female"
+    },
+    {
+      "query": "men's chunky cable knit sweater",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed chunky knit crewneck sweater",
+      "gender": "female"
+    },
+    {
+      "query": "fuzzy chenille chunky knit sweater",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit cardigan sweater",
+      "gender": "female"
+    },
+    {
+      "query": "chunky knit sweater hoodie style",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Rugby-style knit tops",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-02-01",
+    "end_date": "2026-02-23",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "rugby knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "rugby stripe knit top sweater",
+      "gender": "male"
+    },
+    {
+      "query": "navy red white rugby style knit jumper",
+      "gender": "male"
+    },
+    {
+      "query": "men's knit rugby polo shirt with buttons",
+      "gender": "male"
+    },
+    {
+      "query": "women's rugby style knit top with collar",
+      "gender": "female"
+    },
+    {
+      "query": "women's striped rugby knit sweater top",
+      "gender": "female"
+    },
+    {
+      "query": "unisex rugby style knit pullover top",
+      "gender": "female"
+    },
+    {
+      "query": "cropped rugby knit polo top",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve rugby knit t-shirt top",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight rugby knit sweater top for casual wear",
+      "gender": "female"
+    }
+  ]
+}

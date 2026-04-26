@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Festive co-ord sets",
+    "start_date": "2026-11-06",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "festive co-ord set women satin cami and wide leg trousers",
+      "gender": "female"
+    },
+    {
+      "query": "matching 2 piece holiday co ord set women sequin top and skirt set",
+      "gender": "female"
+    },
+    {
+      "query": "women festive co-ord set knit cardigan and mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "men holiday co ord set patterned shirt and matching shorts",
+      "gender": "male"
+    },
+    {
+      "query": "men festive matching set t-shirt and jogger co ord for Christmas",
+      "gender": "male"
+    },
+    {
+      "query": "unisex festive co ord set lounge set matching hoodie and joggers",
+      "gender": "male"
+    },
+    {
+      "query": "women holiday lounge co ord set velour tracksuit matching set",
+      "gender": "female"
+    },
+    {
+      "query": "kids festive co-ord set matching top and leggings holiday outfit",
+      "gender": "female"
+    },
+    {
+      "query": "women autumn winter festive co ord set sweater and midi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "festive co ord set women printed blouse and trousers matching set",
+      "gender": "female"
+    }
+  ]
+}

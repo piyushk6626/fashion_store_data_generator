@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Micro-floral dresses",
+    "start_date": "2026-02-12",
+    "peak_date": "2026-03-19",
+    "end_date": "2026-04-18",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 65
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "micro floral print sundress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral fit and flare dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral skater dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral midi dress with short sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral long sleeve bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral chiffon dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral shift dress",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral dress petite",
+      "gender": "female"
+    },
+    {
+      "query": "micro floral dresses for women summer beach",
+      "gender": "female"
+    }
+  ]
+}

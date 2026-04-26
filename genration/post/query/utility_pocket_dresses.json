@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Utility pocket dresses",
+    "start_date": "2026-03-08",
+    "peak_date": "2026-03-26",
+    "end_date": "2026-04-12",
+    "peak_height": 47.0,
+    "trend_type": "Random",
+    "cycle_length": 35
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "utility pocket shirt dress with belt",
+      "gender": "female"
+    },
+    {
+      "query": "utility pocket midi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "utility pocket mini dress with cargo style pockets",
+      "gender": "female"
+    },
+    {
+      "query": "ladies utility pocket day dress with functional pockets",
+      "gender": "female"
+    },
+    {
+      "query": "men's utility pocket shirt dress",
+      "gender": "male"
+    },
+    {
+      "query": "men's workwear utility pocket dress long sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "unisex utility pocket dress oversize casual",
+      "gender": "male"
+    },
+    {
+      "query": "utility pocket denim dress with chest pockets",
+      "gender": "female"
+    },
+    {
+      "query": "utility pocket sundress with side pockets",
+      "gender": "female"
+    },
+    {
+      "query": "utility pocket maxi dress with cargo pockets",
+      "gender": "female"
+    }
+  ]
+}

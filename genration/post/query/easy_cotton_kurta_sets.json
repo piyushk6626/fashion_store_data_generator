@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Easy cotton kurta sets",
+    "start_date": "2026-02-15",
+    "peak_date": "2026-02-20",
+    "end_date": "2026-02-22",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "easy cotton kurta set for men online",
+      "gender": "male"
+    },
+    {
+      "query": "men's breathable cotton kurta pajama set",
+      "gender": "male"
+    },
+    {
+      "query": "women's cotton kurta set with matching dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "cotton kurti set with straight pants for women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cotton ethnic kurta set for summer",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered cotton kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "printed cotton kurti set with leggings",
+      "gender": "female"
+    },
+    {
+      "query": "traditional cotton kurta set for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "minimal plain cotton kurta set for everyday wear",
+      "gender": "male"
+    },
+    {
+      "query": "cotton kurta set co-ord set unisex",
+      "gender": "female"
+    }
+  ]
+}

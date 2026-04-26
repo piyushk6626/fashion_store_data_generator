@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pearl-embellished denim",
+    "start_date": "2026-10-20",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-12-14",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pearl embellished denim jacket",
+      "gender": "female"
+    },
+    {
+      "query": "pearl beaded denim jeans",
+      "gender": "female"
+    },
+    {
+      "query": "pearl detail denim shirt button up",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished denim dress",
+      "gender": "female"
+    },
+    {
+      "query": "pearl studded denim skirt",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embroidered denim shorts",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished denim jacket for men",
+      "gender": "male"
+    },
+    {
+      "query": "pearl beaded denim jeans men",
+      "gender": "male"
+    },
+    {
+      "query": "pearl detail embellished denim overshirt",
+      "gender": "male"
+    },
+    {
+      "query": "pearl embellished denim co-ord set",
+      "gender": "female"
+    }
+  ]
+}

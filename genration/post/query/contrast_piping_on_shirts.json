@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Contrast piping on shirts",
+    "start_date": "2026-09-28",
+    "peak_date": "2026-10-31",
+    "end_date": "2026-12-06",
+    "peak_height": 58.0,
+    "trend_type": "Random",
+    "cycle_length": 69
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men contrast piping dress shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women contrast piping button down shirt",
+      "gender": "female"
+    },
+    {
+      "query": "men contrast trim polo shirt with piping",
+      "gender": "male"
+    },
+    {
+      "query": "women contrast piping blouse with trim",
+      "gender": "female"
+    },
+    {
+      "query": "men contrast piping Oxford shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women contrast piping satin shirt",
+      "gender": "female"
+    },
+    {
+      "query": "men contrast piping t-shirt with stripe trim",
+      "gender": "male"
+    },
+    {
+      "query": "women contrast piping casual shirt long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "men contrast piping work shirt tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "contrast piping shirt black white trim unisex",
+      "gender": "male"
+    }
+  ]
+}

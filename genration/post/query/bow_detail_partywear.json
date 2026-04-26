@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bow-detail partywear",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-16",
+    "end_date": "2026-11-17",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bow detail party dress with satin finish",
+      "gender": "female"
+    },
+    {
+      "query": "black bow detail midi party dress",
+      "gender": "female"
+    },
+    {
+      "query": "white bow embellished evening gown",
+      "gender": "female"
+    },
+    {
+      "query": "bow tie detail cocktail dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "bow detail jumpsuit for a party",
+      "gender": "female"
+    },
+    {
+      "query": "bow detailed corset top partywear",
+      "gender": "female"
+    },
+    {
+      "query": "bow detail sequin party dress",
+      "gender": "female"
+    },
+    {
+      "query": "bow detail formal shirt with bow tie men",
+      "gender": "male"
+    },
+    {
+      "query": "bow detail tuxedo jacket for party wear",
+      "gender": "male"
+    },
+    {
+      "query": "bow detail evening wear blazer vest set",
+      "gender": "male"
+    }
+  ]
+}

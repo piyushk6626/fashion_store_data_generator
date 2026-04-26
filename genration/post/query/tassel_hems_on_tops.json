@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tassel hems on tops",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-21",
+    "end_date": "2026-02-08",
+    "peak_height": 52.0,
+    "trend_type": "Random",
+    "cycle_length": 38
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tassel hem tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "tassel trimmed blouse with fringe hem",
+      "gender": "female"
+    },
+    {
+      "query": "men's tassel hem t-shirt or tank top",
+      "gender": "male"
+    },
+    {
+      "query": "boho tassel hem camisole top",
+      "gender": "female"
+    },
+    {
+      "query": "tassel edge tunic top with fringe bottom",
+      "gender": "female"
+    },
+    {
+      "query": "crop top with tassel hem fringe",
+      "gender": "female"
+    },
+    {
+      "query": "flowy blouse with tassel hem for festival",
+      "gender": "female"
+    },
+    {
+      "query": "dressy tassel hem top for party night",
+      "gender": "female"
+    },
+    {
+      "query": "beach cover up top with tassel hem",
+      "gender": "female"
+    },
+    {
+      "query": "streetwear tassel hem hoodie or sweatshirt",
+      "gender": "male"
+    }
+  ]
+}

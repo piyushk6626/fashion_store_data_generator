@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Relaxed pleated skirts",
+    "start_date": "2026-03-04",
+    "peak_date": "2026-03-22",
+    "end_date": "2026-04-18",
+    "peak_height": 71.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 45
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "relaxed pleated midi skirt for women",
+      "gender": "female"
+    },
+    {
+      "query": "women high waist relaxed pleated skirt",
+      "gender": "female"
+    },
+    {
+      "query": "men relaxed pleated skirt work casual",
+      "gender": "male"
+    },
+    {
+      "query": "unisex relaxed pleated skirt elastic waist",
+      "gender": "female"
+    },
+    {
+      "query": "women long flowy pleated skirt relaxed fit",
+      "gender": "female"
+    },
+    {
+      "query": "men pleated A-line skirt relaxed fit",
+      "gender": "male"
+    },
+    {
+      "query": "linen relaxed pleated skirt summer women",
+      "gender": "female"
+    },
+    {
+      "query": "knit waistband relaxed pleated skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "pleated maxi skirt relaxed fit with pockets women",
+      "gender": "female"
+    },
+    {
+      "query": "pleated skirt relaxed fit for men streetwear",
+      "gender": "male"
+    }
+  ]
+}

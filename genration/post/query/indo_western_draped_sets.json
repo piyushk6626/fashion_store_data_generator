@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Indo-western draped sets",
+    "start_date": "2026-11-07",
+    "peak_date": "2026-11-14",
+    "end_date": "2026-11-15",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "indo western draped kurti set for women",
+      "gender": "female"
+    },
+    {
+      "query": "women indo-western draped maxi dress set with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "indian fusion draped co-ord set indo western for women",
+      "gender": "female"
+    },
+    {
+      "query": "men indo western draped sherwani style set",
+      "gender": "male"
+    },
+    {
+      "query": "men indo western draped kurta pants set",
+      "gender": "male"
+    },
+    {
+      "query": "indo western draped saree gown set women",
+      "gender": "female"
+    },
+    {
+      "query": "indo western draped co-ord set with jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "bridal indo western draped lehenga set women",
+      "gender": "female"
+    },
+    {
+      "query": "indian fusion indo-western draped set for festive occasions women",
+      "gender": "female"
+    },
+    {
+      "query": "indo western draped set unisex modern fusion outfit",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Crushed satin sets",
+    "start_date": "2026-10-13",
+    "peak_date": "2026-11-15",
+    "end_date": "2026-12-10",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 58
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "crushed satin co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "crushed satin two piece set top and pants",
+      "gender": "female"
+    },
+    {
+      "query": "crinkle satin lounge set women",
+      "gender": "female"
+    },
+    {
+      "query": "crushed satin shirt and trousers set",
+      "gender": "female"
+    },
+    {
+      "query": "crushed satin evening set satin dress set",
+      "gender": "female"
+    },
+    {
+      "query": "crushed satin jumpsuit set",
+      "gender": "female"
+    },
+    {
+      "query": "men's crushed satin lounge set",
+      "gender": "male"
+    },
+    {
+      "query": "crushed satin button up and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "crinkle satin matching set unisex",
+      "gender": "male"
+    },
+    {
+      "query": "crushed satin party set set with blazer",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sporty sandals",
+    "start_date": "2026-06-25",
+    "peak_date": "2026-07-28",
+    "end_date": "2026-08-20",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 56
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sporty sandals for women with arch support",
+      "gender": "female"
+    },
+    {
+      "query": "men's sporty sandals for walking and travel",
+      "gender": "male"
+    },
+    {
+      "query": "athletic slip-on sandals women",
+      "gender": "female"
+    },
+    {
+      "query": "men's adjustable strap sport sandals",
+      "gender": "male"
+    },
+    {
+      "query": "cushioned trail sandals sporty style women",
+      "gender": "female"
+    },
+    {
+      "query": "rubber sole sport sandals men",
+      "gender": "male"
+    },
+    {
+      "query": "water friendly sporty sandals men",
+      "gender": "male"
+    },
+    {
+      "query": "women's sporty sandals in black and white",
+      "gender": "female"
+    },
+    {
+      "query": "sporty sandals for kids breathable quick dry",
+      "gender": "male"
+    },
+    {
+      "query": "unisex sporty sandals lightweight breathable",
+      "gender": "female"
+    }
+  ]
+}

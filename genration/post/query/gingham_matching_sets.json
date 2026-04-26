@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gingham matching sets",
+    "start_date": "2026-02-09",
+    "peak_date": "2026-03-10",
+    "end_date": "2026-04-01",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gingham matching set for women two piece top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "women gingham matching set shorts and blouse",
+      "gender": "female"
+    },
+    {
+      "query": "men gingham matching set button up shirt and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "men gingham matching set matching shirt and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "kids gingham matching set matching top and bottoms",
+      "gender": "female"
+    },
+    {
+      "query": "toddler gingham matching set short sleeve shirt and pants",
+      "gender": "female"
+    },
+    {
+      "query": "gingham co-ord set dress and cardigan matching look",
+      "gender": "female"
+    },
+    {
+      "query": "neutral gingham matching set beige black two piece outfit",
+      "gender": "female"
+    },
+    {
+      "query": "red gingham matching set picnic summer outfit set",
+      "gender": "female"
+    },
+    {
+      "query": "gingham matching set matching overshirt and pants set",
+      "gender": "male"
+    }
+  ]
+}

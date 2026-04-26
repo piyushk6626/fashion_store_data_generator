@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Peter Pan collar dresses",
+    "start_date": "2026-02-22",
+    "peak_date": "2026-03-15",
+    "end_date": "2026-04-18",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Peter Pan collar swing dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar fit and flare dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar A-line dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar lace dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar long sleeve dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar vintage style dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar cottagecore dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar plaid dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar baby girl dress",
+      "gender": "female"
+    },
+    {
+      "query": "Peter Pan collar dress for women navy and white",
+      "gender": "female"
+    }
+  ]
+}

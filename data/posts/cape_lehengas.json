@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Cape lehengas",
+    "start_date": "2026-11-02",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-12",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Cape Lehenga Styling & Fit Hacks",
+      "direction_summary": "Show how to wear a cape lehenga in real-life ways—adjustments, drape tricks, and styling choices that make the cape look intentional (not bulky).",
+      "example_post_concept": "A quick GRWM where the cape is pinned/adjusted on-camera, followed by 3 mini outfit variations using the same lehenga.",
+      "trend_logic": "Cape lehengas trend during festive peaks because they photograph dramatically; creators win by demonstrating how to control the cape drape and silhouette for multiple occasions.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Fix the cape in 10 seconds” with on-screen steps—pin the inner edge, adjust the shoulder fall, and show before/after movement while walking."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: 4 ways to style the cape lehenga—open cape with statement blouse, closed cape for a sleek look, cape over dupatta, and half-cape tuck for cocktails."
+        },
+        {
+          "post_idea": "GRWM: Show how to match blouse neckline + cape volume (simple charts: high neck = airy cape, deep neck = structured cape) and then style with bangles/earrings."
+        },
+        {
+          "post_idea": "Transition reel: “From pooja to party” using the same cape lehenga—swap dupatta style and switch footwear + earrings while the cape stays the hero."
+        },
+        {
+          "post_idea": "Styling video: Demonstrate how to balance proportions—belt trick or waist pinning for petite frames, plus a quick hem/flare check so the lehenga doesn’t overpower the cape."
+        }
+      ]
+    },
+    {
+      "title": "Festive Cape Lehenga Looks (Events to Looks)",
+      "direction_summary": "Create event-based content that turns cape lehengas into ready-to-wear look ideas: haldi, sangeet, mehendi, and reception vibes—each with a distinct styling angle.",
+      "example_post_concept": "A 4-slide carousel: Haldi glow, Sangeet shine, Mehendi comfort, Reception drama—each slide shows a complete cape lehenga styling recipe.",
+      "trend_logic": "During festive cycles, audiences search “what to wear” by event; cape lehengas are inherently statement pieces, so event mapping makes the trend feel immediately relevant and shoppable.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Sangeet-ready cape lehenga” with a tight outfit breakdown—blouse fit, cape layering, hairstyle choice, and a mini color palette for accessories."
+        },
+        {
+          "post_idea": "Transition reel: “Day function to night glam” showing haldi brightness to reception drama—same cape lehenga, upgraded makeup lighting + more bling in the last 2 seconds."
+        },
+        {
+          "post_idea": "Styling video: “Mehendi comfort but still extra” featuring how to keep the cape secure while moving—hands-free pin placement + quick hairstyle so it stays photogenic."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: “Haldi lehenga but make it festive couture” using a cape to elevate a simpler lehenga—pair with a contrasting dupatta and simple earrings for balance."
+        },
+        {
+          "post_idea": "Reel: “Reception entrance checklist” that visually walks through the cape reveal moment—pose shots, clutch size, footwear choice, and how to manage cape flow in photos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Satin cargo pants",
+    "start_date": "2026-10-19",
+    "peak_date": "2026-11-05",
+    "end_date": "2026-11-28",
+    "peak_height": 47.0,
+    "trend_type": "Random",
+    "cycle_length": 40
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "satin cargo pants men",
+      "gender": "male"
+    },
+    {
+      "query": "satin cargo trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "women satin utility cargo pants wide leg",
+      "gender": "female"
+    },
+    {
+      "query": "men satin cargo pants tapered fit",
+      "gender": "male"
+    },
+    {
+      "query": "glossy satin cargo pants black",
+      "gender": "female"
+    },
+    {
+      "query": "champagne satin cargo pants streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "light pink satin cargo pants women",
+      "gender": "female"
+    },
+    {
+      "query": "sage green satin cargo pants men",
+      "gender": "male"
+    },
+    {
+      "query": "satin cargo pants set with jacket co-ord",
+      "gender": "female"
+    },
+    {
+      "query": "satin cargo pants for wedding guest men",
+      "gender": "male"
+    }
+  ]
+}

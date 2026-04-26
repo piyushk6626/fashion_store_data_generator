@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Short hemlines for practical wear",
+    "start_date": "2026-07-08",
+    "peak_date": "2026-07-30",
+    "end_date": "2026-09-04",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 58
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "short hemline dresses for everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "practical short skirts for daily wear",
+      "gender": "female"
+    },
+    {
+      "query": "midriff-friendly short tunic for practical everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "short hemlines lightweight blouse for work casual",
+      "gender": "female"
+    },
+    {
+      "query": "short hemline shirt dress for practical daytime wear",
+      "gender": "female"
+    },
+    {
+      "query": "short hem casual hoodie or sweatshirt for everyday wear",
+      "gender": "male"
+    },
+    {
+      "query": "short hemline t-shirt for practical everyday layering",
+      "gender": "male"
+    },
+    {
+      "query": "short shorts for practical daily wear men",
+      "gender": "male"
+    },
+    {
+      "query": "short hemline athleisure skirt for active everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "short hemlines summer practical wear unisex",
+      "gender": "male"
+    }
+  ]
+}

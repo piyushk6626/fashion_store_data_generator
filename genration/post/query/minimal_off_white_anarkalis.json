@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal off-white anarkalis",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-21",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal off-white anarkali kurta set for women",
+      "gender": "female"
+    },
+    {
+      "query": "off-white minimal anarkali dress with subtle embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "cream off-white anarkali kurti long length minimal design",
+      "gender": "female"
+    },
+    {
+      "query": "plain off-white anarkali kurta online for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "off-white anarkali with side slit minimal ethnic gown",
+      "gender": "female"
+    },
+    {
+      "query": "minimal off-white anarkali for weddings guest",
+      "gender": "female"
+    },
+    {
+      "query": "off-white minimal anarkali kurta for women workwear ethnic wear",
+      "gender": "female"
+    },
+    {
+      "query": "boys off-white minimal anarkali kurta ethnic festive wear",
+      "gender": "male"
+    },
+    {
+      "query": "men's off-white minimal anarkali style kurta for traditional events",
+      "gender": "male"
+    },
+    {
+      "query": "unisex minimal off-white anarkali long kurta gown style",
+      "gender": "female"
+    }
+  ]
+}

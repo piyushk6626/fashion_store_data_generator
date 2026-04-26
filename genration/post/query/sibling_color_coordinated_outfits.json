@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sibling color-coordinated outfits",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-20",
+    "end_date": "2026-08-21",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "matching sibling outfits color coordinated sets for kids",
+      "gender": "female"
+    },
+    {
+      "query": "twin sibling matching outfits same color coordinated pajamas",
+      "gender": "male"
+    },
+    {
+      "query": "brother sister coordinated outfits same color theme toddler",
+      "gender": "female"
+    },
+    {
+      "query": "sibling matching t-shirt and jeans sets color coordinated",
+      "gender": "male"
+    },
+    {
+      "query": "coordinated sibling holiday outfits matching color family photos",
+      "gender": "female"
+    },
+    {
+      "query": "matching sibling tracksuits coordinated colors for kids",
+      "gender": "male"
+    },
+    {
+      "query": "coordinated sibling formal outfits same color for weddings",
+      "gender": "female"
+    },
+    {
+      "query": "matching sibling dresses and shirts coordinated colors",
+      "gender": "female"
+    },
+    {
+      "query": "neutral color coordinated sibling outfits beige taupe kids set",
+      "gender": "male"
+    },
+    {
+      "query": "matching sibling streetwear outfits coordinated colors hoodie jogger",
+      "gender": "male"
+    }
+  ]
+}

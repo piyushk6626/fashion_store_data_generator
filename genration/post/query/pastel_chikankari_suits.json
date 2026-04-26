@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pastel chikankari suits",
+    "start_date": "2026-03-09",
+    "peak_date": "2026-03-17",
+    "end_date": "2026-03-18",
+    "peak_height": 85.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pastel chikankari kurta suit set for women",
+      "gender": "female"
+    },
+    {
+      "query": "light pink pastel chikankari salwar suit with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "mint green chikankari suit pastel embroidered cotton set",
+      "gender": "female"
+    },
+    {
+      "query": "pastel blue chikankari kurti with straight pants suit",
+      "gender": "female"
+    },
+    {
+      "query": "pastel chikankari anarkali suit for women",
+      "gender": "female"
+    },
+    {
+      "query": "pastel chikankari straight suit set with matching dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "men pastel chikankari kurta pajama set",
+      "gender": "male"
+    },
+    {
+      "query": "pastel chikankari kurta with churidar pajama for men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel chikankari co-ord suit set (kurta and pants)",
+      "gender": "female"
+    },
+    {
+      "query": "pastel chikankari suit for wedding guest ceremony wear",
+      "gender": "female"
+    }
+  ]
+}

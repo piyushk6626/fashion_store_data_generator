@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Velvet blouses",
+    "start_date": "2026-10-26",
+    "peak_date": "2026-11-04",
+    "end_date": "2026-11-05",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Holiday Velvet, Made Easy",
+      "direction_summary": "Show how to style velvet blouses for festive dates fast—focus on outfit formulas, layering, and quick styling moves that look expensive. Keep it practical and visually punchy.",
+      "example_post_concept": "A quick 6–10s transition reel that swaps a simple top for a velvet blouse, then styles it three ways for the same event (dinner, party, date night) with on-screen text.",
+      "trend_logic": "Velvet blouses read instantly festive (texture + glow + drama), and during peak holiday week people search for “what to wear” solutions. This direction matches the real trend behavior: quick outfit formulas and styling hacks that help followers recreate the look in minutes.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Run a GRWM reel: lace-up velvet blouse + high-waist trousers, then add a statement earring and a sleek hair clip. End with a tight close-up of the velvet texture in warm party lighting."
+        },
+        {
+          "post_idea": "Post an outfit breakdown carousel: “Velvet blouse + leather skirt,” “Velvet blouse + satin midi,” and “Velvet blouse + wide-leg denim.” Include a mini caption for each with shoe + bag pairing to nail the festive vibe."
+        },
+        {
+          "post_idea": "Create a styling video showing layering: velvet blouse under a fitted blazer, then remove the blazer for a more relaxed party look. Use split screens so viewers see the transformation instantly."
+        },
+        {
+          "post_idea": "Make a transition reel where the velvet blouse is the hero piece—switch from casual jeans to a velvet skirt in one cut. Keep the styling steps overlayed: tuck, belt, and sleeve push-up."
+        },
+        {
+          "post_idea": "Film a “3 ways to wear cuffs” styling video: buttoned high, half-buttoned, and cuffed sleeves for wrist volume. Focus on the collar/cuff detail so the blouse looks rich in every frame."
+        }
+      ]
+    },
+    {
+      "title": "Texture-Lover Velvet Moments",
+      "direction_summary": "Lean into the sensory, festive side of velvet—close-ups, fabric movement, and color stories. Make the content about how the blouse looks and catches light, not just how it’s worn.",
+      "example_post_concept": "A slow-motion styling video that highlights sheen and drape: velvet blouse swaying while you move, then quick transitions to different neckline styles (bow tie, buttoned-up, open collar).",
+      "trend_logic": "Velvet is inherently visual—followers respond to texture-first content (macro shots, movement, light play). During a festive peak window, texture close-ups and color harmonies perform well because they feel aspirational and celebration-ready.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Shoot a macro close-up reel: slide a hand across the velvet blouse to show directionality of the pile, then cut to outfit shots in golden light. Add captions like “why velvet looks richer in low light.”"
+        },
+        {
+          "post_idea": "Create a color-story carousel: “Emerald day,” “Burgundy night,” “Black velvet minimal,” and “Champagne festive.” Show each with one paired piece (skirt or pants) so it’s easy to shop/replicate."
+        },
+        {
+          "post_idea": "Do a neckline toggle outfit breakdown: bow-tie collar (or tied neck), classic button-up, and open-collar styling. Show the same background and pose for a clean comparison of how the blouse changes the vibe."
+        },
+        {
+          "post_idea": "Post a styling video focused on silhouette: tuck vs. French tuck vs. half-tuck with the velvet blouse + tailored trousers. Include a quick side-by-side comparison in the caption: “choose your fit mood.”"
+        },
+        {
+          "post_idea": "Make a “party-ready detail” reel: show the buttons, seams, and sleeve shape while pairing with one accessory at a time (glossy lip, clutch, layered chain). End with a full outfit shot holding the clutch like a holiday moment. "
+        }
+      ]
+    }
+  ]
+}

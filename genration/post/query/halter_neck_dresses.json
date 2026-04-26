@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Halter-neck dresses",
+    "start_date": "2026-04-13",
+    "peak_date": "2026-05-12",
+    "end_date": "2026-06-16",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "halter neck maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck bodycon dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck summer midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck satin dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck backless party dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck crochet dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck knit dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck beach dress",
+      "gender": "female"
+    },
+    {
+      "query": "halter neck dress women plus size",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Relaxed suiting in bright colors",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-17",
+    "end_date": "2026-01-31",
+    "peak_height": 53.0,
+    "trend_type": "Random",
+    "cycle_length": 30
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "bright color relaxed fit suit jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "women bright colored relaxed tailoring blazer set",
+      "gender": "female"
+    },
+    {
+      "query": "men relaxed suiting pants in bold colors set",
+      "gender": "male"
+    },
+    {
+      "query": "women relaxed suiting in vibrant colors matching set",
+      "gender": "female"
+    },
+    {
+      "query": "short sleeve or unstructured bright color suit jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "pastel bright relaxed suit jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "men oversized fit bright colored blazer and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "female relaxed suiting in lime green blue pink suit set",
+      "gender": "female"
+    },
+    {
+      "query": "unstructured bright color suit separates men",
+      "gender": "male"
+    },
+    {
+      "query": "bright color relaxed suit for summer wedding guest",
+      "gender": "female"
+    }
+  ]
+}

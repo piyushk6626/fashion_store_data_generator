@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Quilted lightweight jackets",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-18",
+    "end_date": "2026-02-21",
+    "peak_height": 59.0,
+    "trend_type": "Random",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "quilted lightweight jacket women packable",
+      "gender": "female"
+    },
+    {
+      "query": "men's quilted lightweight jacket puffer style",
+      "gender": "male"
+    },
+    {
+      "query": "quilted nylon lightweight jacket with zipper",
+      "gender": "male"
+    },
+    {
+      "query": "women's quilted lightweight bomber jacket spring",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight quilted jacket stand collar",
+      "gender": "male"
+    },
+    {
+      "query": "quilted lightweight jacket with hood breathable",
+      "gender": "female"
+    },
+    {
+      "query": "men's quilted lightweight casual jacket autumn",
+      "gender": "male"
+    },
+    {
+      "query": "women's lightweight quilted vest jacket layer",
+      "gender": "female"
+    },
+    {
+      "query": "kids quilted lightweight jacket insulated breathable",
+      "gender": "female"
+    },
+    {
+      "query": "unisex quilted lightweight jacket water resistant",
+      "gender": "male"
+    }
+  ]
+}

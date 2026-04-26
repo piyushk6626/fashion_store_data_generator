@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pearl-embellished ethnic wear",
+    "start_date": "2026-11-06",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-14",
+    "peak_height": 93.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pearl embellished ethnic kurti for women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished anarkali suit women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl work ethnic saree with matching blouse",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embroidered indo western ethnic jacket with trousers",
+      "gender": "male"
+    },
+    {
+      "query": "pearl detailed ethnic maxi dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished men’s kurta with embroidery",
+      "gender": "male"
+    },
+    {
+      "query": "pearl embellished festive ethnic wear set women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl work bandhani kurti with pearl buttons",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished wedding wear ethnic dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "pearl embellished ethnic wear for boys (kurta set)",
+      "gender": "male"
+    }
+  ]
+}

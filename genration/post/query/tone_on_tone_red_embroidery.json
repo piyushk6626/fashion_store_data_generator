@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tone-on-tone red embroidery",
+    "start_date": "2026-10-18",
+    "peak_date": "2026-10-26",
+    "end_date": "2026-10-28",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "red tone-on-tone embroidered shirt",
+      "gender": "male"
+    },
+    {
+      "query": "men's red on red embroidery polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women's red tone-on-tone embroidered blouse",
+      "gender": "female"
+    },
+    {
+      "query": "red on red embroidery midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "red tone-on-tone embroidered button up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "kids red tone-on-tone embroidered dress",
+      "gender": "female"
+    },
+    {
+      "query": "teen red on red embroidered hoodie or sweatshirt",
+      "gender": "male"
+    },
+    {
+      "query": "red tone-on-tone embroidered jacket",
+      "gender": "male"
+    },
+    {
+      "query": "red on red embroidered skirt",
+      "gender": "female"
+    },
+    {
+      "query": "tone-on-tone red embroidery co-ord set",
+      "gender": "female"
+    }
+  ]
+}

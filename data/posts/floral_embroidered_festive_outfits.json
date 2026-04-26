@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Floral embroidered festive outfits",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-08",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Embroidered “Festive Bloom” Styling",
+      "direction_summary": "Show how floral embroidery instantly upgrades festive outfits—highlighting color pop, silhouette balance, and mix-and-match with minimal pieces.",
+      "example_post_concept": "A styling video that starts with a plain festive base outfit, then cuts to the same look with a floral embroidered layer added (jumpsuit/dress + embroidered cardigan or top).",
+      "trend_logic": "Embroidery is the visual hook of the trend, and festive season posts perform well when creators demonstrate quick before/after transformations and outfit formulas tied to peak dates (Oct 29–Nov 8).",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to style a floral embroidered top for festive season” with quick jump cuts—pair 1: skirt, pair 2: trousers, pair 3: layered over a dress."
+        },
+        {
+          "post_idea": "Carousel: “Embroidered festive outfit color guide” showing 6 mini outfits—red + rose details, emerald + green florals, cream + multicolor—each slide includes the exact styling pairing."
+        },
+        {
+          "post_idea": "Transition reel: plain knit base → buttoned-up floral embroidered shirt in the same frame; finish by styling with festive accessories (small gold hoops + satin bag)."
+        },
+        {
+          "post_idea": "Outfit breakdown: a fitted embroidered dress styled two ways—first with a sleek belt and boots, second with a cardigan overlay and festive flats; include close-up embroidery shots."
+        },
+        {
+          "post_idea": "Styling video: “One embroidered statement, rest simple” featuring a floral embroidered jacket worn over a monochrome slip dress, then swapping only shoes to change the vibe."
+        }
+      ]
+    },
+    {
+      "title": "Occasion-Specific Floral Festive Sets",
+      "direction_summary": "Create posts that feel event-ready (party, dinner, holiday photos) using embroidered sets and complementary festive textures—without overcomplicating styling.",
+      "example_post_concept": "A GRWM that starts with the embroidery close-up, then shows the full festive look for a dinner-to-party timeline with quick detail swaps (heels, bag, hair).",
+      "trend_logic": "Festive trends peak when content is anchored to specific moments; event-based outfit planning (dinner/party/photobooth) mirrors how audiences shop and choose looks during Nov 1–Nov 8.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM: “Holiday dinner to afterparty in 10 minutes” wearing a floral embroidered coord; show swaps from day accessories to night jewelry + different lip color."
+        },
+        {
+          "post_idea": "Reel: “What to wear for festive photos” with a floral embroidered outfit front-facing in soft lighting, then rotate for full view—finish with a quick pose + styling tip for camera angles."
+        },
+        {
+          "post_idea": "Carousel: “Embroidery + texture combos” featuring 5 pairings—embroidered top with satin skirt, embroidered dress with velvet jacket, embroidery with tulle layer, plus the exact shoe/bag match."
+        },
+        {
+          "post_idea": "Styling video: “Festive sweater dress but make it embroidered” showing how to add a floral embroidered neckline piece (or cardigan) and style with tights + festive boots."
+        },
+        {
+          "post_idea": "Outfit breakdown: a two-piece floral embroidered look styled for a party lounge—show fit tips using on-screen labels (waist, sleeve, hem) and how to balance volume."
+        }
+      ]
+    }
+  ]
+}

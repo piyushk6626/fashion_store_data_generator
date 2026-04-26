@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Carpenter-style skirts",
+    "start_date": "2026-10-10",
+    "peak_date": "2026-10-31",
+    "end_date": "2026-11-29",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 50
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "carpenter style midi skirt for women",
+      "gender": "female"
+    },
+    {
+      "query": "utility carpenter skirt with pockets for women",
+      "gender": "female"
+    },
+    {
+      "query": "carpenter denim skirt with tool pockets",
+      "gender": "female"
+    },
+    {
+      "query": "corduroy carpenter skirt women long",
+      "gender": "female"
+    },
+    {
+      "query": "men's carpenter style workwear skirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex carpenter skirt with pleats and pockets",
+      "gender": "female"
+    },
+    {
+      "query": "carpenter style maxi skirt women",
+      "gender": "female"
+    },
+    {
+      "query": "high waisted carpenter skirt with adjustable waist",
+      "gender": "female"
+    },
+    {
+      "query": "short carpenter mini skirt women with belt",
+      "gender": "female"
+    },
+    {
+      "query": "carpenter style skirt outfit for casual workwear",
+      "gender": "female"
+    }
+  ]
+}

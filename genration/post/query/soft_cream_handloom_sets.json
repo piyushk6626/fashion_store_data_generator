@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Soft cream handloom sets",
+    "start_date": "2026-08-12",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-22",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "soft cream handloom kurta set for women",
+      "gender": "female"
+    },
+    {
+      "query": "cream handloom co-ord set women short kurti with pants",
+      "gender": "female"
+    },
+    {
+      "query": "soft cream handwoven saree with blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "cream handloom 2 piece set women ethnic set",
+      "gender": "female"
+    },
+    {
+      "query": "soft cream handloom cotton kurta pajama set men",
+      "gender": "male"
+    },
+    {
+      "query": "cream handloom co ord set men kurta with dhoti pants",
+      "gender": "male"
+    },
+    {
+      "query": "soft cream handloom two piece set for women festive occasion",
+      "gender": "female"
+    },
+    {
+      "query": "cream handloom set women wedding guest outfit",
+      "gender": "female"
+    },
+    {
+      "query": "soft cream handloom sets boys kurta pajama",
+      "gender": "male"
+    },
+    {
+      "query": "soft cream handloom sets girls ethnic kurta with leggings",
+      "gender": "female"
+    }
+  ]
+}

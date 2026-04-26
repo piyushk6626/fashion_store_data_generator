@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "trend": "Bow-detail partywear",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-16",
+    "end_date": "2026-11-17",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "direction_count": 1,
+  "cycle_length": 9,
+  "generated_post_count": 9,
+  "directions": [
+    {
+      "title": "Bow-detail Partywear Styling Sprint",
+      "direction_summary": "Make bow-detail pieces the star of the party look—front-and-center bows, bow ties, and bow accents—styled for dinners, events, and holiday plans. The content should show fast, visual transformations and specific outfit formulas.",
+      "example_post_concept": "A transition reel where each swipe adds a different bow moment (bow-tie corset, bow sleeves, bow mini dress) and ends with a party-ready styling checklist overlay.",
+      "trend_logic": "Bow detailing reliably spikes around festive party season because it reads instantly “celebration” on camera. In a short window leading to the peak, audiences search for event outfits, so rapid GRWM, outfit breakdowns, and styling videos that highlight bow placement can ride the trend’s momentum.",
+      "post_count": 9,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM reel: Style a bow-detail mini dress with a sleek updo and drop earrings, then finish with a ribbon belt/waist bow moment—show the bow in every cut."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: “3 bow placements, 3 party fits” featuring bow neckties, bow sleeves, and bow at the waist—each slide includes shoe + bag pairing."
+        },
+        {
+          "post_idea": "Transition reel: Start in a plain black top and swap to a bow-cuffed sleeve version; keep the same jewelry and show the bow transformation in the final frame."
+        },
+        {
+          "post_idea": "Styling video: How to wear a bow-tie corset for a party—tighten, tuck, and layer with a cropped blazer; end with a close-up of the bow at bust level."
+        },
+        {
+          "post_idea": "Reel with text overlays: “Bow-detail + one neutral base” using an all-black outfit where the bow is the only statement; show fabric close-ups and camera-ready angles."
+        },
+        {
+          "post_idea": "GRWM: Night-out dinner look using a bow-detail cardigan over a slip dress—snap in different bag options and keep the bow detail visible throughout."
+        },
+        {
+          "post_idea": "Outfit breakdown: “If your bow is big, keep everything else clean” featuring monochrome styling, minimal accessories, and a step-by-step on locking the bow shape."
+        },
+        {
+          "post_idea": "Styling video: Layer a bow-up neckline blouse under a structured party blazer; show how to adjust the bow for symmetry before you step out."
+        },
+        {
+          "post_idea": "Transition carousel: 1 look, 3 vibes—bow-detail partywear styled for ‘cocktails,’ ‘holiday dinner,’ and ‘after-dark’ by swapping only heels and outerwear while keeping the bow consistent."
+        }
+      ]
+    }
+  ]
+}

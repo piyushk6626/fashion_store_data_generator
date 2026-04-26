@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Easy festive kurtis",
+    "start_date": "2026-08-16",
+    "peak_date": "2026-08-26",
+    "end_date": "2026-08-29",
+    "peak_height": 77.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "easy festive kurtis for women",
+      "gender": "female"
+    },
+    {
+      "query": "festive kurti set for women ready to wear",
+      "gender": "female"
+    },
+    {
+      "query": "women embroidered festive kurtis for party",
+      "gender": "female"
+    },
+    {
+      "query": "simple festive kurti with plazo pants set",
+      "gender": "female"
+    },
+    {
+      "query": "women festive anarkali kurti easy to style",
+      "gender": "female"
+    },
+    {
+      "query": "printed festive kurtis for women casual to festive",
+      "gender": "female"
+    },
+    {
+      "query": "men festive kurta style kurtis easy everyday",
+      "gender": "male"
+    },
+    {
+      "query": "men festive kurti in cotton blend for festival",
+      "gender": "male"
+    },
+    {
+      "query": "kids festive kurti for boy easy design",
+      "gender": "male"
+    },
+    {
+      "query": "kids festive kurti for girl comfortable party wear",
+      "gender": "female"
+    }
+  ]
+}

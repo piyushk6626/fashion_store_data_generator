@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Double-layer tank tops",
+    "start_date": "2026-09-24",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-11-08",
+    "peak_height": 56.0,
+    "trend_type": "Random",
+    "cycle_length": 45
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "double layer tank top for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's double layered ribbed tank top",
+      "gender": "male"
+    },
+    {
+      "query": "double layered seamless tank top",
+      "gender": "female"
+    },
+    {
+      "query": "double layer camisole tank top set",
+      "gender": "female"
+    },
+    {
+      "query": "double layer base layer tank top",
+      "gender": "male"
+    },
+    {
+      "query": "layered tank top with built in inner camisole",
+      "gender": "female"
+    },
+    {
+      "query": "double strap tank top with two layers",
+      "gender": "female"
+    },
+    {
+      "query": "double layer workout tank top breathable",
+      "gender": "male"
+    },
+    {
+      "query": "double layer tank top in rib knit",
+      "gender": "female"
+    },
+    {
+      "query": "double layered tank top longline for men",
+      "gender": "male"
+    }
+  ]
+}

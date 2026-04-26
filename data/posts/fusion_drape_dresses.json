@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Fusion drape dresses",
+    "start_date": "2026-10-21",
+    "peak_date": "2026-10-31",
+    "end_date": "2026-11-01",
+    "peak_height": 96.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Drape-to-Dance Styling (6 looks)",
+      "direction_summary": "Show how fusion drape dresses can be styled fast for different festive moments—party, dinner, family gathering—using real outfit combos viewers can copy.",
+      "example_post_concept": "A quick reel montage of 3 fusion drape silhouettes (wrap + scarf drape, one-shoulder drape, cape-drape) with on-screen “swap the belt / swap the shoe” steps.",
+      "trend_logic": "Festival season drives outfit experimentation, and drape styling is highly visual—movement, layering, and neckline changes read instantly in short-form video, matching a late-October peak window.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to style one fusion drape dress” with quick cuts—add a jeweled belt for dinner, a chunky boot for street-party, and a minimalist clutch for holiday photos."
+        },
+        {
+          "post_idea": "Carousel: “Outfit breakdown by drape zone” showing close-ups of the shoulder drape, waist tie, and hem fall—each slide pairs the same dress with one accessory idea (earring, bag, belt)."
+        },
+        {
+          "post_idea": "GRWM: “Last-minute festive look” where you pin the drape at the collar for a cleaner neckline, then switch from flats to statement heels in under 10 seconds."
+        },
+        {
+          "post_idea": "Transition reel: start in a monochrome base look, then reveal the fusion drape dress with a snap-transition; overlay text like “scarf drape → cape drape” as you adjust the fabric."
+        },
+        {
+          "post_idea": "Styling video: “How to make drape look expensive” using two practical steps—tighten the tie at the smallest point and smooth the underlayer—shown with before/after clips."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Festive dinner to dance floor” featuring the same dress with two shoe straps/bags; show how the hem drape moves differently when you walk."
+        }
+      ]
+    },
+    {
+      "title": "Fabric Fusion + Edit Tricks (5 execution posts)",
+      "direction_summary": "Teach the ‘fusion drape’ effect with hands-on styling edits—how to layer, secure, and accessorize so the dress drapes sculptedly in photos and movement.",
+      "example_post_concept": "A reel filmed at your mirror with voiceover: “Where to tuck, where to pin”—you demonstrate the exact drape placements that create the fusion look without complicated tailoring.",
+      "trend_logic": "Early peak energy often rewards hacks and repeatable techniques; drape silhouettes need specific adjustments, and short tutorials perform well during a tight festive window.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Pin map for fusion drape dresses” — show 3 small pin/tuck locations on the neckline and waist, then cut to the final silhouette straight from the mirror."
+        },
+        {
+          "post_idea": "Carousel: “Photo-ready drape” with 5 pose prompts (side-angle, seated, turning, arm-up, walking) that highlight the dress movement—each slide includes a quick caption tip."
+        },
+        {
+          "post_idea": "Transition reel: overlay a fabric swatch graphic and then reveal the dress; demonstrate how you choose one ‘fusion’ element (contrast panel, scarf drape, asymmetry) to keep it balanced."
+        },
+        {
+          "post_idea": "Styling video: “Drape layering with zero bulk” — show how to pair a sleek slip or seamless bodysuit under the dress and keep the drape smooth for festive lighting."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Accessory pairing for drape silhouettes” featuring one fusion drape dress styled three ways—one with long drop earrings, one with a sculptural cuff, one with a headband—plus the exact placement (where it sits vs the drape)."
+        }
+      ]
+    }
+  ]
+}

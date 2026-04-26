@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Animal-print accents",
+    "start_date": "2026-09-13",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-11-07",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "animal print scarf accents",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print trim blazer",
+      "gender": "male"
+    },
+    {
+      "query": "zebra print statement belt",
+      "gender": "female"
+    },
+    {
+      "query": "cow print accent sneakers",
+      "gender": "male"
+    },
+    {
+      "query": "tiger stripe print patchwork jacket",
+      "gender": "male"
+    },
+    {
+      "query": "snake print detail handbag strap",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print cuff sweater knit",
+      "gender": "female"
+    },
+    {
+      "query": "animal print accent button-up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "animal print trim dress with subtle accents",
+      "gender": "female"
+    },
+    {
+      "query": "animal print detail swimwear accent",
+      "gender": "female"
+    }
+  ]
+}

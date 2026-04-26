@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gingham dresses",
+    "start_date": "2026-02-07",
+    "peak_date": "2026-03-15",
+    "end_date": "2026-04-22",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 74
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gingham midi dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "gingham summer wrap dress women",
+      "gender": "female"
+    },
+    {
+      "query": "black and white gingham shirt dress",
+      "gender": "female"
+    },
+    {
+      "query": "red gingham skater dress petite",
+      "gender": "female"
+    },
+    {
+      "query": "gingham fit and flare dress women",
+      "gender": "female"
+    },
+    {
+      "query": "gingham mini dress with puff sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "gingham long sleeve dress women",
+      "gender": "female"
+    },
+    {
+      "query": "gingham bodycon dress women",
+      "gender": "female"
+    },
+    {
+      "query": "gingham dress boys",
+      "gender": "male"
+    },
+    {
+      "query": "gingham dress unisex toddler",
+      "gender": "male"
+    }
+  ]
+}

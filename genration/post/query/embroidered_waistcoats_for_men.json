@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Embroidered waistcoats for men",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-10-17",
+    "end_date": "2026-10-20",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men embroidered waistcoat",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered waistcoat for men wedding vest",
+      "gender": "male"
+    },
+    {
+      "query": "men vintage embroidered waistcoat vest gilet",
+      "gender": "male"
+    },
+    {
+      "query": "floral embroidered waistcoat for men slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "paisley embroidered waistcoat for men formal",
+      "gender": "male"
+    },
+    {
+      "query": "black embroidered waistcoat men waist coat brocade",
+      "gender": "male"
+    },
+    {
+      "query": "custom embroidered waistcoat for men with name",
+      "gender": "male"
+    },
+    {
+      "query": "beaded embroidered waistcoat men party vest",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered linen waistcoat men summer wedding",
+      "gender": "male"
+    },
+    {
+      "query": "embroidered waistcoat gilet for men casual layering",
+      "gender": "male"
+    }
+  ]
+}

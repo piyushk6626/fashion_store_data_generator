@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Bandhani sets",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-10-18",
+    "end_date": "2026-10-19",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Bandhani saree with blouse set for women",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani suit set women kurta pant dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani co-ord set kurti and palazzo for women",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani lehenga choli set traditional wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani dress set for women kurti with matching dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani cotton suit set for daily wear women",
+      "gender": "female"
+    },
+    {
+      "query": "Bandhani matching set for women festive occasion kurta pant",
+      "gender": "female"
+    },
+    {
+      "query": "Mens bandhani kurta pajama set ethnic wear",
+      "gender": "male"
+    },
+    {
+      "query": "Bandhani print bandhgala jacket set for men with pants",
+      "gender": "male"
+    },
+    {
+      "query": "Bandhani sets for kids girls matching kurti skirt dupatta",
+      "gender": "female"
+    }
+  ]
+}

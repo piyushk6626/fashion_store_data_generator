@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Abstract watercolor prints",
+    "start_date": "2026-02-21",
+    "peak_date": "2026-03-25",
+    "end_date": "2026-04-19",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 57
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "abstract watercolor print t-shirt",
+      "gender": "male"
+    },
+    {
+      "query": "abstract watercolor print blouse",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor splash print dress",
+      "gender": "female"
+    },
+    {
+      "query": "abstract watercolor print button up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "watercolor abstract print hoodie",
+      "gender": "male"
+    },
+    {
+      "query": "abstract watercolor print wrap top",
+      "gender": "female"
+    },
+    {
+      "query": "watercolor abstract print maxi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "abstract watercolor print short sleeve shirt",
+      "gender": "male"
+    },
+    {
+      "query": "watercolor abstract print swim cover up",
+      "gender": "female"
+    },
+    {
+      "query": "abstract watercolor print tote bag",
+      "gender": "female"
+    }
+  ]
+}

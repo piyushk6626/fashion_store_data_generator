@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Utility mini bags",
+    "start_date": "2026-07-03",
+    "peak_date": "2026-08-04",
+    "end_date": "2026-09-10",
+    "peak_height": 61.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 69
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "utility mini crossbody bag with multiple pockets",
+      "gender": "female"
+    },
+    {
+      "query": "utility mini sling bag with adjustable strap",
+      "gender": "female"
+    },
+    {
+      "query": "men utility mini bag cargo style crossbody",
+      "gender": "male"
+    },
+    {
+      "query": "unisex utility mini backpack bag with zip compartments",
+      "gender": "female"
+    },
+    {
+      "query": "mini tactical utility bag small everyday crossbody",
+      "gender": "male"
+    },
+    {
+      "query": "utility mini bag in nylon waterproof with zipper",
+      "gender": "female"
+    },
+    {
+      "query": "utility mini belt bag fanny pack style",
+      "gender": "male"
+    },
+    {
+      "query": "mini utility crossbody bag leather look with hardware",
+      "gender": "female"
+    },
+    {
+      "query": "utility mini bag neutral colors beige black",
+      "gender": "female"
+    },
+    {
+      "query": "utility mini bag small organizer bag for travel and daily use",
+      "gender": "male"
+    }
+  ]
+}

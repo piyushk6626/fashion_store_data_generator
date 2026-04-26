@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gold-accent ethnic jackets",
+    "start_date": "2026-11-01",
+    "peak_date": "2026-11-06",
+    "end_date": "2026-11-08",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gold trim ethnic bomber jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "men gold accent embroidered ethnic jacket",
+      "gender": "male"
+    },
+    {
+      "query": "women sequin gold accented boho jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men metallic gold detail traditional style jacket",
+      "gender": "male"
+    },
+    {
+      "query": "gold button ethnic jacket women regular fit",
+      "gender": "female"
+    },
+    {
+      "query": "gold embellished ethnic denim jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "unisex gold embroidered mandarin collar jacket",
+      "gender": "male"
+    },
+    {
+      "query": "women gold accented patchwork ethnic jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men gold thread work ethnic overshirt jacket",
+      "gender": "male"
+    },
+    {
+      "query": "gold accent ethnic cropped jacket women festival wear",
+      "gender": "female"
+    }
+  ]
+}

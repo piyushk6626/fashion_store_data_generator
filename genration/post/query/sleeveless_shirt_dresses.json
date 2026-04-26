@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sleeveless shirt dresses",
+    "start_date": "2026-05-04",
+    "peak_date": "2026-05-27",
+    "end_date": "2026-06-23",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 50
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sleeveless shirt dress for women",
+      "gender": "female"
+    },
+    {
+      "query": "button front sleeveless shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "denim sleeveless shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "linen sleeveless shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "black sleeveless shirt dress midi women",
+      "gender": "female"
+    },
+    {
+      "query": "white sleeveless shirt dress shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "casual sleeveless shirt dress for summer women",
+      "gender": "female"
+    },
+    {
+      "query": "workwear sleeveless shirt dress knee length women",
+      "gender": "female"
+    },
+    {
+      "query": "sleeveless shirt dress for men",
+      "gender": "male"
+    },
+    {
+      "query": "unisex sleeveless shirt dress",
+      "gender": "female"
+    }
+  ]
+}

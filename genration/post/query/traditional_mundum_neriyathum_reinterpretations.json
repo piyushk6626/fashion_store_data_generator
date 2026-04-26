@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Traditional mundum neriyathum reinterpretations",
+    "start_date": "2026-08-19",
+    "peak_date": "2026-08-26",
+    "end_date": "2026-08-28",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "traditional mundum neriyathum reinterpretation saree blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "mundum neriyathum inspired wrap dress with modern reinterpretation",
+      "gender": "female"
+    },
+    {
+      "query": "traditional Kerala mundum neriyathum style co-ord set modern design",
+      "gender": "female"
+    },
+    {
+      "query": "mundu neriyathum inspired handloom saree with contemporary border",
+      "gender": "female"
+    },
+    {
+      "query": "traditional mundum neriyathum reinterpretation for women wedding wear",
+      "gender": "female"
+    },
+    {
+      "query": "mundu neriyathum inspired unisex dhoti style kurta set",
+      "gender": "male"
+    },
+    {
+      "query": "mundu neriyathum look men’s traditional style cotton set modern cut",
+      "gender": "male"
+    },
+    {
+      "query": "contemporary mundum neriyathum inspired saree for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "moodum neriyathum inspired kids traditional outfit modern version",
+      "gender": "female"
+    },
+    {
+      "query": "minimal modern reinterpretation of mundum neriyathum in solid colors",
+      "gender": "female"
+    }
+  ]
+}

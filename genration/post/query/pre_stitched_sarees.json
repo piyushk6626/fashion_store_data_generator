@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Pre-stitched sarees",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-09",
+    "end_date": "2026-11-10",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "pre stitched saree with blouse piece",
+      "gender": "female"
+    },
+    {
+      "query": "ready to wear pre stitched saree for wedding",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched chiffon saree with stitched blouse",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched silk saree with readymade blouse",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched georgette saree for party",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched cotton saree for daily wear",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched designer saree with blouse included",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched saree for bridal look (stitched blouse)",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched saree for kids with blouse",
+      "gender": "female"
+    },
+    {
+      "query": "pre stitched saree drape without stitching (ready made)",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Resort-print shirts",
+    "start_date": "2026-04-15",
+    "peak_date": "2026-05-07",
+    "end_date": "2026-05-30",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 45
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men resort print short sleeve shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women resort print button up shirt",
+      "gender": "female"
+    },
+    {
+      "query": "vintage style tropical print resort shirt",
+      "gender": "male"
+    },
+    {
+      "query": "linen blend tropical resort print shirt",
+      "gender": "female"
+    },
+    {
+      "query": "floral and palm print camp collar shirt for men",
+      "gender": "male"
+    },
+    {
+      "query": "geometric resort print vacation shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "short sleeve Hawaiian print shirt for men",
+      "gender": "male"
+    },
+    {
+      "query": "women oversized resort print shirt summer vacation",
+      "gender": "female"
+    },
+    {
+      "query": "kids tropical print resort shirt beach summer",
+      "gender": "male"
+    },
+    {
+      "query": "unisex resort print shirt beach casual top",
+      "gender": "female"
+    }
+  ]
+}

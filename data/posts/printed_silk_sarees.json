@@ -1,0 +1,67 @@
+{
+  "trend": {
+    "trend": "Printed silk sarees",
+    "start_date": "2026-10-09",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-10-20",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "direction_count": 2,
+  "cycle_length": 11,
+  "generated_post_count": 11,
+  "directions": [
+    {
+      "title": "Festive Drapes: Outfit-Ready Printed Silk Sarees",
+      "direction_summary": "Make the saree feel instant and wearable for festive events—showing complete looks, quick styling tweaks, and real outfit outcomes.",
+      "example_post_concept": "A 10–15s reel that opens with the print in close-up, then cuts to a full saree drape reveal with festive styling details (blouse, jewelry, footwear).",
+      "trend_logic": "Festive saree prints naturally trend in short-form because viewers want fast “how it looks” proof. Printed silk has strong visual payoff in close-ups, transitions, and drape reveals that peak around festival dates.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a macro shot of the printed silk fabric, then do a fast drape reveal + full mirror turn. End with a quick text overlay: “Festive saree formula in 30 seconds.”"
+        },
+        {
+          "post_idea": "Carousel: “3 festive printed silk sarees, 3 different moods” with outfit shots for each—one glam (statement earrings), one soft (minimal jewelry), one bold (contrast bangles). Include a last slide listing the exact styling swaps."
+        },
+        {
+          "post_idea": "GRWM: Get ready for a puja/dinner and style the same saree print two ways—one with a fitted blouse, one with a slightly cropped/statement-sleeve blouse. Show the jewelry change in the final 3 seconds."
+        },
+        {
+          "post_idea": "Transition reel: Outfit A is a plain vibe (solid top + pants), outfit B is the same day look converted into a printed silk saree. Use a fabric-flip transition to reveal the drape and festive accessories."
+        },
+        {
+          "post_idea": "Outfit breakdown: Show the print placement close-up (border vs main print) and pair it with one “easy blouse choice” and one “easy footwear choice.” Keep it practical with on-screen labels during the breakdown."
+        },
+        {
+          "post_idea": "Styling video: Tie one printed silk saree in two drape styles (classic pleats vs modern pre-pleated wrap). Record side angles to highlight how the print moves when you walk."
+        }
+      ]
+    },
+    {
+      "title": "Print Play: Styling Hacks for Printed Silk Sarees",
+      "direction_summary": "Focus on creative, modern styling details—color-matching the print, elevating the blouse and accessories, and turning the saree into a statement piece without effort.",
+      "example_post_concept": "Carousel-style guide that pairs one printed saree with different blouse necklines and jewelry color tones, ending with a “save this for festival week” checklist.",
+      "trend_logic": "Printed silk lets creators do repeatable experiments (color pairing, border emphasis, accessory swaps). This kind of “save-worthy” styling content performs well during festive cycles leading up to peak dates.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Match your jewelry to the print” — show the saree, then cut to three jewelry color picks that mirror tones inside the print (gold, oxidized, oxidized-silver). End with a quick hand-to-hand close-up of the details."
+        },
+        {
+          "post_idea": "Carousel: “Accessory rules for loud prints” featuring 1) statement earring + simple bangles, 2) statement waist belt (optional), 3) minimal earrings + bold clutch. Use real outfit photos with one clear takeaway per slide."
+        },
+        {
+          "post_idea": "Styling video: Demonstrate blouse color picking using a simple method—hold a color swatch from the print next to the blouse. Show the final look and explain in one line why that shade works."
+        },
+        {
+          "post_idea": "Outfit breakdown: Highlight how to style the border—tuck/position the border to frame the face, then show the camera angles that make it look intentional in photos. Include a quick “photo-friendly drape” moment."
+        },
+        {
+          "post_idea": "Transition reel: Create a “day-to-night” look with the same printed silk saree—morning makeup + earrings swap, evening look with a clutch and hair styling change. Keep the saree constant and let the print do the talking."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Loafers with socks styling",
+    "start_date": "2026-09-26",
+    "peak_date": "2026-10-14",
+    "end_date": "2026-11-06",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 41
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "loafers with socks outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "women loafers and socks styling",
+      "gender": "female"
+    },
+    {
+      "query": "dress loafers worn with white socks",
+      "gender": "male"
+    },
+    {
+      "query": "chunky loafers with crew socks women",
+      "gender": "female"
+    },
+    {
+      "query": "suede loafers with no-show socks men",
+      "gender": "male"
+    },
+    {
+      "query": "tassel loafers with socks outfit",
+      "gender": "male"
+    },
+    {
+      "query": "penny loafers with ankle socks women",
+      "gender": "female"
+    },
+    {
+      "query": "loafers and socks street style sneakers look",
+      "gender": "male"
+    },
+    {
+      "query": "preppy loafers with striped socks",
+      "gender": "female"
+    },
+    {
+      "query": "kids loafers with socks set",
+      "gender": "male"
+    }
+  ]
+}

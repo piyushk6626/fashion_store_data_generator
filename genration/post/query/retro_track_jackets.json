@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Retro track jackets",
+    "start_date": "2026-02-11",
+    "peak_date": "2026-03-07",
+    "end_date": "2026-04-10",
+    "peak_height": 50.0,
+    "trend_type": "Random",
+    "cycle_length": 58
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "men retro track jacket slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "women vintage retro track jacket full zip",
+      "gender": "female"
+    },
+    {
+      "query": "unisex retro athletic track jacket vintage style",
+      "gender": "male"
+    },
+    {
+      "query": "men retro sports track jacket striped ribbed cuffs",
+      "gender": "male"
+    },
+    {
+      "query": "women retro track jacket colorblock polyester",
+      "gender": "female"
+    },
+    {
+      "query": "men throwback track jacket 90s style hooded",
+      "gender": "male"
+    },
+    {
+      "query": "women 80s retro track jacket logo print",
+      "gender": "female"
+    },
+    {
+      "query": "retro track jacket men oversized streetwear",
+      "gender": "male"
+    },
+    {
+      "query": "retro track jacket women cropped sporty windbreaker",
+      "gender": "female"
+    },
+    {
+      "query": "retro track jacket vintage track top kids boys",
+      "gender": "male"
+    }
+  ]
+}

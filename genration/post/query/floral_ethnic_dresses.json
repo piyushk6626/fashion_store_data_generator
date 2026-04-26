@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Floral ethnic dresses",
+    "start_date": "2026-08-10",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-21",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "floral ethnic midi dress with embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "women's floral print ethnic wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "boho floral ethnic maxi dress with tassels",
+      "gender": "female"
+    },
+    {
+      "query": "floral ethnic cotton dress with traditional motifs",
+      "gender": "female"
+    },
+    {
+      "query": "summer floral ethnic sundress with gathered waist",
+      "gender": "female"
+    },
+    {
+      "query": "floral ethnic cocktail dress with lace trim",
+      "gender": "female"
+    },
+    {
+      "query": "men's floral ethnic kurta style dress",
+      "gender": "male"
+    },
+    {
+      "query": "floral ethnic tunic dress for men short sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "kids floral ethnic dress for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "plus size floral ethnic embroidered maxi dress",
+      "gender": "female"
+    }
+  ]
+}

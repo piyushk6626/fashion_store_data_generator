@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sherpa-lined jackets",
+    "start_date": "2026-01-08",
+    "peak_date": "2026-01-29",
+    "end_date": "2026-03-01",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sherpa lined trucker jacket",
+      "gender": "male"
+    },
+    {
+      "query": "men's sherpa lined denim jacket",
+      "gender": "male"
+    },
+    {
+      "query": "women's sherpa lined jacket with hood",
+      "gender": "female"
+    },
+    {
+      "query": "faux sherpa lined puffer jacket",
+      "gender": "female"
+    },
+    {
+      "query": "sherpa lined bomber jacket for men",
+      "gender": "male"
+    },
+    {
+      "query": "sherpa lined sherpa fleece jacket coat",
+      "gender": "female"
+    },
+    {
+      "query": "sherpa lined utility jacket for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's sherpa lined flannel jacket",
+      "gender": "male"
+    },
+    {
+      "query": "sherpa lined leather look jacket",
+      "gender": "female"
+    },
+    {
+      "query": "unisex sherpa lined jacket",
+      "gender": "male"
+    }
+  ]
+}

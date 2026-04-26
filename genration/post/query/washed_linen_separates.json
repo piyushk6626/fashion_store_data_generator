@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Washed linen separates",
+    "start_date": "2026-04-10",
+    "peak_date": "2026-05-14",
+    "end_date": "2026-06-04",
+    "peak_height": 51.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "washed linen button down shirt set",
+      "gender": "male"
+    },
+    {
+      "query": "washed linen short sleeve shirt and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "washed linen two piece set for women",
+      "gender": "female"
+    },
+    {
+      "query": "washed linen overshirt jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "washed linen camp collar shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "washed linen blazer casual men",
+      "gender": "male"
+    },
+    {
+      "query": "washed linen trousers men relaxed fit",
+      "gender": "male"
+    },
+    {
+      "query": "washed linen skirt set women matching top",
+      "gender": "female"
+    },
+    {
+      "query": "washed linen co-ord set summer outfit unisex",
+      "gender": "female"
+    },
+    {
+      "query": "washed linen matching separates in neutral tones",
+      "gender": "male"
+    }
+  ]
+}

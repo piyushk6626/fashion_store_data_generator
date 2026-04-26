@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Silk lehenga sets",
+    "start_date": "2026-10-20",
+    "peak_date": "2026-10-26",
+    "end_date": "2026-10-29",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "silk lehenga set for wedding women",
+      "gender": "female"
+    },
+    {
+      "query": "women silk embroidered lehenga choli set",
+      "gender": "female"
+    },
+    {
+      "query": "pure silk lehenga choli set with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "royal silk lehenga set in maroon gold",
+      "gender": "female"
+    },
+    {
+      "query": "pastel silk lehenga choli set for mehendi",
+      "gender": "female"
+    },
+    {
+      "query": "silk lehenga set with heavy sequin work women",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight silk blend lehenga set for festive occasion women",
+      "gender": "female"
+    },
+    {
+      "query": "silk lehenga set for bride bridal wedding party women",
+      "gender": "female"
+    },
+    {
+      "query": "silk lehenga choli set for kids (girls)",
+      "gender": "female"
+    },
+    {
+      "query": "silk lehenga set for women plus size",
+      "gender": "female"
+    }
+  ]
+}

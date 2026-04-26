@@ -1,0 +1,46 @@
+{
+  "trend": {
+    "trend": "Rustic weave kurtas",
+    "start_date": "2026-01-04",
+    "peak_date": "2026-01-10",
+    "end_date": "2026-01-11",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "direction_count": 1,
+  "cycle_length": 7,
+  "generated_post_count": 7,
+  "directions": [
+    {
+      "title": "Rustic Weave Kurta: Festive Texture Styling Week",
+      "direction_summary": "Build a mini-styling series that spotlights rustic weave texture in kurtas and shows how to style them for festive looks across the peak window (Jan 4–11). Every post focuses on visible texture, warm earthy tones, and easy pairing ideas.",
+      "example_post_concept": "A 7-day feed where each day’s post zooms into the kurta weave (close-ups) and then shows the full festive outfit—dupattas, oxidized jewelry, and grounded footwear—using quick reels and outfit breakdown carousels.",
+      "trend_logic": "Rustic weave kurtas are a festive micro-trend because texture feels premium on camera, pairs naturally with earthy seasonal colors, and encourages content that’s visually “satisfying” (weave close-ups + before/after styling). A 7-day run matches a typical peak cycle where audiences increasingly search for “festive outfit ideas” and respond to repeated format-friendly content (reels, carousels, breakdowns).",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with a tight close-up of the rustic weave (slow pan + fabric sound), then cut to the full festive look with the same kurta styled with a contrasting dupatta and oxidized jhumkas."
+        },
+        {
+          "post_idea": "Carousel (Outfit Breakdown): Slide-by-slide styling formula—rustic weave kurta + fitted churidar + embroidered mojris + belt placement tip—ending with a “no-fail festive color combo” card."
+        },
+        {
+          "post_idea": "GRWM Reel: Style one kurta three ways in the same video—Day 1 with gold-toned accessories, Day 2 with silver-toned oxidized jewelry, Day 3 with a darker dupatta—using quick transitions between looks."
+        },
+        {
+          "post_idea": "Transition Reel: Wear the kurta as-is, then add layers (light gilet or a short textured jacket) and show the weave texture popping under warm festive lighting."
+        },
+        {
+          "post_idea": "Styling video: Show how to balance volume—tuck the lower portion slightly for a clean silhouette, then reveal the final outfit with a crisp folded dupatta and statement bangles."
+        },
+        {
+          "post_idea": "Reel: “Festive seating test” video—show the kurta drape while sitting and standing, then finish with a low-effort hairstyle + accessory placement that keeps the look photogenic."
+        },
+        {
+          "post_idea": "Carousel (Close-Up to Full Look): First 3 slides are only texture details (stitching, weave pattern, hem), next slides reveal complete festive styling with pants/leggings choice and footwear pairing."
+        }
+      ]
+    }
+  ]
+}

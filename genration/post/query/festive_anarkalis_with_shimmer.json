@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Festive anarkalis with shimmer",
+    "start_date": "2026-10-12",
+    "peak_date": "2026-10-22",
+    "end_date": "2026-10-25",
+    "peak_height": 96.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "festive shimmer anarkali kurta set",
+      "gender": "female"
+    },
+    {
+      "query": "women's party wear anarkali with sequin shimmer",
+      "gender": "female"
+    },
+    {
+      "query": "gold shimmer festive anarkali suit for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "sequin embroidered anarkali dress for navratri festive",
+      "gender": "female"
+    },
+    {
+      "query": "pastel shimmer anarkali with mirror work festive outfit",
+      "gender": "female"
+    },
+    {
+      "query": "breezy festive anarkali with subtle shimmer and lace",
+      "gender": "female"
+    },
+    {
+      "query": "men's festive shimmer kurta style anarkali (long kurta)",
+      "gender": "male"
+    },
+    {
+      "query": "men's party wear long kurta with shimmer sequins",
+      "gender": "male"
+    },
+    {
+      "query": "kids festive anarkali with shimmer sequins dress",
+      "gender": "female"
+    },
+    {
+      "query": "plus size festive anarkali suit with shimmer detailing",
+      "gender": "female"
+    }
+  ]
+}

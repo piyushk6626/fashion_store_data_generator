@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Comfortable anti-cling fabrics",
+    "start_date": "2026-02-15",
+    "peak_date": "2026-02-23",
+    "end_date": "2026-02-26",
+    "peak_height": 71.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "anti cling fabric t-shirts for women",
+      "gender": "female"
+    },
+    {
+      "query": "comfortable non cling polyester blend tops for men",
+      "gender": "male"
+    },
+    {
+      "query": "breathable anti-cling workout leggings women",
+      "gender": "female"
+    },
+    {
+      "query": "anti cling lounge pants soft stretch women",
+      "gender": "female"
+    },
+    {
+      "query": "anti static anti cling dress fabric for summer women",
+      "gender": "female"
+    },
+    {
+      "query": "anti cling oversized t-shirt men breathable soft",
+      "gender": "male"
+    },
+    {
+      "query": "anti cling fitted tank tops seamless women",
+      "gender": "female"
+    },
+    {
+      "query": "comfortable anti cling hoodie fabric men",
+      "gender": "male"
+    },
+    {
+      "query": "anti cling satin slip dress alternative women",
+      "gender": "female"
+    },
+    {
+      "query": "anti cling fabric summer button up shirts men",
+      "gender": "male"
+    }
+  ]
+}

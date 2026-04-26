@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "trend": "Minimal festive casualwear",
+    "start_date": "2026-02-20",
+    "peak_date": "2026-02-27",
+    "end_date": "2026-03-01",
+    "peak_height": 71.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "direction_count": 1,
+  "cycle_length": 9,
+  "generated_post_count": 9,
+  "directions": [
+    {
+      "title": "Minimal festive casualwear (clean + cozy)",
+      "direction_summary": "A streamlined capsule for the festive window—think neutral bases, one subtle celebration detail, and everyday silhouettes you can rewear. Posts focus on styling swaps, close-up fabric cues, and quick outfit math for Feb 20–Mar 1.",
+      "example_post_concept": "A transition reel that starts with a plain hoodie + jeans, then overlays one ‘minimal festive’ swap (metallic mini-bag, jeweled buttons, or a soft knit with a hint of sparkle) to make it feel event-ready without looking overdone.",
+      "trend_logic": "The trend peaks right before the end-of-Feb festive stretch, where people want outfits that feel celebratory but still casual and wearable. ‘Minimal festive’ is highly repeatable: one controlled festive element + classic casual staples, which matches how audiences shop and save outfits during peak dates.",
+      "post_count": 9,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: GRWM in a cream knit + straight-leg jeans, then add one small festive upgrade (sparkle headband or micro-charm necklace) and style a mini bag in the last 3 seconds for the ‘minimal party’ finish."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown: 3 ways to wear the same base set (tee + knit cardigan) with different subtle festive accents—gold-toned hoops, a satin scarf tied at the neck, and a clean red lip to code ‘celebration.’"
+        },
+        {
+          "post_idea": "Transition reel: show a plain monochrome look, then swap only the outer layer—switch from basic hoodie to a structured bomber with understated shimmer piping for a festive-but-casual effect."
+        },
+        {
+          "post_idea": "Styling video: build a ‘one-tone holiday’ look using black + charcoal layers, then add a single statement sock/boot detail (gloss finish or tiny pattern) to keep it minimal but festive."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: casual sweater + midi/maxi skirt combo, highlighting fabric texture close-ups (rib knit, brushed fleece) and the ‘festive’ element (a satin belt or delicate metallic threading) in the captions."
+        },
+        {
+          "post_idea": "Carousel: ‘Save this color rule’ for Minimal Festive Casualwear—show 5 neutral palettes (cream/stone, mocha, black/graphite) with one accent color each (soft red, gold, deep green) using real outfit photos."
+        },
+        {
+          "post_idea": "GRWM: casual set (track pants or joggers + fitted top) styled for evening—add a minimalist coat and a small statement bag, then finish with nails or earrings that read festive in low light."
+        },
+        {
+          "post_idea": "Transition reel: sneakers to boots swap—keep the same outfit silhouette but change only footwear and accessories to go from day errands to a late celebration vibe in under 10 seconds."
+        },
+        {
+          "post_idea": "Styling video: ‘No-fuss festive layering’—demonstrate 3 quick layer formulas (hoodie + cardigan, tee + light vest, turtleneck + bomber) and reveal one subtle festive piece each round (sparkle zipper, satin detail, or micro sequin trim)."
+        }
+      ]
+    }
+  ]
+}

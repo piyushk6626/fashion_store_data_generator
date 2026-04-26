@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gold-jhumka styling focus",
+    "start_date": "2026-10-07",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-10-18",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gold jhumka earrings styling for festive outfits",
+      "gender": "female"
+    },
+    {
+      "query": "how to style gold jhumka with saree for wedding look",
+      "gender": "female"
+    },
+    {
+      "query": "gold jhumka earrings for lehenga matching set",
+      "gender": "female"
+    },
+    {
+      "query": "traditional gold jhumkas for Indian wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "mini gold jhumka earrings everyday wear",
+      "gender": "female"
+    },
+    {
+      "query": "long gold jhumka chandelier earrings for party",
+      "gender": "female"
+    },
+    {
+      "query": "gold jhumka earrings with kurta co-ord look",
+      "gender": "male"
+    },
+    {
+      "query": "men's gold jhumka style earrings for festive occasion",
+      "gender": "male"
+    },
+    {
+      "query": "gold jhumka earrings for bridal look with heavy makeup",
+      "gender": "female"
+    },
+    {
+      "query": "gold jhumka earrings for kids festive celebrations",
+      "gender": "female"
+    }
+  ]
+}

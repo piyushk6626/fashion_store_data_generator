@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Sleeveless festive blouses",
+    "start_date": "2026-10-05",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-10-17",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Seamless Holiday Styling (Day→Night)",
+      "direction_summary": "Create fast, wearable festive looks using sleeveless blouses as the hero. Show quick swaps for brunch, office-to-party, and dinner with clear styling choices.",
+      "example_post_concept": "A 3-slide carousel: “10–16 Oct Festive Sleeveless Blouse Looks” with labeled tops, bottoms, and accessories for each time-of-day.",
+      "trend_logic": "Sleeveless festive blouses peak during mid-October holiday season planning—audiences want “what to wear” fast. Day→night styling is a repeatable reel/carousel format that matches the trend’s practical, festive energy (and the 10/5–10/17 window).",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel: style the same sleeveless festive blouse with tailored trousers + loafers for daytime, then switch to a satin midi skirt + heels for night (match the neckline/underlayer in each cut)."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown with 3 “brunch-ready” combos: blouse + denim skirt, blouse + wide-leg pants, blouse + satin shorts—each slide shows the exact accessories (sparkly studs/mini bag)."
+        },
+        {
+          "post_idea": "GRWM reel: “office party in 7 minutes” using a sleeveless blouse as the base—add a statement belt, layered necklace, and a cropped blazer only if it gets cold."
+        },
+        {
+          "post_idea": "Styling video: demonstrate how to layer a sleeveless festive blouse for different vibes—add a fitted camisole under one, wear it buttoned-up with a lace bralette under the other for extra holiday mood."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: show 2 ways to wear the blouse for dinner—one tucked into a midi skirt with a sleek bun, one left out with a structured belt for an effortless festive silhouette."
+        },
+        {
+          "post_idea": "Carousel: “Festive but comfy”—pair sleeveless festive blouses with knit pants and ballet flats, then swap to an embellished clutch + strappy heels for the same look photo set."
+        }
+      ]
+    },
+    {
+      "title": "Texture & Detail Spotlight (Make It Sparkle)",
+      "direction_summary": "Zoom in on the blouse’s festive details—sequins, embroidery, satin sheen, and statement necklines—then build looks around those textures with minimal styling.",
+      "example_post_concept": "A close-up reel with captions calling out fabric + neckline features, ending with the full outfit reveal and a quick “shop the look” style overlay.",
+      "trend_logic": "Festive sleeveless blouses trend when shoppers look for standout details that feel holiday-ready. A texture-first content approach performs well because it’s visual, tactile, and highly shareable during peak mid-October.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Close-up reel: slow-motion fabric + embroidery/shine shots of a sleeveless festive blouse, then cut to the full outfit with one accessory change (gold hoops vs. pearl studs)."
+        },
+        {
+          "post_idea": "Carousel: “Neckline Match Quiz” — pick your neckline (square, V, ruffle, mock neck) and show which bottoms + bra/undergarment look best under each blouse style."
+        },
+        {
+          "post_idea": "Transition reel: from “plain basics” to “festive blouse moment”—start with a neutral tank outfit, then swap in the sleeveless blouse and keep everything else the same for maximum impact."
+        },
+        {
+          "post_idea": "Styling video: show how to make a satin or sequin sleeveless blouse look expensive—use a sleek camisole base, smooth the waistline with a belt, and finish with one hero bag."
+        },
+        {
+          "post_idea": "Outfit breakdown: pair a statement sleeveless festive blouse with 3 bottom textures (leather skirt, velvet pants, denim midi) and show how each changes the holiday vibe in under 10 seconds per look."
+        },
+        {
+          "post_idea": "GRWM reel: “no-effort party glow” — style the blouse with minimal jewelry + hair flip, then add one dramatic detail (sparkly belt or oversized earrings) right before the final mirror reveal."
+        }
+      ]
+    }
+  ]
+}

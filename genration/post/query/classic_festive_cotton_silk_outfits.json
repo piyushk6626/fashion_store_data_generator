@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Classic festive cotton-silk outfits",
+    "start_date": "2026-10-13",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-10-22",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "classic festive cotton silk kurta set for women",
+      "gender": "female"
+    },
+    {
+      "query": "men festive cotton silk kurta pajama set classic",
+      "gender": "male"
+    },
+    {
+      "query": "cotton silk traditional festive outfit with embroidery women",
+      "gender": "female"
+    },
+    {
+      "query": "cotton silk festive co-ord set kurta top and pants for men",
+      "gender": "male"
+    },
+    {
+      "query": "classic cotton silk saree for festive occasions women",
+      "gender": "female"
+    },
+    {
+      "query": "men cotton silk ethnic shirt with matching trousers festive",
+      "gender": "male"
+    },
+    {
+      "query": "festive cotton silk anarkali dress women classic elegant",
+      "gender": "female"
+    },
+    {
+      "query": "men festive cotton silk sherwani style jacket and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "classic cotton silk handloom look festive outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "unstitched cotton silk festive suit fabric for women",
+      "gender": "female"
+    }
+  ]
+}

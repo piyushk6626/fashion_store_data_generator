@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sheer overlay tops",
+    "start_date": "2026-07-04",
+    "peak_date": "2026-07-26",
+    "end_date": "2026-08-15",
+    "peak_height": 68.0,
+    "trend_type": "Random",
+    "cycle_length": 42
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sheer overlay blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's sheer layered top mesh overlay cami",
+      "gender": "female"
+    },
+    {
+      "query": "men's sheer overlay shirt long sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "sheer organza overlay top with lining women",
+      "gender": "female"
+    },
+    {
+      "query": "see-through chiffon overlay t-shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "sheer mesh wrap overlay top festival women",
+      "gender": "female"
+    },
+    {
+      "query": "sheer cardigan overlay top outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "sheer bodysuit overlay top with bra lining",
+      "gender": "female"
+    },
+    {
+      "query": "sheer overlay button-up shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "unisex sheer overlay top basic streetwear",
+      "gender": "male"
+    }
+  ]
+}

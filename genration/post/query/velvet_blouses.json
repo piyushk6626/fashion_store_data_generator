@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Velvet blouses",
+    "start_date": "2026-10-26",
+    "peak_date": "2026-11-04",
+    "end_date": "2026-11-05",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "velvet blouse top",
+      "gender": "female"
+    },
+    {
+      "query": "women's velvet long sleeve blouse",
+      "gender": "female"
+    },
+    {
+      "query": "black velvet button-up blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy velvet blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "crushed velvet blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "velvet wrap blouse top",
+      "gender": "female"
+    },
+    {
+      "query": "velvet camisole blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "velvet off shoulder blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "men's velvet shirt blouse button down",
+      "gender": "male"
+    },
+    {
+      "query": "unisex velvet blouse top",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sequined daywear pieces",
+    "start_date": "2026-10-06",
+    "peak_date": "2026-11-14",
+    "end_date": "2026-12-21",
+    "peak_height": 71.0,
+    "trend_type": "Random",
+    "cycle_length": 76
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sequined day dress for daytime events",
+      "gender": "female"
+    },
+    {
+      "query": "sequined midi skirt day to night",
+      "gender": "female"
+    },
+    {
+      "query": "sequined blouse for daytime wear",
+      "gender": "female"
+    },
+    {
+      "query": "sequined shirt women for casual daywear",
+      "gender": "female"
+    },
+    {
+      "query": "sequined co-ord set for daywear matching top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "sequined cardigan for everyday daytime outfits",
+      "gender": "female"
+    },
+    {
+      "query": "sequined romper for daytime parties",
+      "gender": "female"
+    },
+    {
+      "query": "men's sequined casual shirt daywear",
+      "gender": "male"
+    },
+    {
+      "query": "men's sequined jacket for daytime events",
+      "gender": "male"
+    },
+    {
+      "query": "unisex sequined shorts for daytime festivals",
+      "gender": "male"
+    }
+  ]
+}

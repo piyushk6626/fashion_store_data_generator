@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Floral embroidered festive outfits",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-08",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "floral embroidered festive dress women",
+      "gender": "female"
+    },
+    {
+      "query": "women floral embroidery evening gown for festive occasions",
+      "gender": "female"
+    },
+    {
+      "query": "men floral embroidered kurta for festive wear",
+      "gender": "male"
+    },
+    {
+      "query": "men floral embroidered sherwani for wedding festive season",
+      "gender": "male"
+    },
+    {
+      "query": "floral embroidered co-ord set festive party wear women",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered anarkali dress for festive season",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered tunic top festive outfit women",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered jacket festive outfit men",
+      "gender": "male"
+    },
+    {
+      "query": "floral embroidered maxi dress holiday party women",
+      "gender": "female"
+    },
+    {
+      "query": "kids floral embroidered festive outfit dress set",
+      "gender": "female"
+    }
+  ]
+}

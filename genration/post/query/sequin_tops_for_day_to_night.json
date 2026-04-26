@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Sequin tops for day-to-night",
+    "start_date": "2026-11-08",
+    "peak_date": "2026-11-14",
+    "end_date": "2026-11-17",
+    "peak_height": 82.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "sequin top for day to night women",
+      "gender": "female"
+    },
+    {
+      "query": "women's sequin blouse that can be dressed up or down",
+      "gender": "female"
+    },
+    {
+      "query": "sequin camisole for day to evening outfit",
+      "gender": "female"
+    },
+    {
+      "query": "men's sequin shirt for night out that works for day",
+      "gender": "male"
+    },
+    {
+      "query": "sparkly sequin bodysuit for day to night",
+      "gender": "female"
+    },
+    {
+      "query": "short sleeve sequin top women casual to party",
+      "gender": "female"
+    },
+    {
+      "query": "black sequin crop top women for day to night",
+      "gender": "female"
+    },
+    {
+      "query": "gold sequin wrap top women evening to dinner party",
+      "gender": "female"
+    },
+    {
+      "query": "rose gold sequin top for women office to cocktails",
+      "gender": "female"
+    },
+    {
+      "query": "sequined t-shirt women dress up for night out",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Red-white sarees with modern blouse cuts",
+    "start_date": "2026-10-07",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-10-17",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Modern Blouse Remix (Red-White Base)",
+      "direction_summary": "Focus on how red-white sarees look fresh with modern blouse cuts—square necks, corset bodices, statement sleeves, and asymmetric ties. Posts show quick swaps that instantly modernize the festive saree.",
+      "example_post_concept": "A 15s transition reel: same red-white saree, 3 different modern blouse cuts (square neck → corset → off-shoulder). End with a close-up of the blouse detailing and a final full look shot.",
+      "trend_logic": "Festive sarees trend in waves, but the spike typically comes from the “how it looks now” factor—modern blouse silhouettes make an old classic feel current, driving saves and shares during peak season (Oct 7–17).",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 Modern Blouse Cuts with One Red-White Saree” using a fast split-screen transition—show neckline, sleeve shape, and how it changes the vibe in each look."
+        },
+        {
+          "post_idea": "Outfit breakdown carousel: close-ups of a corset-style red-white blouse with fitted waist and puff sleeves; include a simple “pairing rule” for bangles + lip color to match the festive red."
+        },
+        {
+          "post_idea": "GRWM video: start with the saree drape pinning, then reveal the blouse—square neck with clean lining; finish with a walk-around and twirl to highlight the neckline balance."
+        },
+        {
+          "post_idea": "Transition reel: from minimal earrings to statement jhumkas while keeping the same red-white saree, showing how an off-shoulder/halter blouse cut changes the face-framing instantly."
+        },
+        {
+          "post_idea": "Styling video: “Sleeve Drama Edition” where you style the same saree with a modern sleeve (balloon or cape sleeve) and show the final look against a festive background (same drape, different sleeve impact)."
+        }
+      ]
+    },
+    {
+      "title": "Festive Draping + Pattern Play (Red Meets White)",
+      "direction_summary": "Highlight drape techniques and styling tricks that make red-white sarees look high-impact for Navratri/Dussehra vibes—different pleat directions, border focus, and matching accessories in a modern palette.",
+      "example_post_concept": "Carousel: “4 Drape Angles in Red-White Sarees” showing front, side pleats, back view, and border close-up—each slide includes one small styling tweak (belt, hair, earrings).",
+      "trend_logic": "During festive peaks, audiences look for visual proof of “wow” styling—drape angles, border focus, and accessory pairing create distinctive, shareable looks that outperform generic saree tips.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Carousel: “Border First” styling where each slide zooms on the red-white border placement; include a quick note on where to start pleats so the border looks crisp in photos."
+        },
+        {
+          "post_idea": "Styling video: show a modern belt/tuck moment over a red-white saree (clean waistband look), then capture a short dance clip to prove how it photographs and moves."
+        },
+        {
+          "post_idea": "Transition reel: change only the pleat direction (front pleats → side pleats) while keeping the same red-white saree; end with a full look that emphasizes how the silhouette shifts."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: “What Earrings Work with a Modern Blouse” featuring one red-white saree + one modern blouse cut; show 2 earring options and which one makes the blouse neckline pop."
+        },
+        {
+          "post_idea": "GRWM: final 10-second close-up montage (saree pallu fall, red-white border alignment, blouse sleeves fit, hair accessory) to create a checklist-style festive-ready look."
+        }
+      ]
+    }
+  ]
+}

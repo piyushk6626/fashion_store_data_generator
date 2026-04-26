@@ -1,0 +1,49 @@
+{
+  "trend": {
+    "trend": "Festive fusion sets",
+    "start_date": "2026-11-05",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-11-13",
+    "peak_height": 93.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "direction_count": 1,
+  "cycle_length": 8,
+  "generated_post_count": 8,
+  "directions": [
+    {
+      "title": "Mix-and-Match Holiday Fusion Sets",
+      "direction_summary": "Show how to build festive fusion looks using coordinated set pieces (matching tops/bottoms) but remixing textures, colors, and accessories for a “holiday but make it new” vibe.",
+      "example_post_concept": "A quick montage of the same set styled 3 ways: glossy + cozy, party + street, and elegant + playful—ending on a split-screen “set vs remix” comparison.",
+      "trend_logic": "Festive fusion sets track well during early-to-peak holiday weeks because viewers want fast, repeatable outfits for parties, dinners, and events. Set-based styling also performs because it feels practical (one purchase, multiple looks) while the “fusion” remix hook drives saves and shares.",
+      "post_count": 8,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Start with one matching set and do a 3-step fusion switch—swap jewelry, change shoe type (boots to heels), and add a festive outer layer—each within a 1-second cut."
+        },
+        {
+          "post_idea": "Carousel: “Festive fusion set = 5 holiday textures” featuring the same outfit base photographed in velvet, satin, knit, metallic, and faux-leather styling combos with captions per texture."
+        },
+        {
+          "post_idea": "GRWM: Cozy-to-party transition reel where you begin in the set with a cardigan + sneakers, then glam it up with statement earrings + strappy heels + hair accessory by the final frame."
+        },
+        {
+          "post_idea": "Outfit breakdown: Post a clear on-body shot of the set with callouts (e.g., “holiday color + everyday silhouette,” “statement sleeve,” “festive hem detail”) using quick text overlays."
+        },
+        {
+          "post_idea": "Styling video: 2 ways to wear the set as a “festive fusion” — fast tuck vs half-tuck + belt variation—showing how the same look changes the vibe for dinner or drinks."
+        },
+        {
+          "post_idea": "Transition reel: Film the same set on a doorway background while you quickly swap from day-light makeup to bold holiday glam (liner + glow) to signal the holiday shift."
+        },
+        {
+          "post_idea": "Carousel: “Set styling rules (that don’t feel boring)” with 6 micro-rules like color pop accessory, one metallic element, and mixing playful + polished—each rule shown on the model wearing the set."
+        },
+        {
+          "post_idea": "Reel: Ask viewers to vote by showing two accessory lanes (festive scarf vs sparkly bag; pearl studs vs crystal hair clip) and end with the winner styled on the set for the peak holiday look."
+        }
+      ]
+    }
+  ]
+}

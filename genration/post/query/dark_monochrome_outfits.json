@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Dark monochrome outfits",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-26",
+    "end_date": "2026-02-21",
+    "peak_height": 76.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "dark monochrome outfit set black all over look men",
+      "gender": "male"
+    },
+    {
+      "query": "black monochrome streetwear outfit men (top + pants)",
+      "gender": "male"
+    },
+    {
+      "query": "all-black minimal outfit for women black monochrome set",
+      "gender": "female"
+    },
+    {
+      "query": "dark monochrome office outfit black blazer trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "men black monochrome workwear outfit jacket pants",
+      "gender": "male"
+    },
+    {
+      "query": "women dark neutral monochrome sweater dress black on black",
+      "gender": "female"
+    },
+    {
+      "query": "men monochrome black cargo pants outfit top layers",
+      "gender": "male"
+    },
+    {
+      "query": "unisex dark monochrome athleisure outfit black tracksuit",
+      "gender": "male"
+    },
+    {
+      "query": "men monochrome black denim outfit (jeans jacket shirt)",
+      "gender": "male"
+    },
+    {
+      "query": "women dark monochrome leather outfit black on black moto look",
+      "gender": "female"
+    }
+  ]
+}

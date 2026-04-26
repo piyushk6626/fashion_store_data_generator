@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Light-wash denim sets",
+    "start_date": "2026-02-24",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-04-07",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 42
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "light wash denim two piece set women",
+      "gender": "female"
+    },
+    {
+      "query": "light-wash denim jacket and jeans set women",
+      "gender": "female"
+    },
+    {
+      "query": "light wash denim matching set womens shirt and shorts",
+      "gender": "female"
+    },
+    {
+      "query": "light wash denim overalls set women",
+      "gender": "female"
+    },
+    {
+      "query": "light wash denim co ord set men",
+      "gender": "male"
+    },
+    {
+      "query": "light wash denim trucker jacket and pants set men",
+      "gender": "male"
+    },
+    {
+      "query": "light wash denim shirt and jeans set mens",
+      "gender": "male"
+    },
+    {
+      "query": "light wash denim matching set kids",
+      "gender": "female"
+    },
+    {
+      "query": "light wash denim set unisex two piece",
+      "gender": "male"
+    },
+    {
+      "query": "light wash denim set casual summer outfits",
+      "gender": "female"
+    }
+  ]
+}

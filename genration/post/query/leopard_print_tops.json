@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Leopard print tops",
+    "start_date": "2026-09-22",
+    "peak_date": "2026-10-26",
+    "end_date": "2026-11-24",
+    "peak_height": 57.0,
+    "trend_type": "Random",
+    "cycle_length": 63
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "leopard print blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print shirt for women long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print t shirt women casual",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print camisole top women",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print wrap top women",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print bodysuit women",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print sweater women",
+      "gender": "female"
+    },
+    {
+      "query": "leopard print top men short sleeve",
+      "gender": "male"
+    },
+    {
+      "query": "men's leopard print button down shirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex leopard print top hoodie tee",
+      "gender": "male"
+    }
+  ]
+}

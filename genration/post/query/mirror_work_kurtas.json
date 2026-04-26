@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Mirror-work kurtas",
+    "start_date": "2026-11-01",
+    "peak_date": "2026-11-07",
+    "end_date": "2026-11-09",
+    "peak_height": 96.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "mirror work kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "men's mirror work short kurti",
+      "gender": "male"
+    },
+    {
+      "query": "mirror embroidery kurta pajama set for men",
+      "gender": "male"
+    },
+    {
+      "query": "ethnic mirror work kurta for festive wear men",
+      "gender": "male"
+    },
+    {
+      "query": "mirror work long kurta with straight fit for men",
+      "gender": "male"
+    },
+    {
+      "query": "mirror work kurti for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's mirror work anarkali kurti",
+      "gender": "female"
+    },
+    {
+      "query": "mirror embroidery kurta set with dupatta for women",
+      "gender": "female"
+    },
+    {
+      "query": "women mirror work straight kurti for wedding and party",
+      "gender": "female"
+    },
+    {
+      "query": "unisex mirror work ethnic kurta",
+      "gender": "female"
+    }
+  ]
+}

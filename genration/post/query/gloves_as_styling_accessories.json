@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gloves as styling accessories",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-30",
+    "end_date": "2026-02-19",
+    "peak_height": 65.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "statement gloves styling accessory for outfits",
+      "gender": "female"
+    },
+    {
+      "query": "leather gloves to elevate everyday outfit",
+      "gender": "female"
+    },
+    {
+      "query": "cashmere gloves accessory for fall winter styling",
+      "gender": "male"
+    },
+    {
+      "query": "knit gloves fashion accessory for men and women",
+      "gender": "female"
+    },
+    {
+      "query": "fashion gloves wrist accessories with casual outfits",
+      "gender": "male"
+    },
+    {
+      "query": "opera length gloves for formal events styling",
+      "gender": "female"
+    },
+    {
+      "query": "tactical touchscreen gloves fashion accessory for cold weather",
+      "gender": "male"
+    },
+    {
+      "query": "long satin gloves for party and wedding guest outfits",
+      "gender": "female"
+    },
+    {
+      "query": "bow detail gloves fashion accessory for dresses",
+      "gender": "female"
+    },
+    {
+      "query": "faux fur gloves statement accessory for winter looks",
+      "gender": "male"
+    }
+  ]
+}

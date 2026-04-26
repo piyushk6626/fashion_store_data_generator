@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lace-trim camisoles",
+    "start_date": "2026-01-21",
+    "peak_date": "2026-02-06",
+    "end_date": "2026-02-25",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 35
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lace trim camisole top",
+      "gender": "female"
+    },
+    {
+      "query": "black lace trimmed camisole with adjustable straps",
+      "gender": "female"
+    },
+    {
+      "query": "white lace edge camisole tank top for women",
+      "gender": "female"
+    },
+    {
+      "query": "satin lace camisole with lace trim bralette style",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered lace trim camisole with scalloped edges",
+      "gender": "female"
+    },
+    {
+      "query": "lace-trim slip camisole top for layering",
+      "gender": "female"
+    },
+    {
+      "query": "lace camisole tank top mini dress layering piece",
+      "gender": "female"
+    },
+    {
+      "query": "lace trim camisole for girls teen summer",
+      "gender": "female"
+    },
+    {
+      "query": "lace trim camisole top men sleeveless layering",
+      "gender": "male"
+    },
+    {
+      "query": "lace-trim tank camisole top unisex vintage style",
+      "gender": "male"
+    }
+  ]
+}

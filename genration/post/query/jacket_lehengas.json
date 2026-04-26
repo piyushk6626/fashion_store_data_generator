@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Jacket lehengas",
+    "start_date": "2026-10-29",
+    "peak_date": "2026-11-08",
+    "end_date": "2026-11-10",
+    "peak_height": 94.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "jacket lehenga set for wedding women",
+      "gender": "female"
+    },
+    {
+      "query": "cropped jacket lehenga choli for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered jacket lehenga for reception and engagement",
+      "gender": "female"
+    },
+    {
+      "query": "sequin work jacket lehenga for party night",
+      "gender": "female"
+    },
+    {
+      "query": "silk jacket lehenga with matching dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "pastel color jacket lehenga for bridal shower",
+      "gender": "female"
+    },
+    {
+      "query": "black jacket lehenga with blouse for wedding guest",
+      "gender": "female"
+    },
+    {
+      "query": "kids jacket lehenga set for girls wedding",
+      "gender": "female"
+    },
+    {
+      "query": "men's style jacket lehenga for groom wedding outfit",
+      "gender": "male"
+    },
+    {
+      "query": "customizable jacket lehenga set with tailored jacket",
+      "gender": "female"
+    }
+  ]
+}

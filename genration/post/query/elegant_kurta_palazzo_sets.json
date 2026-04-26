@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Elegant kurta-palazzo sets",
+    "start_date": "2026-10-05",
+    "peak_date": "2026-10-16",
+    "end_date": "2026-10-18",
+    "peak_height": 91.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "elegant kurta palazzo set for women",
+      "gender": "female"
+    },
+    {
+      "query": "women printed kurta and palazzo set ethnic co-ord",
+      "gender": "female"
+    },
+    {
+      "query": "men kurta palazzo set traditional festive wear",
+      "gender": "male"
+    },
+    {
+      "query": "stylish embroidered kurta palazzo set for women",
+      "gender": "female"
+    },
+    {
+      "query": "solid color kurta palazzo set matching set women",
+      "gender": "female"
+    },
+    {
+      "query": "chikankari kurta palazzo set women",
+      "gender": "female"
+    },
+    {
+      "query": "long kurta with palazzo pants set for men",
+      "gender": "male"
+    },
+    {
+      "query": "festive occasion kurta palazzo set women with dupatta",
+      "gender": "female"
+    },
+    {
+      "query": "pastel kurta palazzo set women co ord set",
+      "gender": "female"
+    },
+    {
+      "query": "summer lightweight kurta palazzo set breathable fabric",
+      "gender": "female"
+    }
+  ]
+}

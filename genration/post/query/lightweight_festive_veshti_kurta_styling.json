@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight festive veshti-kurta styling",
+    "start_date": "2025-12-26",
+    "peak_date": "2026-01-07",
+    "end_date": "2026-01-08",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight festive veshti kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "airy cotton kurta veshti combo for summer wedding",
+      "gender": "male"
+    },
+    {
+      "query": "men’s lightweight traditional kurta with veshti styling",
+      "gender": "male"
+    },
+    {
+      "query": "festive short kurta with veshti dhoti look for men",
+      "gender": "male"
+    },
+    {
+      "query": "men chambray linen veshti kurta for festive occasions",
+      "gender": "male"
+    },
+    {
+      "query": "women festive kurta with dhoti-style veshti wrap set",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight ethnic festival kurti dhoti set for women",
+      "gender": "female"
+    },
+    {
+      "query": "women cotton anarkali kurti with dhoti/veshti drape styling",
+      "gender": "female"
+    },
+    {
+      "query": "kids lightweight festive kurta dhoti (veshti) set",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight festive indo-ethnic kurta veshti outfit for men in white and gold",
+      "gender": "male"
+    }
+  ]
+}

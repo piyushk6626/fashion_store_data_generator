@@ -1,0 +1,49 @@
+{
+  "trend": {
+    "trend": "Soft pastel salwar sets",
+    "start_date": "2026-08-16",
+    "peak_date": "2026-08-21",
+    "end_date": "2026-08-24",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "direction_count": 1,
+  "cycle_length": 8,
+  "generated_post_count": 8,
+  "directions": [
+    {
+      "title": "Pastel Set Styling Week (Soft Salwar Editions)",
+      "direction_summary": "A tight run of posts focused on soft pastel salwar sets for a festive-but-light look—color matching, dupatta styling, and easy day-to-night swaps timed to the trend peak. Each idea shows a distinct styling angle so the feed feels fresh across the 16–24 window.",
+      "example_post_concept": "A styling carousel that shows 4 pastel salwar sets (mint, powder blue, blush pink, lilac) with quick dupatta tie options and “Which one for your function?” captions, paired with a short caption CTA.",
+      "trend_logic": "Soft pastels read festive, elegant, and photo-friendly—perfect for August celebrations. Salwar sets are inherently matchable (kameez + bottoms + dupatta), so creators can rapidly produce visual variations (tie styles, layering, footwear swaps) that mimic how this trend typically peaks around social-event season.",
+      "post_count": 8,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 pastel salwar set color combos for functions” using mint + silver, blush + champagne, and lilac + gold—show close-ups of dupatta borders and complete the look in under 12 seconds."
+        },
+        {
+          "post_idea": "Carousel: Outfit breakdown of one set styled four ways—different dupatta folds (front drape, side drape, tucked belt-style, scarf-over-shoulder) with a quick “save for your event” prompt on each slide."
+        },
+        {
+          "post_idea": "GRWM: Start with a powder-blue salwar set, add minimal jewelry + soft glam makeup, then swap footwear from juttis to block heels on-screen for a day-to-evening transition."
+        },
+        {
+          "post_idea": "Transition reel: “Festive lunch → Mehndi night” featuring the same blush-pink salwar set; change only the dupatta style and add a slightly heavier earring/maang-tikka to mark the shift."
+        },
+        {
+          "post_idea": "Styling video: Show how to accessorize soft pastels without overpowering—3 earring/necklace pairings with matching pastel stone tones, ending with a full outfit mirror shot."
+        },
+        {
+          "post_idea": "Carousel: “How to pick your pastel” using skin-tone mapping (warm/neutral/cool) and 2 recommended pastel directions per tone, then show the matching salwar set on-body in natural light."
+        },
+        {
+          "post_idea": "Reel: “Dupatta hacks” for pastel salwar sets—quick cuts of tying a lightweight dupatta so it looks structured, plus a final shot with a neat waist drape for photos."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: Lilac set + styling grid—show fabric texture close-ups, then overlay simple text labels for kameez silhouette, bottom fit, dupatta length, and best footwear choice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Elegant kurta-pajama with subtle embroidery",
+    "start_date": "2026-03-04",
+    "peak_date": "2026-03-15",
+    "end_date": "2026-03-17",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "elegant kurta pajama set with subtle embroidery for men",
+      "gender": "male"
+    },
+    {
+      "query": "men’s subtle embroidered kurta pajama ethnic set",
+      "gender": "male"
+    },
+    {
+      "query": "women’s elegant kurta pajama with delicate embroidery set",
+      "gender": "female"
+    },
+    {
+      "query": "delicate threadwork embroidery kurta pajama for festive wear",
+      "gender": "male"
+    },
+    {
+      "query": "slim fit embroidered kurta pajama set for Eid parties",
+      "gender": "male"
+    },
+    {
+      "query": "long kurta pajama with subtle zari embroidery for wedding guest",
+      "gender": "male"
+    },
+    {
+      "query": "cream/ivory kurta pajama with subtle embroidery and minimal work",
+      "gender": "male"
+    },
+    {
+      "query": "women’s Anarkali style kurta pajama with subtle embroidery set",
+      "gender": "female"
+    },
+    {
+      "query": "kids kurta pajama with subtle embroidery for festive occasion",
+      "gender": "male"
+    },
+    {
+      "query": "unisex subtle embroidered kurta pajama set ethnic wear",
+      "gender": "female"
+    }
+  ]
+}

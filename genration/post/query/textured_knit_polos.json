@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Textured knit polos",
+    "start_date": "2026-09-16",
+    "peak_date": "2026-10-22",
+    "end_date": "2026-11-09",
+    "peak_height": 78.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "textured knit polo shirts",
+      "gender": "male"
+    },
+    {
+      "query": "chunky knit polo shirt men",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed knit polo top",
+      "gender": "female"
+    },
+    {
+      "query": "waffle knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "seed stitch knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "cotton textured knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "patterned textured knit polo knit tee",
+      "gender": "female"
+    },
+    {
+      "query": "slub knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "knit polo shirt for summer textured fabric",
+      "gender": "male"
+    },
+    {
+      "query": "textured knit polo shirt dressy casual",
+      "gender": "female"
+    }
+  ]
+}

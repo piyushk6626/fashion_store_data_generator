@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Beach-to-street cover-up shirts",
+    "start_date": "2026-04-24",
+    "peak_date": "2026-05-24",
+    "end_date": "2026-06-27",
+    "peak_height": 72.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 64
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "women beach cover up shirt linen button down",
+      "gender": "female"
+    },
+    {
+      "query": "men beach to street cover up shirt lightweight camp collar",
+      "gender": "male"
+    },
+    {
+      "query": "unisex beach shirt cover up oversized cotton gauze",
+      "gender": "female"
+    },
+    {
+      "query": "women sheer chiffon beach cover up shirt long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "men short sleeve swim cover up shirt breathable mesh",
+      "gender": "male"
+    },
+    {
+      "query": "women crochet beach to street cover up shirt blouse",
+      "gender": "female"
+    },
+    {
+      "query": "men linen blend beach shirt cover up with front buttons",
+      "gender": "male"
+    },
+    {
+      "query": "women embroidered beach cover up shirt tunic",
+      "gender": "female"
+    },
+    {
+      "query": "men patterned Hawaiian beach to street cover up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "women basic white beach cover up shirt lightweight poplin",
+      "gender": "female"
+    }
+  ]
+}

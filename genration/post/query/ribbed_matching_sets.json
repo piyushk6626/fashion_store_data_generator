@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Ribbed matching sets",
+    "start_date": "2026-10-12",
+    "peak_date": "2026-11-08",
+    "end_date": "2026-12-10",
+    "peak_height": 63.0,
+    "trend_type": "Random",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "ribbed matching set women two piece",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed knit lounge set matching set women",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed seamless matching set crop top and leggings",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed co-ord set knit top and pants matching",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed matching sets men short sleeve tee and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed knit matching set men t-shirt and joggers",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed lounge set matching set men sweatsuit",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed matching set unisex rib knit two piece",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed matching set kids ribbed top and bottom set",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed matching set plus size women co ord",
+      "gender": "female"
+    }
+  ]
+}

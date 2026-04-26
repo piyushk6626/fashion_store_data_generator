@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "White chikankari kurtas",
+    "start_date": "2026-02-23",
+    "peak_date": "2026-03-01",
+    "end_date": "2026-03-03",
+    "peak_height": 83.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "white chikankari kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "white chikankari kurti for women",
+      "gender": "female"
+    },
+    {
+      "query": "white embroidered chikankari cotton kurta set",
+      "gender": "male"
+    },
+    {
+      "query": "white chikankari short kurta for women daily wear",
+      "gender": "female"
+    },
+    {
+      "query": "white chikankari long kurta with straight fit",
+      "gender": "male"
+    },
+    {
+      "query": "white chikankari festive kurta with heavy embroidery",
+      "gender": "male"
+    },
+    {
+      "query": "white chikankari kurti with band collar and straight hem",
+      "gender": "female"
+    },
+    {
+      "query": "white chikankari kurta for boys traditional wear",
+      "gender": "male"
+    },
+    {
+      "query": "white chikankari kurta for women office ethnic",
+      "gender": "female"
+    },
+    {
+      "query": "white chikankari kurta with sleeveless or short sleeves",
+      "gender": "male"
+    }
+  ]
+}

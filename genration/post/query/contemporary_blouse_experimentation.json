@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Contemporary blouse experimentation",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "contemporary blouse experimentation tops",
+      "gender": "female"
+    },
+    {
+      "query": "modern statement blouse with unusual details",
+      "gender": "female"
+    },
+    {
+      "query": "experimental blouse design oversized fit",
+      "gender": "female"
+    },
+    {
+      "query": "asymmetrical contemporary blouse streetwear",
+      "gender": "female"
+    },
+    {
+      "query": "sequin or metallic experimental blouse modern style",
+      "gender": "female"
+    },
+    {
+      "query": "sleeve detail experimental blouse (puff, bell, cutout)",
+      "gender": "female"
+    },
+    {
+      "query": "men's experimental shirt blouse style contemporary design",
+      "gender": "male"
+    },
+    {
+      "query": "unisex contemporary blouse with mixed textures and panels",
+      "gender": "male"
+    },
+    {
+      "query": "contemporary blouse experimentation work to evening styling",
+      "gender": "female"
+    },
+    {
+      "query": "minimal modern blouse with experimental neckline (square, off-shoulder, halter)",
+      "gender": "female"
+    }
+  ]
+}

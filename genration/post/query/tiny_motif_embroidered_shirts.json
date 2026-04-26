@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tiny motif embroidered shirts",
+    "start_date": "2026-04-13",
+    "peak_date": "2026-04-29",
+    "end_date": "2026-05-20",
+    "peak_height": 58.0,
+    "trend_type": "Random",
+    "cycle_length": 37
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tiny motif embroidered button down shirt",
+      "gender": "male"
+    },
+    {
+      "query": "mini embroidered pattern shirt",
+      "gender": "female"
+    },
+    {
+      "query": "small floral motif embroidered top",
+      "gender": "female"
+    },
+    {
+      "query": "micro motif embroidered polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "tiny logo embroidery embroidered shirt",
+      "gender": "male"
+    },
+    {
+      "query": "all over tiny motif embroidered blouse",
+      "gender": "female"
+    },
+    {
+      "query": "short sleeve tiny embroidered shirt women",
+      "gender": "female"
+    },
+    {
+      "query": "long sleeve tiny embroidered shirt men slim fit",
+      "gender": "male"
+    },
+    {
+      "query": "kid size tiny motif embroidered shirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex tiny motif embroidered shirt",
+      "gender": "female"
+    }
+  ]
+}

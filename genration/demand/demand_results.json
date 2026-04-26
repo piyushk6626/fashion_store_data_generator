@@ -1,0 +1,336 @@
+{
+  "trend": {
+    "trend": "Asymmetric hemlines",
+    "start_date": "2026-05-08",
+    "peak_date": "2026-05-24",
+    "end_date": "2026-06-24",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 47
+  },
+  "query_count": 10,
+  "per_query_top_results": [
+    {
+      "query": "asymmetric hemline dress women",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.36241596937179565,
+          "id": "00f3e894040e9a4a64a49078ecfffd0e",
+          "title": "Purple And White Placement Print Asymmetrical Dress",
+          "brand": "W for Woman",
+          "product_category": "Dress",
+          "gender": "female",
+          "price": 2040.0,
+          "sale_price": 3599.0,
+          "link": "https://wforwoman.com/products/purple-and-white-placement-print-asymmetrical-dress-23few18770-120815",
+          "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/23FEW18770-120815_1.jpg?v=1721304922"
+        }
+      ]
+    },
+    {
+      "query": "women high low asymmetric hem midi dress",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.33107420802116394,
+          "id": "af331743909abb08792a5624cf10b279",
+          "title": "Olive Asymmetric Midi Skirt",
+          "brand": "Freakins",
+          "product_category": "SKIRTS",
+          "gender": "female",
+          "price": 2099.0,
+          "sale_price": 2099.0,
+          "link": "https://freakins.com/products/olivine-asymmetric-midi-skirt",
+          "image_link": "https://cdn.shopify.com/s/files/1/0028/9806/7554/files/25july24_24883-Edit.jpg?v=1750058925"
+        }
+      ]
+    },
+    {
+      "query": "asymmetric hem maxi skirt women",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.34497103095054626,
+          "id": "af331743909abb08792a5624cf10b279",
+          "title": "Olive Asymmetric Midi Skirt",
+          "brand": "Freakins",
+          "product_category": "SKIRTS",
+          "gender": "female",
+          "price": 2099.0,
+          "sale_price": 2099.0,
+          "link": "https://freakins.com/products/olivine-asymmetric-midi-skirt",
+          "image_link": "https://cdn.shopify.com/s/files/1/0028/9806/7554/files/25july24_24883-Edit.jpg?v=1750058925"
+        }
+      ]
+    },
+    {
+      "query": "asymmetric hemline blouse or top women",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3424175977706909,
+          "id": "09688a2c86596ffef779fd44f26ef30e",
+          "title": "Gia Blue Asymmetrical Blouse",
+          "brand": "Westside",
+          "product_category": "Tops",
+          "gender": "female",
+          "price": 1499.0,
+          "sale_price": 1499.0,
+          "link": "https://www.westside.com/products/gia-blue-asymmetrical-blouse-301051356",
+          "image_link": "https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301051356COBALT_1.jpg?v=1768467813"
+        }
+      ]
+    },
+    {
+      "query": "women wrap dress asymmetric hem",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.34340763092041016,
+          "id": "00f3e894040e9a4a64a49078ecfffd0e",
+          "title": "Purple And White Placement Print Asymmetrical Dress",
+          "brand": "W for Woman",
+          "product_category": "Dress",
+          "gender": "female",
+          "price": 2040.0,
+          "sale_price": 3599.0,
+          "link": "https://wforwoman.com/products/purple-and-white-placement-print-asymmetrical-dress-23few18770-120815",
+          "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/23FEW18770-120815_1.jpg?v=1721304922"
+        }
+      ]
+    },
+    {
+      "query": "asymmetric hemline jacket women",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3384987413883209,
+          "id": "fedd8fc560670cfba1d75f72a96f48fd",
+          "title": "Off White Front Open Soft Acrylic Cardigan",
+          "brand": "W for Woman",
+          "product_category": "W-CARDIGAN",
+          "gender": "unisex",
+          "price": 2320.0,
+          "sale_price": 4599.0,
+          "link": "https://wforwoman.com/products/product-off-white-front-open-soft-acrylic-cardigan-23now40055-212201",
+          "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/19NOW40055-212201_1_1d85591c-3f5f-46e0-80bc-523cde72e7be.jpg?v=1721261433"
+        }
+      ]
+    },
+    {
+      "query": "asymmetric hemline shirt men",
+      "gender": "male",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.3273904621601105,
+          "id": "d3c8c72dd048931debdac75415d8f993",
+          "title": "Men's Black Pleated Kurta",
+          "brand": "Vastramay",
+          "product_category": "Kurta",
+          "gender": "male",
+          "price": 999.0,
+          "sale_price": 1999.0,
+          "link": "https://vastramay.com/products/shrestha-by-vastramay-mens-black-pleated-kurta",
+          "image_link": "https://cdn.shopify.com/s/files/1/1147/1390/files/VSHRMK134BL_1.jpg?v=1756645593"
+        }
+      ]
+    },
+    {
+      "query": "men asymmetric hem t shirt",
+      "gender": "male",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.32154983282089233,
+          "id": "79dc55a60908e0a1da694ffeba9e7855",
+          "title": "Studiofit Off-White Text Design Quarter-Zip Slim-Fit Cotton-Blend T-Shirt",
+          "brand": "Westside",
+          "product_category": "T-Shirts",
+          "gender": "male",
+          "price": 1299.0,
+          "sale_price": 1299.0,
+          "link": "https://www.westside.com/products/studiofit-off-white-text-design-quarter-zip-slim-fit-cotton-blend-t-shirt-301050096",
+          "image_link": "https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301050096OFFWHITE_1.jpg?v=1768229549"
+        }
+      ]
+    },
+    {
+      "query": "men asymmetrical hem shorts or pants",
+      "gender": "male",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.34177911281585693,
+          "id": "b9bc00509c37c890fcec76945a1f9519",
+          "title": "Olive Sporty Deconstructed Loose Pants",
+          "brand": "Bonkers Corner",
+          "product_category": "unknown",
+          "gender": "male",
+          "price": 1299.0,
+          "sale_price": 1499.0,
+          "link": "https://www.bonkerscorner.com/products/olive-sporty-deconstructed-loose-pants-1",
+          "image_link": "https://cdn.shopify.com/s/files/1/0653/0541/1684/files/BonkersCorner29-09-2025-24705.jpg?v=1768991648"
+        }
+      ]
+    },
+    {
+      "query": "unisex asymmetric hemline streetwear hoodie",
+      "gender": "female",
+      "top_results": [
+        {
+          "rank": 1,
+          "score": 0.31809481978416443,
+          "id": "bf37e5b9b118dd243ba5f4bfa9510b3a",
+          "title": "Black Limited Edition Hoodie",
+          "brand": "Bonkers Corner",
+          "product_category": "unknown",
+          "gender": "female",
+          "price": 1599.0,
+          "sale_price": 1999.0,
+          "link": "https://www.bonkerscorner.com/products/black-limited-edition-hoodie",
+          "image_link": "https://cdn.shopify.com/s/files/1/0653/0541/1684/files/black-limited-edition-hoodie-xs-bonkerscorner-store-33704474443876.jpg?v=1728978844"
+        }
+      ]
+    }
+  ],
+  "aggregate_top_products": [
+    {
+      "id": "00f3e894040e9a4a64a49078ecfffd0e",
+      "title": "Purple And White Placement Print Asymmetrical Dress",
+      "brand": "W for Woman",
+      "product_category": "Dress",
+      "gender": "female",
+      "price": 2040.0,
+      "sale_price": 3599.0,
+      "link": "https://wforwoman.com/products/purple-and-white-placement-print-asymmetrical-dress-23few18770-120815",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/23FEW18770-120815_1.jpg?v=1721304922",
+      "score_sum": 2.316221386194229,
+      "query_count": 7
+    },
+    {
+      "id": "af331743909abb08792a5624cf10b279",
+      "title": "Olive Asymmetric Midi Skirt",
+      "brand": "Freakins",
+      "product_category": "SKIRTS",
+      "gender": "female",
+      "price": 2099.0,
+      "sale_price": 2099.0,
+      "link": "https://freakins.com/products/olivine-asymmetric-midi-skirt",
+      "image_link": "https://cdn.shopify.com/s/files/1/0028/9806/7554/files/25july24_24883-Edit.jpg?v=1750058925",
+      "score_sum": 2.289779007434845,
+      "query_count": 7
+    },
+    {
+      "id": "0d4c05409f30e439c087c43aa4d5f1e1",
+      "title": "Pink and Ecru Color Blocked Asymetric Dress",
+      "brand": "W for Woman",
+      "product_category": "Dress",
+      "gender": "unisex",
+      "price": 2140.0,
+      "sale_price": 3999.0,
+      "link": "https://wforwoman.com/products/product-pink-and-ecru-color-blocked-asymetric-dress-8907819289140-21few13562-114375",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/20FEW13562-114375_1_3e32b56b-53ae-4777-bac8-1236e26d2a93.jpg?v=1768565686",
+      "score_sum": 2.2244445085525513,
+      "query_count": 7
+    },
+    {
+      "id": "1bb62aa97f1e6a928b0df34f2d035952",
+      "title": "Green V-Neck Ombre Dress",
+      "brand": "W for Woman",
+      "product_category": "Dress",
+      "gender": "unisex",
+      "price": 1680.0,
+      "sale_price": 2999.0,
+      "link": "https://wforwoman.com/products/green-v-neck-ombre-dress-20few13565-114377",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/20FEW13565-114377_1_b5038826-29f8-44b8-a40a-00edf54f53c9.jpg?v=1721316392",
+      "score_sum": 2.203707307577133,
+      "query_count": 7
+    },
+    {
+      "id": "2e020332e0b176f81ca46e0922cb9e1a",
+      "title": "Black Western Party Dress",
+      "brand": "W for Woman",
+      "product_category": "Dress",
+      "gender": "female",
+      "price": 1720.0,
+      "sale_price": 3599.0,
+      "link": "https://wforwoman.com/products/black-western-party-dress-23auw10308-830295",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/23AUW10308-830295_1.jpg?v=1721333127",
+      "score_sum": 2.1908163726329803,
+      "query_count": 7
+    },
+    {
+      "id": "9a1c7eabf23675c328188e1ab3ba7faf",
+      "title": "Pink Printed Asymmetrical Festive Dress",
+      "brand": "W for Woman",
+      "product_category": "Sets & Dresses",
+      "gender": "female",
+      "price": 3180.0,
+      "sale_price": 4999.0,
+      "link": "https://wforwoman.com/products/pink-printed-asymmetrical-festive-dress-23few19205-121193",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/23FEW19205-121193_1.jpg?v=1721306774",
+      "score_sum": 2.181085169315338,
+      "query_count": 7
+    },
+    {
+      "id": "fedd8fc560670cfba1d75f72a96f48fd",
+      "title": "Off White Front Open Soft Acrylic Cardigan",
+      "brand": "W for Woman",
+      "product_category": "W-CARDIGAN",
+      "gender": "unisex",
+      "price": 2320.0,
+      "sale_price": 4599.0,
+      "link": "https://wforwoman.com/products/product-off-white-front-open-soft-acrylic-cardigan-23now40055-212201",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/19NOW40055-212201_1_1d85591c-3f5f-46e0-80bc-523cde72e7be.jpg?v=1721261433",
+      "score_sum": 2.175981491804123,
+      "query_count": 7
+    },
+    {
+      "id": "1f15134510ac2139984118541ff8663e",
+      "title": "Black Rayon A-Line kurta With Asymmetric Hemline",
+      "brand": "W for Woman",
+      "product_category": "Kurta",
+      "gender": "unisex",
+      "price": 840.0,
+      "sale_price": 2299.0,
+      "link": "https://wforwoman.com/products/black-rayon-a-line-kurta-with-asymmetric-hemline-22auw18085-118655",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/22AUW18085-118655_1.jpg?v=1722234965",
+      "score_sum": 2.162841498851776,
+      "query_count": 7
+    },
+    {
+      "id": "c3ecd8937b28879fafd6ceb52e42eb76",
+      "title": "Harbour Green Asymmetric Dress",
+      "brand": "W for Woman",
+      "product_category": "Sets & Dresses",
+      "gender": "female",
+      "price": 2120.0,
+      "sale_price": 3799.0,
+      "link": "https://wforwoman.com/products/harbour-green-asymmetric-dress-22few16071-116585",
+      "image_link": "https://cdn.shopify.com/s/files/1/0776/0419/2550/files/22FEW16071-116585.jpg?v=1752489423",
+      "score_sum": 2.162487715482712,
+      "query_count": 7
+    },
+    {
+      "id": "e938f627b12f4b7d7381197cbb880242",
+      "title": "Nuon Blue Checkered Asymmetrical High-Rise Skirt",
+      "brand": "Westside",
+      "product_category": "Skirts",
+      "gender": "female",
+      "price": 1299.0,
+      "sale_price": 1299.0,
+      "link": "https://www.westside.com/products/nuon-by-westside-blue-checkered-asymmetrical-high-rise-skirt-301058419",
+      "image_link": "https://cdn.shopify.com/s/files/1/0266/6276/4597/files/301058419BLUECHECKS_1.jpg?v=1769712676",
+      "score_sum": 2.1586390137672424,
+      "query_count": 7
+    }
+  ]
+}

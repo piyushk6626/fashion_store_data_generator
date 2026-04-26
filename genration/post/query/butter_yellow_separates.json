@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Butter yellow separates",
+    "start_date": "2026-02-10",
+    "peak_date": "2026-03-14",
+    "end_date": "2026-04-17",
+    "peak_height": 60.0,
+    "trend_type": "Random",
+    "cycle_length": 66
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "butter yellow two piece set top and bottom",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow matching set cardigan and trousers",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow blouse and skirt set",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow crop top and matching high waisted pants set",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow button up shirt and trousers set men",
+      "gender": "male"
+    },
+    {
+      "query": "butter yellow polo shirt and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "butter yellow sweater vest and trousers outfit set",
+      "gender": "male"
+    },
+    {
+      "query": "butter yellow satin camisole and wide leg pants set",
+      "gender": "female"
+    },
+    {
+      "query": "butter yellow blazer and trousers suit separates",
+      "gender": "male"
+    },
+    {
+      "query": "butter yellow separates set for women summer (top and skirt)",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Floral mesh tops",
+    "start_date": "2026-02-07",
+    "peak_date": "2026-03-08",
+    "end_date": "2026-04-13",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 65
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "floral mesh top long sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "floral mesh crop top with sweetheart neckline",
+      "gender": "female"
+    },
+    {
+      "query": "floral embroidered mesh top sheer short sleeve",
+      "gender": "female"
+    },
+    {
+      "query": "vintage floral mesh bodysuit top",
+      "gender": "female"
+    },
+    {
+      "query": "floral mesh tank top with lace trim",
+      "gender": "female"
+    },
+    {
+      "query": "floral mesh corset top structured",
+      "gender": "female"
+    },
+    {
+      "query": "floral mesh top for men sheer floral t-shirt",
+      "gender": "male"
+    },
+    {
+      "query": "men's floral mesh button up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex floral mesh top festival rave style",
+      "gender": "male"
+    },
+    {
+      "query": "floral mesh top summer going out party top",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Apron-style tops",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-21",
+    "end_date": "2026-02-23",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 53
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "apron front top women",
+      "gender": "female"
+    },
+    {
+      "query": "apron-style blouse with tie waist",
+      "gender": "female"
+    },
+    {
+      "query": "pinafore apron top women button front",
+      "gender": "female"
+    },
+    {
+      "query": "denim apron style top women over shirt",
+      "gender": "female"
+    },
+    {
+      "query": "linen apron top women cooking cafe style",
+      "gender": "female"
+    },
+    {
+      "query": "apron-style tunic top women bib front",
+      "gender": "female"
+    },
+    {
+      "query": "apron front chef top unisex",
+      "gender": "male"
+    },
+    {
+      "query": "apron style workwear top men bib front",
+      "gender": "male"
+    },
+    {
+      "query": "smock apron top men with pockets",
+      "gender": "male"
+    },
+    {
+      "query": "apron-style top dress women with adjustable straps",
+      "gender": "female"
+    }
+  ]
+}

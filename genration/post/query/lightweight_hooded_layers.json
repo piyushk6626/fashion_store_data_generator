@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight hooded layers",
+    "start_date": "2026-06-29",
+    "peak_date": "2026-07-18",
+    "end_date": "2026-08-19",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight hooded zip up jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight hooded windbreaker jacket",
+      "gender": "male"
+    },
+    {
+      "query": "packable lightweight hooded rain jacket",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight hoodie layer jacket with hood",
+      "gender": "female"
+    },
+    {
+      "query": "women's lightweight hooded cardigan jacket",
+      "gender": "female"
+    },
+    {
+      "query": "men's lightweight hooded utility jacket",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight hooded bomber jacket for spring",
+      "gender": "male"
+    },
+    {
+      "query": "women's lightweight hooded sleeveless layer vest",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight hooded shacket jacket",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight hooded layer for travel packable outerwear",
+      "gender": "female"
+    }
+  ]
+}

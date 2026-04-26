@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Farm-festival practical traditionalwear",
+    "start_date": "2026-01-03",
+    "peak_date": "2026-01-09",
+    "end_date": "2026-01-10",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "farm festival practical traditional kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "men's rustic traditionalwear linen tunic for outdoor market festival",
+      "gender": "male"
+    },
+    {
+      "query": "women's farm festival practical traditional dress with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "women's folk style traditional midi dress for country festival breathable",
+      "gender": "female"
+    },
+    {
+      "query": "unisex cottagecore traditional shirt with embroidery for farm fair",
+      "gender": "female"
+    },
+    {
+      "query": "men's traditional waistcoat vest for rural folk festival practical layering",
+      "gender": "male"
+    },
+    {
+      "query": "women's traditional wrap dress for farm festival comfortable breathable",
+      "gender": "female"
+    },
+    {
+      "query": "men's ethnic cotton shirt and dhoti pants traditionalwear festival set",
+      "gender": "male"
+    },
+    {
+      "query": "women's boho folk traditional top and skirt set for outdoor harvest festival",
+      "gender": "female"
+    },
+    {
+      "query": "kids farm festival traditionalwear practical outfit embroidered cotton",
+      "gender": "female"
+    }
+  ]
+}

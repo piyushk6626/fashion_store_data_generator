@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal embroidered kurtas",
+    "start_date": "2026-08-13",
+    "peak_date": "2026-08-19",
+    "end_date": "2026-08-21",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal embroidered kurta for men",
+      "gender": "male"
+    },
+    {
+      "query": "simple threadwork kurta with subtle embroidery men",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight minimal embroidered cotton kurta men",
+      "gender": "male"
+    },
+    {
+      "query": "solid color minimal embroidery kurta set for men",
+      "gender": "male"
+    },
+    {
+      "query": "short kurta with minimal embroidery for men",
+      "gender": "male"
+    },
+    {
+      "query": "minimal embroidered kurti for women",
+      "gender": "female"
+    },
+    {
+      "query": "simple embroidered yoke kurti with minimal design",
+      "gender": "female"
+    },
+    {
+      "query": "subtle threadwork ethnic kurti women for festive wear",
+      "gender": "female"
+    },
+    {
+      "query": "minimal embroidered straight fit kurta women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex minimal embroidered kurta long kurti",
+      "gender": "female"
+    }
+  ]
+}

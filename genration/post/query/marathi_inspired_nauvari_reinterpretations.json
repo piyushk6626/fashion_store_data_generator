@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Marathi-inspired nauvari reinterpretations",
+    "start_date": "2026-08-27",
+    "peak_date": "2026-09-06",
+    "end_date": "2026-09-07",
+    "peak_height": 88.0,
+    "trend_type": "Festive",
+    "cycle_length": 11
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "Marathi inspired nauvari sari reinterpretation blouse set for women",
+      "gender": "female"
+    },
+    {
+      "query": "nauvari style drape saree inspired by Maharashtrian fashion for women",
+      "gender": "female"
+    },
+    {
+      "query": "Marathi nauvari wrap saree style dress for women (recreation of traditional nine-yard)",
+      "gender": "female"
+    },
+    {
+      "query": "muga cotton nauvari saree reinterpretation with traditional motifs for women",
+      "gender": "female"
+    },
+    {
+      "query": "short blouse and nauvari inspired saree outfit combo for women",
+      "gender": "female"
+    },
+    {
+      "query": "nauvari inspired saree with modern cuts and tailored pleats for women",
+      "gender": "female"
+    },
+    {
+      "query": "girls Marathi nauvari inspired party wear draped dress",
+      "gender": "female"
+    },
+    {
+      "query": "Marathi inspired nauvari style fusion dress for women with puff sleeves",
+      "gender": "female"
+    },
+    {
+      "query": "men’s nauvari inspired dhoti-style drape costume with Marathi elements",
+      "gender": "male"
+    },
+    {
+      "query": "unisex Marathi inspired nauvari fusion costume for cultural events",
+      "gender": "male"
+    }
+  ]
+}

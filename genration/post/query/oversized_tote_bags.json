@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Oversized tote bags",
+    "start_date": "2026-10-26",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-12-09",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 44
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "oversized canvas tote bag with long straps",
+      "gender": "female"
+    },
+    {
+      "query": "large leather tote bag women oversized everyday work bag",
+      "gender": "female"
+    },
+    {
+      "query": "extra large grocery tote bag waterproof shopping bag",
+      "gender": "female"
+    },
+    {
+      "query": "oversized denim tote bag unisex",
+      "gender": "male"
+    },
+    {
+      "query": "big travel tote bag carry on large capacity duffel tote",
+      "gender": "female"
+    },
+    {
+      "query": "oversized black tote bag with zip top and inner pockets",
+      "gender": "male"
+    },
+    {
+      "query": "large tote bag for school students oversized canvas bag",
+      "gender": "female"
+    },
+    {
+      "query": "oversized tote bag men canvas crossbody shoulder straps",
+      "gender": "male"
+    },
+    {
+      "query": "designer style oversized tote bag women minimalist",
+      "gender": "female"
+    },
+    {
+      "query": "oversized patterned tote bag scarf print large shopper",
+      "gender": "female"
+    }
+  ]
+}

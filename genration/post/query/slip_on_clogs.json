@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Slip-on clogs",
+    "start_date": "2026-07-03",
+    "peak_date": "2026-08-05",
+    "end_date": "2026-09-11",
+    "peak_height": 62.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 70
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "slip-on clogs for women",
+      "gender": "female"
+    },
+    {
+      "query": "men's slip on clogs sandals",
+      "gender": "male"
+    },
+    {
+      "query": "platform slip-on clogs shoes women",
+      "gender": "female"
+    },
+    {
+      "query": "classic wooden slip-on clogs men",
+      "gender": "male"
+    },
+    {
+      "query": "leather slip-on clogs for women casual",
+      "gender": "female"
+    },
+    {
+      "query": "suede slip-on clogs shoes men",
+      "gender": "male"
+    },
+    {
+      "query": "waterproof slip-on clogs for work",
+      "gender": "male"
+    },
+    {
+      "query": "comfortable slip-on clogs for nurses",
+      "gender": "female"
+    },
+    {
+      "query": "slip-on clog sneakers hybrid women",
+      "gender": "female"
+    },
+    {
+      "query": "kids slip-on clogs with adjustable strap",
+      "gender": "male"
+    }
+  ]
+}

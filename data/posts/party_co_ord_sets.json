@@ -1,0 +1,64 @@
+{
+  "trend": {
+    "trend": "Party co-ord sets",
+    "start_date": "2026-11-03",
+    "peak_date": "2026-11-11",
+    "end_date": "2026-11-13",
+    "peak_height": 78.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "direction_count": 2,
+  "cycle_length": 10,
+  "generated_post_count": 10,
+  "directions": [
+    {
+      "title": "Sequin-to-Social Co-ord Styling",
+      "direction_summary": "Show how to wear party co-ord sets in multiple festive ways—same matching set, different vibe (date night, dinner, dancefloor).",
+      "example_post_concept": "A quick reel that starts with the full co-ord look, then switches accessories + shoes to change the energy: sleek, glam, and party-ready.",
+      "trend_logic": "Co-ords peak around festive calendars; repeating the same base outfit with visual “switch-ups” is a proven trend format that feels new while staying on-message for party wear.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “3 ways to style one party co-ord set” (swap heels for boots, add a mini bag vs. clutch, change jewelry from gold hoops to statement sparkle). Film quick mirror cuts so the set stays the hero."
+        },
+        {
+          "post_idea": "Carousel: Outfit breakdown of a sequin or satin co-ord—slide-by-slide shows top styling, bottom styling, then “accessory combos” with 3 ring/necklace options for a party look."
+        },
+        {
+          "post_idea": "Transition reel: start with the co-ord worn casually (slouchy hair + minimal jewelry), then quick jump cut to full party mode (sleek hair + glam lip + strappy heels). Keep the same set in frame to highlight the transformation."
+        },
+        {
+          "post_idea": "Styling video: show how to tuck/belt the co-ord top for shape—before/after close-ups on waist styling, plus how to match the belt finish (silver vs. gold) to the party hardware."
+        },
+        {
+          "post_idea": "Reel: “Dancefloor co-ord” test—walk + twirl shots in the matching set, focusing on fabric movement and comfort, then end with the final look checklist (shoes, bag, hair)."
+        }
+      ]
+    },
+    {
+      "title": "Festive Co-ord Fit & Accessory Details",
+      "direction_summary": "Focus on fit, fabric, and finishing touches that make party co-ord sets look expensive—without changing the set.",
+      "example_post_concept": "A GRWM-style clip that zooms into the details: waistband, neckline, cuff styling, and the accessory that completes the party vibe.",
+      "trend_logic": "At the peak of a festive trend, audiences want “how it looks on” proof. Detail-led content (fit + accessory finishes) drives saves and shares because it’s actionable for party nights.",
+      "post_count": 5,
+      "post_ideas": [
+        {
+          "post_idea": "GRWM: “Picking my party co-ord accessories” while trying on the set—add a structured mini bag, then switch to a glitter clutch, with on-screen text for each step and time-stamped edits."
+        },
+        {
+          "post_idea": "Outfit breakdown: show the neckline + sleeve game—close-up shots of how to style a party-collar or one-shoulder co-ord with the right earrings (tiny studs vs. chandelier)."
+        },
+        {
+          "post_idea": "Styling video: cuff-and-hem finishing—demonstrate how to roll sleeves or adjust the pant hem for a flattering party proportion, then cut to the final full-body look for the peak-photo moment."
+        },
+        {
+          "post_idea": "Transition reel: “Day invite → Night party” using the same co-ord—start with flats + cardigan, then switch to heels + statement belt + bold lip in a rapid cut sequence."
+        },
+        {
+          "post_idea": "Carousel: “Co-ord set matching cheat sheet” — 4 slides each for color harmony (champagne/gold, black/silver, red/rose, emerald/satin) and the exact shoe + bag pairing to finish the look."
+        }
+      ]
+    }
+  ]
+}

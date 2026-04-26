@@ -1,0 +1,70 @@
+{
+  "trend": {
+    "trend": "Elegant festive cotton outfits",
+    "start_date": "2026-08-15",
+    "peak_date": "2026-08-24",
+    "end_date": "2026-08-27",
+    "peak_height": 80.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "direction_count": 2,
+  "cycle_length": 12,
+  "generated_post_count": 12,
+  "directions": [
+    {
+      "title": "Cotton Festive Setups (Effortless Elegance)",
+      "direction_summary": "Show how to build elegant festive looks using breathable cotton pieces—think crisp shirts, polished co-ords, and soft tailored separates styled for late-summer celebrations.",
+      "example_post_concept": "A styling video proving that cotton can look dressy: “3 festive cotton outfits in 30 seconds” with quick close-ups of fabric texture and finishing details (buttons, hems, belts).",
+      "trend_logic": "Festive summer wardrobes trend toward comfort + elevated basics; cotton reads breathable and premium when styled with structured silhouettes and festive color/texture cues.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “1 cotton, 3 festive looks” featuring the same cotton shirt styled once with a midi skirt, once with tailored shorts + blazer, and once with a slip skirt—each cutaway shows the fabric texture."
+        },
+        {
+          "post_idea": "Carousel outfit breakdown: “The elegant cotton co-ord formula” using a matching cotton set; slide by slide show how to add one festive element (statement earrings, satin belt, or polished flats)."
+        },
+        {
+          "post_idea": "GRWM: “Last-minute festive cotton” with a crisp cotton blouse and high-waist cotton pants—show the exact tuck, sleeve roll, and shoe pairing in under 20 seconds."
+        },
+        {
+          "post_idea": "Transition reel: from daytime cotton casual (cotton tee + shorts) to evening festive (cotton tee swapped for a cotton button-up + layered cardigan)—use a quick zoom on the neckline change."
+        },
+        {
+          "post_idea": "Styling video: “Cotton midi party outfit” showing how to style a cotton midi with a fitted waist belt and a lightweight shawl; include a fabric-swish close-up for the vibe."
+        },
+        {
+          "post_idea": "Outfit breakdown reel: “Festive cotton in neutral + one pop” featuring beige/cream cotton as the base and adding a single festive pop color via scarf, bag, or nail/pin detail."
+        }
+      ]
+    },
+    {
+      "title": "Festival-Ready Cotton Color & Texture Mix",
+      "direction_summary": "Lean into festive seasonal energy by mixing cotton textures (poplin, textured weave, eyelet accents) with celebratory colors—without losing the elegant feel.",
+      "example_post_concept": "A carousel that compares cotton textures: poplin crispness vs. woven texture vs. eyelet details—each card ends with a “wear it for” suggestion for late-summer festivities.",
+      "trend_logic": "As festive dates approach, audiences look for color + detail that still feels wearable; cotton textures and subtle embellishments create “occasion” styling without heavy fabrics.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: “Eyelet + cotton = instant festive” starting with an eyelet-collar cotton top and styling it three ways (with a skirt, with tailored shorts, and with wide-leg cotton trousers)."
+        },
+        {
+          "post_idea": "Carousel: “Late-summer festive color guide” showing 5 cotton-friendly shades (berry, sage, cream, cobalt, terracotta) with one styling rule for each (belt/heel/shawl pairing)."
+        },
+        {
+          "post_idea": "Styling video: “How to make cotton look dressy” by adding one structured layer—demonstrate cotton shirt under a lightweight blazer and show the difference before/after."
+        },
+        {
+          "post_idea": "Transition reel: daytime brunch to festive dinner—use a textured cotton dress and switch only accessories (hair clip, earrings, crossbody) while camera framing stays consistent for impact."
+        },
+        {
+          "post_idea": "Outfit breakdown: “Cotton button-down dress styling” show how to cinch the waist with a slim belt, roll sleeves, and finish with elegant flats/sandals for an elevated festive look."
+        },
+        {
+          "post_idea": "GRWM: “Festive cotton layering” featuring a cotton tank + cropped cotton cardigan + flowing cotton skirt; include close-ups of how the layers sit and move."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Feather-trim hems",
+    "start_date": "2026-11-13",
+    "peak_date": "2026-11-19",
+    "end_date": "2026-11-22",
+    "peak_height": 76.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "feather trim hem dress",
+      "gender": "female"
+    },
+    {
+      "query": "feather trim maxi skirt",
+      "gender": "female"
+    },
+    {
+      "query": "feather hem blouse with feather trim",
+      "gender": "female"
+    },
+    {
+      "query": "feather trimmed jacket hem",
+      "gender": "female"
+    },
+    {
+      "query": "feather trim midi dress with feathered hem",
+      "gender": "female"
+    },
+    {
+      "query": "feather edge hem mini skirt",
+      "gender": "female"
+    },
+    {
+      "query": "feather trim jeans hem",
+      "gender": "female"
+    },
+    {
+      "query": "men feather trim shirt hem",
+      "gender": "male"
+    },
+    {
+      "query": "men feather trim jacket hem",
+      "gender": "male"
+    },
+    {
+      "query": "feather trim hems evening wear",
+      "gender": "female"
+    }
+  ]
+}

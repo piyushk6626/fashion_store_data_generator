@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Festive fusion sets",
+    "start_date": "2026-11-05",
+    "peak_date": "2026-11-12",
+    "end_date": "2026-11-13",
+    "peak_height": 93.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "festive fusion set co-ord women sequin top and skirt",
+      "gender": "female"
+    },
+    {
+      "query": "holiday festive fusion matching set men shirt and trousers",
+      "gender": "male"
+    },
+    {
+      "query": "festive fusion two piece set womens satin blouse and pants",
+      "gender": "female"
+    },
+    {
+      "query": "sparkly festive fusion lounge set women holiday party set",
+      "gender": "female"
+    },
+    {
+      "query": "men festive fusion set patterned kurta style shirt and pants",
+      "gender": "male"
+    },
+    {
+      "query": "festive fusion co ord set women embroidered tunic and leggings",
+      "gender": "female"
+    },
+    {
+      "query": "festive fusion set men breathable holiday knit polo and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "festive fusion matching set women floral print top and wide leg pants",
+      "gender": "female"
+    },
+    {
+      "query": "festive fusion kids party co-ord set girls",
+      "gender": "female"
+    },
+    {
+      "query": "festive fusion wedding guest set women kimono blouse and midi skirt",
+      "gender": "female"
+    }
+  ]
+}

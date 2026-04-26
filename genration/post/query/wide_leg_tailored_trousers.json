@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Wide-leg tailored trousers",
+    "start_date": "2026-02-16",
+    "peak_date": "2026-03-09",
+    "end_date": "2026-04-01",
+    "peak_height": 52.0,
+    "trend_type": "Random",
+    "cycle_length": 44
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "wide leg tailored trousers",
+      "gender": "female"
+    },
+    {
+      "query": "men's wide-leg tailored pants",
+      "gender": "male"
+    },
+    {
+      "query": "high waist wide leg tailored trousers",
+      "gender": "female"
+    },
+    {
+      "query": "pleated wide leg tailored trousers",
+      "gender": "female"
+    },
+    {
+      "query": "wide leg suit trousers tailored fit",
+      "gender": "male"
+    },
+    {
+      "query": "wide leg dress trousers with crease",
+      "gender": "male"
+    },
+    {
+      "query": "women's wide leg formal trousers structured fabric",
+      "gender": "female"
+    },
+    {
+      "query": "workwear wide leg tailored pants office style",
+      "gender": "female"
+    },
+    {
+      "query": "beige wide leg tailored trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "black wide leg tailored trousers men",
+      "gender": "male"
+    }
+  ]
+}

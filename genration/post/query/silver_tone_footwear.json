@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Silver-tone footwear",
+    "start_date": "2026-06-29",
+    "peak_date": "2026-07-19",
+    "end_date": "2026-08-04",
+    "peak_height": 55.0,
+    "trend_type": "Random",
+    "cycle_length": 36
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "silver metallic loafers men",
+      "gender": "male"
+    },
+    {
+      "query": "silver-tone sneakers men",
+      "gender": "male"
+    },
+    {
+      "query": "silver shimmer ankle boots women",
+      "gender": "female"
+    },
+    {
+      "query": "silver ballet flats women metallic",
+      "gender": "female"
+    },
+    {
+      "query": "silver platform sandals women metallic finish",
+      "gender": "female"
+    },
+    {
+      "query": "silver evening shoes women metallic slip on",
+      "gender": "female"
+    },
+    {
+      "query": "silver brogue dress shoes men metallic",
+      "gender": "male"
+    },
+    {
+      "query": "silver-tone Chelsea boots women",
+      "gender": "female"
+    },
+    {
+      "query": "silver metallic running shoes unisex",
+      "gender": "male"
+    },
+    {
+      "query": "silver-tone sandals men metallic finish",
+      "gender": "male"
+    }
+  ]
+}

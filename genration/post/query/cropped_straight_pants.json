@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cropped straight pants",
+    "start_date": "2026-06-29",
+    "peak_date": "2026-07-21",
+    "end_date": "2026-08-27",
+    "peak_height": 66.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cropped straight leg pants women",
+      "gender": "female"
+    },
+    {
+      "query": "high waisted cropped straight pants",
+      "gender": "female"
+    },
+    {
+      "query": "men cropped straight fit trousers",
+      "gender": "male"
+    },
+    {
+      "query": "cropped straight pants ankle length",
+      "gender": "male"
+    },
+    {
+      "query": "black cropped straight pants women",
+      "gender": "female"
+    },
+    {
+      "query": "beige cropped straight trousers women",
+      "gender": "female"
+    },
+    {
+      "query": "white cropped straight pants summer",
+      "gender": "female"
+    },
+    {
+      "query": "denim cropped straight jeans",
+      "gender": "male"
+    },
+    {
+      "query": "tailored cropped straight trousers office wear",
+      "gender": "female"
+    },
+    {
+      "query": "mens khaki cropped straight pants chinos",
+      "gender": "male"
+    }
+  ]
+}

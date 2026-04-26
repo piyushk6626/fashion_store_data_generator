@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Suede-look jackets",
+    "start_date": "2026-09-17",
+    "peak_date": "2026-10-10",
+    "end_date": "2026-11-17",
+    "peak_height": 69.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 61
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "suede-look bomber jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "suede-look trucker jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "faux suede biker jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "faux suede moto jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "suede-look shacket jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "suede-look utility field jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "suede-look blazer jacket men",
+      "gender": "male"
+    },
+    {
+      "query": "suede-look cropped jacket women",
+      "gender": "female"
+    },
+    {
+      "query": "tan suede-look jacket for men winter",
+      "gender": "male"
+    },
+    {
+      "query": "black suede-look jacket women casual",
+      "gender": "female"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Quick-dry festive loungewear",
+    "start_date": "2026-02-21",
+    "peak_date": "2026-03-01",
+    "end_date": "2026-03-03",
+    "peak_height": 86.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "quick-dry loungewear set for festive nights",
+      "gender": "female"
+    },
+    {
+      "query": "quick dry pajama set holiday loungewear",
+      "gender": "male"
+    },
+    {
+      "query": "breathable quick-dry lounge wear hoodie and jogger set",
+      "gender": "male"
+    },
+    {
+      "query": "quick-dry festive robe or kimono loungewear set",
+      "gender": "female"
+    },
+    {
+      "query": "quick-dry satin feel lounge set for Christmas party",
+      "gender": "female"
+    },
+    {
+      "query": "moisture wicking festive loungewear t-shirt and shorts set",
+      "gender": "male"
+    },
+    {
+      "query": "quick dry lounge set holiday matching set women",
+      "gender": "female"
+    },
+    {
+      "query": "men's quick-dry lounge shirt and shorts for holiday travel",
+      "gender": "male"
+    },
+    {
+      "query": "unisex quick dry loungewear set for party lounging",
+      "gender": "male"
+    },
+    {
+      "query": "quick-dry festive loungewear set for teens and young adults",
+      "gender": "female"
+    }
+  ]
+}

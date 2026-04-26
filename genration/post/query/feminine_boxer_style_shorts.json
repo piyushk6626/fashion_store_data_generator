@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Feminine boxer-style shorts",
+    "start_date": "2026-05-09",
+    "peak_date": "2026-05-28",
+    "end_date": "2026-06-15",
+    "peak_height": 61.0,
+    "trend_type": "Random",
+    "cycle_length": 37
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "feminine boxer shorts for women with lace trim",
+      "gender": "female"
+    },
+    {
+      "query": "women's satin boxer shorts blush pink",
+      "gender": "female"
+    },
+    {
+      "query": "women's fitted boxer shorts style underwear set",
+      "gender": "female"
+    },
+    {
+      "query": "boxer-style shorts for women with elastic waistband",
+      "gender": "female"
+    },
+    {
+      "query": "girly boxer shorts with floral print women",
+      "gender": "female"
+    },
+    {
+      "query": "high-waisted boxer-style shorts for women",
+      "gender": "female"
+    },
+    {
+      "query": "feminine boxer shorts with bow detail women",
+      "gender": "female"
+    },
+    {
+      "query": "women's ribbed boxer shorts in soft cotton",
+      "gender": "female"
+    },
+    {
+      "query": "men's boxer shorts in a feminine style lace trim",
+      "gender": "male"
+    },
+    {
+      "query": "unisex boxer-style shorts with satin finish",
+      "gender": "male"
+    }
+  ]
+}

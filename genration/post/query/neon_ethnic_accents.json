@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Neon ethnic accents",
+    "start_date": "2026-10-12",
+    "peak_date": "2026-10-19",
+    "end_date": "2026-10-20",
+    "peak_height": 90.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "neon ethnic print top",
+      "gender": "female"
+    },
+    {
+      "query": "neon embroidered ethnic kurti",
+      "gender": "female"
+    },
+    {
+      "query": "neon accent dashiki shirt",
+      "gender": "male"
+    },
+    {
+      "query": "neon ethnic pattern co-ord set",
+      "gender": "female"
+    },
+    {
+      "query": "neon embroidered peasant blouse ethnic style",
+      "gender": "female"
+    },
+    {
+      "query": "neon ethnic striped maxi dress",
+      "gender": "female"
+    },
+    {
+      "query": "neon ethnic trim denim jacket",
+      "gender": "male"
+    },
+    {
+      "query": "neon ethnic accent scarf",
+      "gender": "female"
+    },
+    {
+      "query": "neon ethnic beadwork earrings",
+      "gender": "female"
+    },
+    {
+      "query": "neon ethnic accent pants or trousers",
+      "gender": "male"
+    }
+  ]
+}

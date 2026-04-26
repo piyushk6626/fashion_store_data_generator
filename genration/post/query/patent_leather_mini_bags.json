@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Patent leather mini bags",
+    "start_date": "2026-10-19",
+    "peak_date": "2026-11-19",
+    "end_date": "2026-12-02",
+    "peak_height": 54.0,
+    "trend_type": "Random",
+    "cycle_length": 44
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "patent leather mini bag",
+      "gender": "female"
+    },
+    {
+      "query": "small patent leather shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather crossbody mini bag",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather mini handbag with chain strap",
+      "gender": "female"
+    },
+    {
+      "query": "glossy patent leather mini tote bag",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather mini bag for party or night out",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather mini bag black silver hardware",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather mini bag red",
+      "gender": "female"
+    },
+    {
+      "query": "patent leather mini bag unisex crossbody",
+      "gender": "male"
+    },
+    {
+      "query": "men's patent leather mini bag crossbody",
+      "gender": "male"
+    }
+  ]
+}

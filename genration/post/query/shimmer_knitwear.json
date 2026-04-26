@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Shimmer knitwear",
+    "start_date": "2026-11-04",
+    "peak_date": "2026-11-10",
+    "end_date": "2026-11-11",
+    "peak_height": 81.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "shimmer knit sweater",
+      "gender": "female"
+    },
+    {
+      "query": "sparkly metallic knit pullover",
+      "gender": "female"
+    },
+    {
+      "query": "glitter lurex knit top",
+      "gender": "female"
+    },
+    {
+      "query": "shimmer knit cardigan with button front",
+      "gender": "female"
+    },
+    {
+      "query": "metallic thread knit dress",
+      "gender": "female"
+    },
+    {
+      "query": "sequin look shimmer knit mini dress",
+      "gender": "female"
+    },
+    {
+      "query": "men's shimmer knit sweater",
+      "gender": "male"
+    },
+    {
+      "query": "lurex knit crewneck sweater for men",
+      "gender": "male"
+    },
+    {
+      "query": "sparkly metallic knit polo shirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex shimmer knit scarf",
+      "gender": "female"
+    }
+  ]
+}

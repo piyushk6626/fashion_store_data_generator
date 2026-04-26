@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "trend": "Heritage textile-led outfits",
+    "start_date": "2026-01-06",
+    "peak_date": "2026-01-13",
+    "end_date": "2026-01-15",
+    "peak_height": 75.0,
+    "trend_type": "Festive",
+    "cycle_length": 9
+  },
+  "direction_count": 1,
+  "cycle_length": 9,
+  "generated_post_count": 9,
+  "directions": [
+    {
+      "title": "Heritage Texture Glow-Up",
+      "direction_summary": "Show how standout heritage textiles (tweed, jacquard, wool blends, embroidered trims) can drive full festive looks—without feeling costume-y. Content focuses on texture close-ups, easy styling combos, and “wearable tradition” styling for winter nights.",
+      "example_post_concept": "A reel that starts with macro shots of tweed/jacquard and ends with a complete festive outfit on-body, with on-screen text: “Textile-led = instant heritage energy.”",
+      "trend_logic": "Textile-led dressing is a recurring festive fashion pattern: the “hero” becomes the fabric itself. Heritage textures naturally create visual impact in short-form video (close-ups + quick styling overlays), matching the trend’s peak window and high engagement potential.",
+      "post_count": 9,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: open with a 3-second macro close-up of tweed/jacquard, then cut to an outfit reveal with a “before/after” styling overlay (add belt/heel, switch accessories)."
+        },
+        {
+          "post_idea": "Carousel: “3 heritage textures, 3 festive fits”—tweed blazer + silk scarf, jacquard skirt + knit top, embroidered cardigan + tailored trousers—each slide includes a simple styling formula."
+        },
+        {
+          "post_idea": "GRWM: style a wool-blend set for a dinner party using one statement textile piece; show how you build the rest around it (cream base, warm metals, minimal jewelry)."
+        },
+        {
+          "post_idea": "Transition reel: start in a plain sweater, then use a quick swap to a jacquard/embroidered layer; end on a polished festive look with a final 360 spin for texture."
+        },
+        {
+          "post_idea": "Outfit breakdown video: “How I make heritage textiles modern”—show removing bulk with a fitted silhouette, tucking techniques, and one clean color palette to keep it current."
+        },
+        {
+          "post_idea": "Styling video: create a heritage-textile night outfit using a single patterned piece (tartan/plaid skirt or jacquard top) and two different shoe options for vibe shifts."
+        },
+        {
+          "post_idea": "Reel: “Festive layering without bulk”—pair a textured knit/embroidered vest over a smooth base layer and demonstrate movement shots to prove it’s comfortable."
+        },
+        {
+          "post_idea": "Carousel: “Accessory matchmaker for heritage fabrics”—match scarf prints, knit hats, and warm-toned bags to tweed/jacquard using quick swatches and outfit photos."
+        },
+        {
+          "post_idea": "Styling video: turn an everyday heritage item into a festive look by switching just one element (hem detail + statement earrings, or adding a tailored coat + sleek boots)."
+        }
+      ]
+    }
+  ]
+}

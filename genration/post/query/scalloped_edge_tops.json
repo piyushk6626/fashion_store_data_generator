@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Scalloped edge tops",
+    "start_date": "2026-02-20",
+    "peak_date": "2026-03-25",
+    "end_date": "2026-04-22",
+    "peak_height": 53.0,
+    "trend_type": "Random",
+    "cycle_length": 61
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "scalloped edge blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped hem camisole top",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped lace trim t-shirt top",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped edge crochet top women",
+      "gender": "female"
+    },
+    {
+      "query": "scallop trim puff sleeve top",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped edge wrap top",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped edge button up blouse",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped edge knit top women",
+      "gender": "female"
+    },
+    {
+      "query": "scalloped edge top for men",
+      "gender": "male"
+    },
+    {
+      "query": "scalloped hem short sleeve top unisex",
+      "gender": "male"
+    }
+  ]
+}

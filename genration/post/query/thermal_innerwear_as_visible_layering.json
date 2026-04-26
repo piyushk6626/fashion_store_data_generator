@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Thermal innerwear as visible layering",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-30",
+    "end_date": "2026-02-22",
+    "peak_height": 73.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "thermal base layer tops to wear as visible layering",
+      "gender": "female"
+    },
+    {
+      "query": "men's thermal long sleeve top for layering under shirts",
+      "gender": "male"
+    },
+    {
+      "query": "ribbed thermal underwear top worn as outer layer",
+      "gender": "female"
+    },
+    {
+      "query": "thermal bodysuit long sleeve visible layering",
+      "gender": "female"
+    },
+    {
+      "query": "thermal turtleneck innerwear for layering look",
+      "gender": "male"
+    },
+    {
+      "query": "men's seamless thermal underwear tank to layer visibly",
+      "gender": "male"
+    },
+    {
+      "query": "women's thermal crop top long sleeve for layering",
+      "gender": "female"
+    },
+    {
+      "query": "warm thermal innerwear cardigan style layering top",
+      "gender": "female"
+    },
+    {
+      "query": "unisex heattech style thermal top for streetwear layering",
+      "gender": "male"
+    },
+    {
+      "query": "thermal underwear set top and leggings for layering outfit",
+      "gender": "female"
+    }
+  ]
+}

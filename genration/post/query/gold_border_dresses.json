@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Gold-border dresses",
+    "start_date": "2026-08-20",
+    "peak_date": "2026-08-24",
+    "end_date": "2026-08-27",
+    "peak_height": 87.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "gold border lace dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold trim midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold edge maxi dress with embroidery",
+      "gender": "female"
+    },
+    {
+      "query": "gold piping detail evening dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold bordered wrap dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold border satin slip dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold trim modest long sleeve dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold border sequin dress",
+      "gender": "female"
+    },
+    {
+      "query": "gold trim formal gown with border detail",
+      "gender": "female"
+    },
+    {
+      "query": "unisex gold trim tunic dress",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Cotton poplin midi dresses",
+    "start_date": "2026-02-10",
+    "peak_date": "2026-03-06",
+    "end_date": "2026-04-02",
+    "peak_height": 68.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 51
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "cotton poplin midi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "white cotton poplin midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "button front cotton poplin midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "cotton poplin shirt dress midi length",
+      "gender": "female"
+    },
+    {
+      "query": "ruffle sleeve cotton poplin midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "embroidered cotton poplin midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "smocked waist cotton poplin midi dress",
+      "gender": "female"
+    },
+    {
+      "query": "floral cotton poplin midi dress summer",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight cotton poplin midi dress work casual",
+      "gender": "female"
+    },
+    {
+      "query": "cotton poplin midi dress men",
+      "gender": "male"
+    }
+  ]
+}

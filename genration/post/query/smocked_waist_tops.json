@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Smocked waist tops",
+    "start_date": "2026-02-16",
+    "peak_date": "2026-03-18",
+    "end_date": "2026-04-05",
+    "peak_height": 50.0,
+    "trend_type": "Random",
+    "cycle_length": 48
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "smocked waist tops for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's smocked waist blouse",
+      "gender": "female"
+    },
+    {
+      "query": "smocked waist bodysuit top",
+      "gender": "female"
+    },
+    {
+      "query": "smocked waist peasant top women",
+      "gender": "female"
+    },
+    {
+      "query": "smocked waist crop top",
+      "gender": "female"
+    },
+    {
+      "query": "men's smocked waist shirt",
+      "gender": "male"
+    },
+    {
+      "query": "men's smocked waist button up shirt",
+      "gender": "male"
+    },
+    {
+      "query": "unisex smocked waist top",
+      "gender": "male"
+    },
+    {
+      "query": "kids smocked waist top",
+      "gender": "female"
+    },
+    {
+      "query": "maternity smocked waist top",
+      "gender": "female"
+    }
+  ]
+}

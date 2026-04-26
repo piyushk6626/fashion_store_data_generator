@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "East-west shoulder bags",
+    "start_date": "2026-10-26",
+    "peak_date": "2026-11-15",
+    "end_date": "2026-11-30",
+    "peak_height": 62.0,
+    "trend_type": "Random",
+    "cycle_length": 35
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "east west shoulder bag women",
+      "gender": "female"
+    },
+    {
+      "query": "east west shoulder bag men",
+      "gender": "male"
+    },
+    {
+      "query": "wide strap east west crossbody bag",
+      "gender": "female"
+    },
+    {
+      "query": "sleek east west shoulder bag small",
+      "gender": "female"
+    },
+    {
+      "query": "large east west shoulder bag for work",
+      "gender": "female"
+    },
+    {
+      "query": "vintage leather east west shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist east west shoulder bag neutral colors",
+      "gender": "female"
+    },
+    {
+      "query": "nylon east west shoulder bag everyday unisex",
+      "gender": "male"
+    },
+    {
+      "query": "designer style east west shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "east west shoulder bag with zipper top",
+      "gender": "male"
+    }
+  ]
+}

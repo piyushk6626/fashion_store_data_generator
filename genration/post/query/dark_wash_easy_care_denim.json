@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Dark-wash easy-care denim",
+    "start_date": "2026-06-21",
+    "peak_date": "2026-07-15",
+    "end_date": "2026-08-05",
+    "peak_height": 75.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 45
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "dark wash easy care denim jeans",
+      "gender": "male"
+    },
+    {
+      "query": "men's dark-wash stain resistant easy-care denim",
+      "gender": "male"
+    },
+    {
+      "query": "women's dark wash stretch easy care denim jeans",
+      "gender": "female"
+    },
+    {
+      "query": "dark-wash wrinkle resistant denim jeans easy care",
+      "gender": "male"
+    },
+    {
+      "query": "dark blue straight leg easy care denim jeans",
+      "gender": "female"
+    },
+    {
+      "query": "dark-wash slim fit easy care denim jeans for men",
+      "gender": "male"
+    },
+    {
+      "query": "dark wash relaxed fit easy care denim jeans",
+      "gender": "male"
+    },
+    {
+      "query": "dark wash denim everyday jeans easy care fabric",
+      "gender": "female"
+    },
+    {
+      "query": "dark blue bootcut easy care denim jeans",
+      "gender": "female"
+    },
+    {
+      "query": "dark wash kids denim easy care jeans",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "trend": {
+    "trend": "Mustard and green festive palettes",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-01-11",
+    "end_date": "2026-01-14",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "direction_count": 2,
+  "cycle_length": 13,
+  "generated_post_count": 13,
+  "directions": [
+    {
+      "title": "Festive Outfit Formulas (Mustard x Green)",
+      "direction_summary": "Build quick, wearable looks using mustard + green as the main color story for holiday parties and dinners. Posts focus on ready-to-copy outfit combinations and on-screen styling cues.",
+      "example_post_concept": "A fast montage reel showing three outfits: mustard knit + green satin skirt, green blazer + mustard trousers, and a mustard dress with green accessories—each with a text overlay recipe.",
+      "trend_logic": "Mustard and green feel instantly “festive” and photo-friendly; pairing them in repeatable formulas matches how seasonal fashion audiences shop and save looks quickly leading up to peak date.",
+      "post_count": 7,
+      "post_ideas": [
+        {
+          "post_idea": "Transition reel: “From day to festive” starting with a mustard turtleneck + dark green pants, then swapping to a green statement accessory and a warmer outer layer in under 15 seconds."
+        },
+        {
+          "post_idea": "Carousel “3 Party Looks”: Slide 1 mustard sweater dress, Slide 2 green satin midi skirt + mustard crop knit, Slide 3 mustard outer layer with green scarf—each slide includes a simple styling note."
+        },
+        {
+          "post_idea": "GRWM reel: mustard suit set with a green satin top underneath, quick color-match tips onscreen (fabric + shine), plus a final shot of shoes and bag."
+        },
+        {
+          "post_idea": "Outfit breakdown video: show a mustard knit + green embroidered skirt, zoom in on texture contrast (knit vs satin/embroidery) and finish with a nail/earring color cue."
+        },
+        {
+          "post_idea": "Styling video: “One mustard base, two green moods”—same mustard top styled with (1) deep green trousers for dinner and (2) olive-green skirt for a casual festive event."
+        },
+        {
+          "post_idea": "Reel with split screen: “Warm vs cool greens” paired to mustard—compare olive-green vs evergreen-green in two looks, highlighting which undertone pops on camera."
+        },
+        {
+          "post_idea": "Carousel “Accessory pop checklist”: mustard + green look with 1 hero accessory per slide (green velvet bag, mustard belt, green tights, mustard headband) to keep outfits cohesive."
+        }
+      ]
+    },
+    {
+      "title": "Texture & Print Play (Velvet, Knit, Checks)",
+      "direction_summary": "Make the palette feel extra festive by emphasizing fabric textures and subtle pattern mixing in mustard and green. Posts highlight what to pair and how to style for maximum “holiday” impact without complicated rules.",
+      "example_post_concept": "A styling video featuring a velvet green top over mustard knit with a quick color swatch overlay to show how depth and texture create the festive vibe.",
+      "trend_logic": "Festive seasons reward tactile styling (velvet, satin, knit, embroidery, checks). Texture-first content drives saves because viewers can recreate the effect using everyday pieces in the trend colors.",
+      "post_count": 6,
+      "post_ideas": [
+        {
+          "post_idea": "Outfit breakdown: green velvet mini + mustard chunky knit—show how the neckline and sleeve shape balance each other, then end with a close-up of the texture clash."
+        },
+        {
+          "post_idea": "Reel: “Check mixing but make it festive” using a subtle green check scarf over a mustard sweater, with on-screen steps for tying and tucking for a clean silhouette."
+        },
+        {
+          "post_idea": "Carousel “Texture Ladder”: mustard base layer (knit) → green mid layer (satin slip or skirt) → finishing touch (velvet/embroidery). Each slide shows the exact order on-body."
+        },
+        {
+          "post_idea": "Styling video: layer a mustard cardigan over a green printed cami—zoom on how to keep the print visible without adding extra bulk (use half-tucks or belts)."
+        },
+        {
+          "post_idea": "GRWM reel: mustard trousers + green statement top with embroidery/holiday detailing; quick cuts show how jewelry color (gold vs antique green stones) elevates the palette."
+        },
+        {
+          "post_idea": "Transition reel: plain mustard hoodie moment to festive by adding green satin skirt + green boots (or tights) and a bold accessory—text overlay: “same base, festive switch.”"
+        }
+      ]
+    }
+  ]
+}

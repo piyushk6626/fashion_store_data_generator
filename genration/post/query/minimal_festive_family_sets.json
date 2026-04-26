@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Minimal festive family sets",
+    "start_date": "2026-09-08",
+    "peak_date": "2026-09-14",
+    "end_date": "2026-09-16",
+    "peak_height": 84.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "minimal matching family holiday pajamas set",
+      "gender": "female"
+    },
+    {
+      "query": "coordinated minimalist festive family t-shirt set",
+      "gender": "male"
+    },
+    {
+      "query": "simple holiday matching family lounge set mother father kids",
+      "gender": "female"
+    },
+    {
+      "query": "minimal festive family sweater set matching Christmas",
+      "gender": "male"
+    },
+    {
+      "query": "neutral color coordinated family outfit set for holidays",
+      "gender": "female"
+    },
+    {
+      "query": "minimalist family matching dress and shirt set for Christmas dinner",
+      "gender": "female"
+    },
+    {
+      "query": "matching minimalist family outfits for New Year celebration",
+      "gender": "male"
+    },
+    {
+      "query": "minimal festive family co-ord hoodie and joggers set kids",
+      "gender": "female"
+    },
+    {
+      "query": "elegant minimal matching family sets for winter gatherings",
+      "gender": "male"
+    },
+    {
+      "query": "black and white minimalist family matching holiday outfit set",
+      "gender": "female"
+    }
+  ]
+}

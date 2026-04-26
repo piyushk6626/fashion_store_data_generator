@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Lightweight quilted vests",
+    "start_date": "2026-01-01",
+    "peak_date": "2026-02-03",
+    "end_date": "2026-02-25",
+    "peak_height": 62.0,
+    "trend_type": "Random",
+    "cycle_length": 55
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "lightweight quilted vest men",
+      "gender": "male"
+    },
+    {
+      "query": "women lightweight quilted puffer vest",
+      "gender": "female"
+    },
+    {
+      "query": "packable quilted vest lightweight insulation",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight quilted sleeveless jacket with zipper",
+      "gender": "female"
+    },
+    {
+      "query": "quilted vest fall layering breathable lightweight",
+      "gender": "female"
+    },
+    {
+      "query": "men’s lightweight diamond quilted vest",
+      "gender": "male"
+    },
+    {
+      "query": "women’s lightweight quilted vest with pockets",
+      "gender": "female"
+    },
+    {
+      "query": "unisex lightweight quilted vest for travel",
+      "gender": "male"
+    },
+    {
+      "query": "kids lightweight quilted vest",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight quilted vest in neutral colors beige black",
+      "gender": "female"
+    }
+  ]
+}

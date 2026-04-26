@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Puff-sleeve blouses",
+    "start_date": "2026-02-23",
+    "peak_date": "2026-03-17",
+    "end_date": "2026-04-16",
+    "peak_height": 59.0,
+    "trend_type": "Random",
+    "cycle_length": 52
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "puff sleeve blouse for women",
+      "gender": "female"
+    },
+    {
+      "query": "women's short sleeve puff sleeve top",
+      "gender": "female"
+    },
+    {
+      "query": "boho puff sleeve blouse with ruffle details",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve button up blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "silk puff sleeve blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "corset-style puff sleeve blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "off shoulder puff sleeve blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve blouse for girls",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve peplum blouse women",
+      "gender": "female"
+    },
+    {
+      "query": "puff sleeve blouse top men",
+      "gender": "male"
+    }
+  ]
+}

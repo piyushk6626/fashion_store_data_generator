@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Printed sarees with simple blouses",
+    "start_date": "2026-08-19",
+    "peak_date": "2026-08-28",
+    "end_date": "2026-08-31",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 12
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "printed saree with plain blouse set",
+      "gender": "female"
+    },
+    {
+      "query": "floral printed sarees with solid color blouse",
+      "gender": "female"
+    },
+    {
+      "query": "georgette printed saree and simple blouse",
+      "gender": "female"
+    },
+    {
+      "query": "cotton printed saree with matching plain blouse",
+      "gender": "female"
+    },
+    {
+      "query": "bandhani style printed saree with plain blouse",
+      "gender": "female"
+    },
+    {
+      "query": "ikat printed saree with minimalist blouse",
+      "gender": "female"
+    },
+    {
+      "query": "chiffon printed saree with basic solid blouse",
+      "gender": "female"
+    },
+    {
+      "query": "traditional printed saree with sleeveless plain blouse",
+      "gender": "female"
+    },
+    {
+      "query": "women printed saree with plain readymade blouse",
+      "gender": "female"
+    },
+    {
+      "query": "printed saree and simple blouse for wedding guest",
+      "gender": "female"
+    }
+  ]
+}

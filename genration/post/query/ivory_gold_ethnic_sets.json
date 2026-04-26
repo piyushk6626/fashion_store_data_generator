@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Ivory-gold ethnic sets",
+    "start_date": "2026-08-09",
+    "peak_date": "2026-08-21",
+    "end_date": "2026-08-22",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 13
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "ivory gold ethnic co-ord set women",
+      "gender": "female"
+    },
+    {
+      "query": "ivory and gold embroidered ethnic set women",
+      "gender": "female"
+    },
+    {
+      "query": "ivory gold embellished kurta set with dupatta women",
+      "gender": "female"
+    },
+    {
+      "query": "ivory gold festive ethnic suit set women",
+      "gender": "female"
+    },
+    {
+      "query": "ivory gold traditional wedding guest set women",
+      "gender": "female"
+    },
+    {
+      "query": "men ivory gold ethnic kurta pajama set",
+      "gender": "male"
+    },
+    {
+      "query": "men ivory gold embroidered traditional set",
+      "gender": "male"
+    },
+    {
+      "query": "ivory gold ethnic set for men with waistcoat",
+      "gender": "male"
+    },
+    {
+      "query": "unisex ivory gold ethnic set co-ord",
+      "gender": "female"
+    },
+    {
+      "query": "kids ivory gold ethnic set boys girls",
+      "gender": "female"
+    }
+  ]
+}

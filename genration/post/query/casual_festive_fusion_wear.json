@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Casual-festive fusion wear",
+    "start_date": "2026-08-17",
+    "peak_date": "2026-08-23",
+    "end_date": "2026-08-24",
+    "peak_height": 89.0,
+    "trend_type": "Festive",
+    "cycle_length": 7
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "casual festive fusion wear men linen shirt and chino set",
+      "gender": "male"
+    },
+    {
+      "query": "men boho casual festive fusion kurta style short kurta with jeans",
+      "gender": "male"
+    },
+    {
+      "query": "women casual festive fusion dress with ethnic embroidery and modern cut",
+      "gender": "female"
+    },
+    {
+      "query": "women fusion wear festival co-ord set top and maxi skirt casual festive",
+      "gender": "female"
+    },
+    {
+      "query": "men casual festival hybrid shirt jacket with ethnic print and solid pants",
+      "gender": "male"
+    },
+    {
+      "query": "women casual festive fusion wear peplum top with palazzo pants",
+      "gender": "female"
+    },
+    {
+      "query": "men resort wear casual festive fusion short kurta or tunic with trousers",
+      "gender": "male"
+    },
+    {
+      "query": "women casual festive fusion wear sequin satin blouse and casual skirt",
+      "gender": "female"
+    },
+    {
+      "query": "unisex casual festive fusion wear matching set ethnic print tee and shorts",
+      "gender": "male"
+    },
+    {
+      "query": "kids casual festive fusion wear ethnic print shirt and jogger set",
+      "gender": "female"
+    }
+  ]
+}

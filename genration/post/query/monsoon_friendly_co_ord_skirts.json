@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Monsoon-friendly co-ord skirts",
+    "start_date": "2026-07-03",
+    "peak_date": "2026-08-06",
+    "end_date": "2026-09-13",
+    "peak_height": 64.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 72
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "monsoon friendly co-ord skirt set",
+      "gender": "female"
+    },
+    {
+      "query": "water-resistant co-ord skirt and top set for rainy season",
+      "gender": "female"
+    },
+    {
+      "query": "lightweight breathable co-ord midi skirt set",
+      "gender": "female"
+    },
+    {
+      "query": "quick-dry co-ord skirt set women",
+      "gender": "female"
+    },
+    {
+      "query": "smocked waist co-ord skirt set for monsoon",
+      "gender": "female"
+    },
+    {
+      "query": "printed co-ord midi skirt set summer rain",
+      "gender": "female"
+    },
+    {
+      "query": "two piece co-ord skirt set with matching top for humid weather",
+      "gender": "female"
+    },
+    {
+      "query": "men's monsoon co-ord skirt set",
+      "gender": "male"
+    },
+    {
+      "query": "unisex festival co-ord skirt set rain resistant fabric",
+      "gender": "male"
+    },
+    {
+      "query": "children's monsoon co-ord skirt set lightweight",
+      "gender": "female"
+    }
+  ]
+}

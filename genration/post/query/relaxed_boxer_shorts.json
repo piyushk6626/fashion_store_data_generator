@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Relaxed boxer shorts",
+    "start_date": "2026-04-21",
+    "peak_date": "2026-05-13",
+    "end_date": "2026-06-02",
+    "peak_height": 66.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 42
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "relaxed boxer shorts men",
+      "gender": "male"
+    },
+    {
+      "query": "loose fit boxer briefs men breathable cotton",
+      "gender": "male"
+    },
+    {
+      "query": "baggy style boxer shorts for men elastic waistband",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed lounge boxer shorts men 3 pack",
+      "gender": "male"
+    },
+    {
+      "query": "oversized comfy boxer shorts for men soft fabric",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed boxer shorts women comfy cotton",
+      "gender": "female"
+    },
+    {
+      "query": "loose fit boxer shorts women breathable everyday",
+      "gender": "female"
+    },
+    {
+      "query": "baggy lounge boxer shorts women elastic waist",
+      "gender": "female"
+    },
+    {
+      "query": "unisex relaxed boxer shorts oversized loungewear",
+      "gender": "male"
+    },
+    {
+      "query": "relaxed boxer shorts men and women soft modal",
+      "gender": "female"
+    }
+  ]
+}

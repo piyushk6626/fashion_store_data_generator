@@ -1,0 +1,49 @@
+{
+  "trend": {
+    "trend": "Cotton dresses for Holi parties",
+    "start_date": "2026-02-25",
+    "peak_date": "2026-03-02",
+    "end_date": "2026-03-05",
+    "peak_height": 72.0,
+    "trend_type": "Festive",
+    "cycle_length": 8
+  },
+  "direction_count": 1,
+  "cycle_length": 8,
+  "generated_post_count": 8,
+  "directions": [
+    {
+      "title": "Holi Cotton Dress Styling (Mess-proof + Cute)",
+      "direction_summary": "Create a cotton-dress series that shows how to wear bright Holi colors comfortably and safely—without worrying about stains or sticking fabric. The content should feel fast, practical, and super visual for pre-Holi prep and party night looks.",
+      "example_post_concept": "A transition reel that starts with plain cotton day wear, then shows three Holi party looks (pastel, vibrant, and monochrome) with quick styling overlays: “Tie-up dupatta moment,” “hidden pockets,” and “color-friendly sneakers.”",
+      "trend_logic": "Holi is peak around Mar 2, and cotton dresses fit the seasonal need for breathable, movement-friendly festive wear. This direction leans into an actual trend behavior: creators show “what to wear” and “how to style” with quick, repeatable steps that match the festive peak cycle.",
+      "post_count": 8,
+      "post_ideas": [
+        {
+          "post_idea": "Reel: Show 3 Holi-ready cotton dress silhouettes in 15 seconds each—wrap, swing, and straight—paired with the same dupatta trick to make each look party-ready instantly."
+        },
+        {
+          "post_idea": "Carousel: “Pick your color mood” with 5 cotton dress color pairings (candy pink + white, saffron + cream, teal + beige, etc.) and one accessory suggestion per slide for Holi parties."
+        },
+        {
+          "post_idea": "GRWM: Start with a plain cotton dress and do a 3-step styling edit—tie the waist, add a light stole, finish with juttis—ending with a full party twirl shot."
+        },
+        {
+          "post_idea": "Transition reel: Before/after using the same cotton dress—first styled for daytime Holi, then for evening party by swapping earrings, adding a bindi-style accessory, and changing shoes."
+        },
+        {
+          "post_idea": "Styling video: “How to make cotton look festive” using overlay text while you show: layered bangles, printed scarf, and a quick hem tuck so the outfit looks intentional in photos."
+        },
+        {
+          "post_idea": "Outfit breakdown: Feature one cotton dress (from collar to hem) and point out practical details—breathable fit, easy movement, and how to secure a dupatta so it doesn’t slip while dancing."
+        },
+        {
+          "post_idea": "Reel: Mess-proof styling—show a cotton dress with darker underlayer/contrast detailing plus a quick “clean-up kit” on-screen (lint roller, stain wipes, spare slip)."
+        },
+        {
+          "post_idea": "Carousel: “Holi party shoes that won’t steal the look” with 4 options (white sneakers, juttis, strappy sandals, flats) shown in mini look clips with cotton dresses for each pairing."
+        }
+      ]
+    }
+  ]
+}

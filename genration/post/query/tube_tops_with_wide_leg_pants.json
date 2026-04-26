@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Tube tops with wide-leg pants",
+    "start_date": "2026-04-22",
+    "peak_date": "2026-05-12",
+    "end_date": "2026-06-10",
+    "peak_height": 76.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 49
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "tube top with wide-leg pants set",
+      "gender": "female"
+    },
+    {
+      "query": "ribbed tube top and wide leg trousers outfit",
+      "gender": "female"
+    },
+    {
+      "query": "strapless tube top with high waisted wide leg pants",
+      "gender": "female"
+    },
+    {
+      "query": "cropped tube top paired with flowy wide leg pants",
+      "gender": "female"
+    },
+    {
+      "query": "white tube top wide leg pants two piece",
+      "gender": "female"
+    },
+    {
+      "query": "black tube top wide leg pants summer co ord set",
+      "gender": "female"
+    },
+    {
+      "query": "boho tube top and wide leg pants for women",
+      "gender": "female"
+    },
+    {
+      "query": "sequin tube top wide leg pants for party outfit",
+      "gender": "female"
+    },
+    {
+      "query": "tube top and wide leg pants combo for teen girls",
+      "gender": "female"
+    },
+    {
+      "query": "tube top and wide leg pants outfit for men",
+      "gender": "male"
+    }
+  ]
+}

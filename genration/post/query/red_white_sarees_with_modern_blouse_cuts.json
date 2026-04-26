@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Red-white sarees with modern blouse cuts",
+    "start_date": "2026-10-07",
+    "peak_date": "2026-10-15",
+    "end_date": "2026-10-17",
+    "peak_height": 79.0,
+    "trend_type": "Festive",
+    "cycle_length": 10
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "red white saree with modern blouse design",
+      "gender": "female"
+    },
+    {
+      "query": "red and white sarees with cutwork modern blouse online",
+      "gender": "female"
+    },
+    {
+      "query": "red white silk saree with contemporary blouse pattern",
+      "gender": "female"
+    },
+    {
+      "query": "red white printed saree with stylish blouse cut",
+      "gender": "female"
+    },
+    {
+      "query": "red white banarasi saree modern blouse look",
+      "gender": "female"
+    },
+    {
+      "query": "red white georgette saree with sleeveless modern blouse",
+      "gender": "female"
+    },
+    {
+      "query": "red white saree with designer high neck blouse",
+      "gender": "female"
+    },
+    {
+      "query": "red white saree with off-shoulder modern blouse cut",
+      "gender": "female"
+    },
+    {
+      "query": "red white saree with backless modern blouse design",
+      "gender": "female"
+    },
+    {
+      "query": "red white saree with trendy crop blouse for women",
+      "gender": "female"
+    }
+  ]
+}

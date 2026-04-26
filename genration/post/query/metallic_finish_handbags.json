@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Metallic finish handbags",
+    "start_date": "2026-10-08",
+    "peak_date": "2026-11-18",
+    "end_date": "2026-12-20",
+    "peak_height": 66.0,
+    "trend_type": "Random",
+    "cycle_length": 73
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "metallic finish crossbody handbag",
+      "gender": "female"
+    },
+    {
+      "query": "silver metallic mini handbag",
+      "gender": "female"
+    },
+    {
+      "query": "gold metallic clutch bag for party",
+      "gender": "female"
+    },
+    {
+      "query": "rose gold metallic shoulder bag",
+      "gender": "female"
+    },
+    {
+      "query": "metallic finish tote bag women",
+      "gender": "female"
+    },
+    {
+      "query": "metallic finish satchel bag",
+      "gender": "female"
+    },
+    {
+      "query": "metallic finish evening handbag",
+      "gender": "female"
+    },
+    {
+      "query": "metallic finish belt bag",
+      "gender": "female"
+    },
+    {
+      "query": "metallic finish crossbody bag unisex",
+      "gender": "male"
+    },
+    {
+      "query": "metallic finish structured handbag men",
+      "gender": "male"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Deep burgundy dresses",
+    "start_date": "2026-09-09",
+    "peak_date": "2026-10-05",
+    "end_date": "2026-11-07",
+    "peak_height": 77.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 59
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "deep burgundy midi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy velvet dress women",
+      "gender": "female"
+    },
+    {
+      "query": "deep burgundy wrap dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy satin slip dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy long sleeve bodycon dress women",
+      "gender": "female"
+    },
+    {
+      "query": "deep wine red burgundy maxi dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy lace evening dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy shirt dress women",
+      "gender": "female"
+    },
+    {
+      "query": "burgundy cocktail dress women",
+      "gender": "female"
+    },
+    {
+      "query": "deep burgundy maternity dress women",
+      "gender": "female"
+    }
+  ]
+}

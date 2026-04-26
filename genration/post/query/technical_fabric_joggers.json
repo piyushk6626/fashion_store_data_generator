@@ -1,0 +1,54 @@
+{
+  "trend": {
+    "trend": "Technical fabric joggers",
+    "start_date": "2026-06-26",
+    "peak_date": "2026-07-28",
+    "end_date": "2026-08-19",
+    "peak_height": 70.0,
+    "trend_type": "Seasonal",
+    "cycle_length": 54
+  },
+  "query_count": 10,
+  "queries": [
+    {
+      "query": "technical fabric joggers men",
+      "gender": "male"
+    },
+    {
+      "query": "technical track joggers with stretch fabric",
+      "gender": "male"
+    },
+    {
+      "query": "lightweight performance joggers moisture wicking",
+      "gender": "male"
+    },
+    {
+      "query": "water resistant technical joggers with zip pockets",
+      "gender": "male"
+    },
+    {
+      "query": "thermal or fleece lined technical joggers",
+      "gender": "male"
+    },
+    {
+      "query": "technical fabric joggers women tapered fit",
+      "gender": "female"
+    },
+    {
+      "query": "women’s moisture wicking athleisure joggers",
+      "gender": "female"
+    },
+    {
+      "query": "women’s performance travel joggers technical fabric",
+      "gender": "female"
+    },
+    {
+      "query": "technical fabric wide leg joggers women",
+      "gender": "female"
+    },
+    {
+      "query": "unisex technical fabric joggers breathable",
+      "gender": "male"
+    }
+  ]
+}
