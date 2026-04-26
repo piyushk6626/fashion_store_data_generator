@@ -1,0 +1,22 @@
+<svg width="760" height="220" viewBox="0 0 760 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Fashion Store Data Generator Pipeline</title>
+  <desc id="desc">Trend research is transformed into posts, queries, and demand curves.</desc>
+  <rect width="760" height="220" rx="24" fill="#0f172a"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="380" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#f8fafc">Fashion Store Data Pipeline</text>
+    <rect x="40" y="78" width="150" height="76" rx="14" fill="#1d4ed8"/>
+    <text x="115" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Trend Cycles</text>
+    <text x="115" y="132" text-anchor="middle" font-size="12" fill="#dbeafe">season + timing</text>
+    <path d="M205 116H270" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M270 116L258 108V124L270 116Z" fill="#94a3b8"/>
+    <rect x="290" y="78" width="180" height="76" rx="14" fill="#7c3aed"/>
+    <text x="380" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Post + Query Data</text>
+    <text x="380" y="132" text-anchor="middle" font-size="12" fill="#ede9fe">signals for discovery</text>
+    <path d="M485 116H550" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <path d="M550 116L538 108V124L550 116Z" fill="#94a3b8"/>
+    <rect x="570" y="78" width="150" height="76" rx="14" fill="#059669"/>
+    <text x="645" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Demand Curves</text>
+    <text x="645" y="132" text-anchor="middle" font-size="12" fill="#d1fae5">daily demand output</text>
+    <text x="380" y="188" text-anchor="middle" font-size="13" fill="#cbd5e1">Research -> concepts -> generated marketplace behavior</text>
+  </g>
+</svg>
